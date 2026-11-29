@@ -1,6 +1,91 @@
 {
-  "last_updated": "2026-11-28T02:00:21.941Z",
+  "last_updated": "2026-11-29T02:00:21.776Z",
   "days": [
+    {
+      "date": "2026-11-29",
+      "cases": [
+        {
+          "law": "Income Tax",
+          "court": "ITAT Hyderabad",
+          "case_name": "Srinivas Reddy Molugu Vs DCIT (ITAT Hyderabad)",
+          "appeal_number": "",
+          "judgment_date": "",
+          "assessment_year": "2010-11",
+          "section": "",
+          "facts": "Yeh case capital gains par tha. Do co-owners ka case tha, aur ek pehle hi faida hua tha. Hyatt ka department ne addition ki thi.",
+          "issue": "JDA wale capital gains ka addition barabar tha ya nahi.",
+          "held": "ITAT ne dekha ki co-owner ke case mein addition already delete ho chuka hai. Isliye iss taxpayer ka bhi addition hata diya.",
+          "outcome": "",
+          "takeaway": "Agar aapka aur kisi co-owner ka situation same hai aur uska case decide ho chuka hai, toh apne case mein bhi woh ground use zaroor karein.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/income-tax/capital-gains-addition-jda-deleted-owners-ruling-itat-hyderabad.html"
+        },
+        {
+          "law": "Income Tax",
+          "court": "ITAT Delhi",
+          "case_name": "Lilymint Clothing Private Limited Vs ITO (ITAT Delhi)",
+          "appeal_number": "",
+          "judgment_date": "",
+          "assessment_year": "2018-19",
+          "section": "",
+          "facts": "Taxpayer ke khilaaf department ne pehle se poora hua case dobara open karne ki koshish ki, kehkar ki naye Supreme Court judgment ke basis par ab kuch aur kar sakte hain.",
+          "issue": "Kya Section 154 ka use karke ek naye Supreme Court judgment ki wajah se pehle ka order badla ja sakta hai?",
+          "held": "ITAT ne kaha ki aise purana order sirf naye judgment ki wajah se kholna galat hai. Section 154 rectification allowed nahi hai.",
+          "outcome": "",
+          "takeaway": "Agar aapka appeal already decide ho chuka ho, to naye Supreme Court ruling se sirf us wajah se department aapka file dobara nahi khol sakta.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/income-tax/big-relief-taxpayers-itat-delhi-quashes-section-154-rectification-checkmate-judgment-cannot-automatically-reopen-concluded-appeals.html"
+        },
+        {
+          "law": "Income Tax",
+          "court": "ITAT Delhi",
+          "case_name": "Abhishek Gupta Vs ITO (ITAT Delhi)",
+          "appeal_number": "",
+          "judgment_date": "",
+          "assessment_year": "2023-24",
+          "section": "",
+          "facts": "Taxpayer ne apne loan ka source bank records se establish kiya. AO ne Section 68 ka addition lagaya tha bina bank records dekhe.",
+          "issue": "Kya bank se aaye loan par bina concrete proof ke Section 68 ka addition sahi hai?",
+          "held": "ITAT ne dekha ki bank se pura loan process hua tha. Section 68 ka addition galat tha. Addition hata diya.",
+          "outcome": "",
+          "takeaway": "Agar apne loan bank ke through liye hain, poori banking trail dikha sakte hain to aap par section 68 ka addition nahi lag sakta.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/income-tax/section-68-addition-deleted-bank-records-established-loan-source-itat-delhi.html"
+        },
+        {
+          "law": "Income Tax",
+          "court": "ITAT Delhi",
+          "case_name": "DCIT Vs Nikita Industries Private Limited (ITAT Delhi)",
+          "appeal_number": "",
+          "judgment_date": "",
+          "assessment_year": "2018-19",
+          "section": "",
+          "facts": "Taxpayer ki books reject hui aur GP addition kiya gaya. Lekin kuch documents disputed ho gaye the isliye matter aage clear nahi tha.",
+          "issue": "Disputed documents ki wajah se books rejection aur GP addition sahi hai ya nahi.",
+          "held": "ITAT ne yeh matter wapas bhej diya kyunki documents puri tarah check nahi hue the.",
+          "outcome": "",
+          "takeaway": "Agar assessment mein documents par dispute ho toh appeal mein yeh point uthana mat bhoolo. Tribunal aapka case wapas bhej sakta hai dobara jaanch ke liye.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/income-tax/books-rejection-gp-addition-remanded-disputed-documents-itat-delhi.html"
+        },
+        {
+          "law": "Income Tax",
+          "court": "ITAT Chennai",
+          "case_name": "DCIT Vs GSNR Rice Industries Pvt. Ltd. (ITAT Chennai)",
+          "appeal_number": "",
+          "judgment_date": "",
+          "assessment_year": "2011-12",
+          "section": "",
+          "facts": "Department ne taxpayer ke khilaaf additions kiye based on deleted tally entries aur diary notings, magar koi dosre proof nahi diye.",
+          "issue": "Kya deleted tally entries aur diary notings par hi addition sahi hai?",
+          "held": "ITAT ne addition hata diya. Bola ki bina corroborated evidence ke aise entries par addition nahi kiya ja sakta.",
+          "outcome": "",
+          "takeaway": "Agar Sirf software ki deleted entries ya diary notings hain, aur koi damdaar proof nahi hai, toh department ki addition tik nahi paayegi.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/income-tax/deleted-tally-entries-uncorroborated-diary-notings-cannot-justify-income-tax-additions-itat-chennai.html"
+        }
+      ]
+    },
     {
       "date": "2026-11-28",
       "cases": [
@@ -4378,107 +4463,6 @@
           "takeaway": "E-way bill expire ho jaye lekin agar booking, invoice sab sahi hai aur koi chori nahi hai to penalty nahi lagegi. Documents hamesha saath rakho.",
           "source_name": "taxguru.in",
           "source_url": "https://taxguru.in/goods-and-service-tax/expired-bill-without-tax-evasion-calcutta-hc-quashes-gst-penalty.html"
-        }
-      ]
-    },
-    {
-      "date": "2026-10-15",
-      "cases": [
-        {
-          "law": "Income Tax",
-          "court": "ITAT Kolkata",
-          "case_name": "Girik Estate Pvt. Ltd. Vs ITO (ITAT Kolkata)",
-          "appeal_number": "",
-          "judgment_date": "",
-          "assessment_year": "2008-09",
-          "section": "",
-          "facts": "Girik Estate Pvt. Ltd. ka case tha. ITO ne company ki reassessment start ki jabki income Rs.48.23 lakh thi. Appeal late file hui, par tribunal ne time condone kar diya.",
-          "issue": "Kya ITO proper power ke bina reassessment kar sakta tha?",
-          "held": "ITAT ne assessment radd kar diya. Reason tha ITO ke paas itni badi amount ka case lene ka jurisdiction nahi tha. Pecuniary jurisdiction follow nahi hua.",
-          "outcome": "Assessee",
-          "takeaway": "Agar officer ke paas aapke case ki limit ke hisaab se power nahi hai, toh pura assessment radd ho sakta hai. Jurisdiction object zarur uthaiye.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/income-tax/itat-kolkata-quashes-reassessment-ito-lack-pecuniary-jurisdiction.html"
-        },
-        {
-          "law": "Income Tax",
-          "court": "ITAT Mumbai",
-          "case_name": "Shukla Bholanath Rajpati Vs DCIT (ITAT Mumbai)",
-          "appeal_number": "",
-          "judgment_date": "",
-          "assessment_year": "2023-24",
-          "section": "",
-          "facts": "Shukla Bholanath Rajpati ka case tha. Disputed addition Rs.35.81 crore ki thi. Pehle baar-baar non-compliance hua, fir bhi ek mauka aur diya.",
-          "issue": "Kya repeated non-compliance ke bawajood assessee ko ek aur chance milna chahiye?",
-          "held": "ITAT ne addition ki assessment file wapas department ko bhej di taaki fresh decision ho. Saath hi, Rs.1 lakh ki cost bhi lagayi assessee pe. Final mauka diya jo bhi compliance baaki hai, wo pura karein.",
-          "outcome": "Mixed",
-          "takeaway": "Agar aap baar-baar attendance miss karte hain to bhi ek mauka mil sakta hai, par penalty lag sakti hai. Har notice mein timely reply karna zaruri hai.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/income-tax/rs-35-81-crore-additions-remanded-rs-1-lakh-costs-repeated-non-compliance-itat-mumbai.html"
-        },
-        {
-          "law": "Income Tax",
-          "court": "ITAT Jodhpur",
-          "case_name": "Jagadish Panchal Vs ADIT (TDS) (ITAT Jodhpur)",
-          "appeal_number": "",
-          "judgment_date": "",
-          "assessment_year": "2016-17",
-          "section": "Section 271C",
-          "facts": "Jagadish Panchal ne property bechi thi. TDS nahi kata tha is property sale pe. Baad mein jab seller ne apni income disclose kar di aur Form 26A laga diya, toh penalty lagayi gayi thi.",
-          "issue": "Kya agar seller ne income dikhayi aur Form 26A de diya, phir bhi TDS penalty lag sakti hai?",
-          "held": "ITAT ne Rs.1.12 lakh ki Section 271C penalty hata di. Bola income disclose ho gayi aur proper document diya toh penalty ki zarurat nahi.",
-          "outcome": "Assessee",
-          "takeaway": "Property sale ke baad agar Form 26A ke through income dikh gayi toh TDS penalty se bach sakte hain. Form 26A seller se time pe le lo.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/income-tax/section-271c-tds-penalty-deleted-as-seller-disclosed-property-sale-income-itat-jodhpur.html"
-        },
-        {
-          "law": "Income Tax",
-          "court": "ITAT Chandigarh",
-          "case_name": "DCIT Vs Shri Aman Batra (ITAT Chandigarh)",
-          "appeal_number": "",
-          "judgment_date": "",
-          "assessment_year": "2022-23",
-          "section": "",
-          "facts": "DCIT ne Aman Batra ke case me unaccounted sales pe zyada profit add kiya tha. Kuch addition Rs.2.25 crore unsupported tha. ITAT ne telescoping allow ki matlab ki purchases ki adjustment profit se kar li.",
-          "issue": "Kya unaccounted sales pe gross profit add karte waqt telescoping allow hota hai?",
-          "held": "ITAT ne extra gross profit restrict kar diya. Unsupported addition radd kar diya aur telescoping approve ki.",
-          "outcome": "Assessee",
-          "takeaway": "Unaccounted sales jab declare karo toh related purchases ki adjustment mang lo. Sirf ek hi income do jagah na add ho.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/income-tax/unaccounted-sales-profit-recomputed-telescoping-allowed-itat-chandigarh.html"
-        },
-        {
-          "law": "Income Tax",
-          "court": "ITAT Mumbai",
-          "case_name": "Alka Ajit Shah Vs ITO (ITAT Mumbai)",
-          "appeal_number": "",
-          "judgment_date": "",
-          "assessment_year": "2011-12",
-          "section": "",
-          "facts": "Alka Ajit Shah ka case tha. Reassessment Rs.16.20 lakh ka tha. Department ne third-party search material ke basis pe case khola par section 153C ke process ko follow nahi kiya.",
-          "issue": "Kya third-party search ke basis pe bina section 153C follow kiye reassessment valid hai?",
-          "held": "ITAT ne reassessment khatam kar diya. Bola jab bhi third-party search material ho toh procedure section 153C ka follow karna padta hai.",
-          "outcome": "Assessee",
-          "takeaway": "Agar aapke case me kisi aur party ke search documents ki wajah se assessment khuli hai toh check karo section 153C ki procedure puri hui ya nahi.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/income-tax/party-search-material-rs-16-20-lakh-reassessment-quashed-itat-mumbai.html"
-        },
-        {
-          "law": "Income Tax",
-          "court": "ITAT Raipur",
-          "case_name": "Amarjeet Singh Bhatia Vs ACIT-3(1) (ITAT Raipur)",
-          "appeal_number": "",
-          "judgment_date": "",
-          "assessment_year": "2007-08",
-          "section": "",
-          "facts": "Amarjeet Singh Bhatia ka case me Rs.21.49 lakh ki reassessment DCIT/ACIT ne ki thi. Lekin CBDT instructions ke hisab se unke paas jurisdiction nahi tha.",
-          "issue": "Kya bina proper pecuniary jurisdiction ke assessment valid hai?",
-          "held": "ITAT ne reassessment quash kar di. Bola DCIT/ACIT ke paas itni amount ka power nahi tha CBDT ke rules ke hisaab se.",
-          "outcome": "Assessee",
-          "takeaway": "Aapka case jis officer ke pass hai uski monetary limit check kar lo. Jurisdiction ka objection uthaoge to pura case khatam ho sakta hai.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/income-tax/reassessment-without-pecuniary-jurisdiction-quashed-cbdt-instructions-itat-raipur.html"
         }
       ]
     }
