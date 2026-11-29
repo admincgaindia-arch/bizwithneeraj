@@ -1,6 +1,47 @@
 {
-  "last_updated": "2026-11-28T02:15:30.058Z",
+  "last_updated": "2026-11-29T02:15:25.531Z",
   "days": [
+    {
+      "date": "2026-11-29",
+      "items": [
+        {
+          "cat": "SEBI",
+          "authority": "SEBI",
+          "ref": "",
+          "headline": "SEBI ne IPO Grey Market Premium par rok lagayi",
+          "effective": "2026-11-23",
+          "what": "SEBI ne ek advisory jari ki hai jisme IPO ke Grey Market Premium ko publish karne se mana kiya hai. Iska maksad investor ko galat jankari se bachana hai.",
+          "who": "Upcoming IPO mein invest karne wale investors aur market intermediaries par lagu hai.",
+          "action": "Agar IPO ki listing hone se pehle Grey Market Premium publish ho raha hai to us par bharosa na karein. Advisors apne clients ko alert karein ki official channels ki info hi use karein.",
+          "source_name": "sebi.gov.in",
+          "source_url": "https://www.sebi.gov.in/media-and-notifications/press-releases/nov-2026/advisory-regarding-unregulated-pre-listing-premium-often-called-as-grey-market-premium-gmp-for-upcoming-initial-public-offers-ipos-_105942.html"
+        },
+        {
+          "cat": "SEBI",
+          "authority": "SEBI",
+          "ref": "",
+          "headline": "KYC process SEBI ne easy banaya, KRA rules update huye",
+          "effective": "2026-12-24",
+          "what": "SEBI ne KYC onboarding process simple kar diya, client info centralized hogi. KYC Registration Agencies ke liye risk management ke naye norms lagu honge.",
+          "who": "Stock market mein naye investors, brokers aur KYC Registration Agencies par lagu hai.",
+          "action": "Naye investors onboarding ke process mein asani dekhenge. Old users apne KYC status KRA portal par verify karein. Brokers ab naye updated norms follow karein.",
+          "source_name": "sebi.gov.in",
+          "source_url": "https://www.sebi.gov.in/legal/circulars/nov-2026/simplification-of-client-on-boarding-and-rationalisation-of-risk-management-framework-at-kyc-registration-agencies_105839.html"
+        },
+        {
+          "cat": "Other",
+          "authority": "US Government",
+          "ref": "",
+          "headline": "US ne Indian goods par 25% tariff propose kiya hai",
+          "effective": "",
+          "what": "US ne propose kiya hai ki kuch Indian goods par 25% tak tariff lagega. Iska asar export price, GST compliance aur working capital par padega.",
+          "who": "US ko export karne wale Indian exporters par lagu ho sakta hai.",
+          "action": "Agar aap US me maal export karte hain to contract terms, costing aur GST documentation dobara check karen. January 2027 tak updated info regularly lete rahein.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/finance/business/proposes-25-percent-tariff-india-exporters-25-january-2027.html"
+        }
+      ]
+    },
     {
       "date": "2026-11-28",
       "items": [
@@ -2858,71 +2899,6 @@
           "action": "Agar aap NDDC INR contracts deal karte hain, to ensure karo ki saare naye hedge-specific guidelines follow ho rahe hain. Non-resident clients ko ijjat se changes batao. Compliance aur documentation update karo.",
           "source_name": "rbi.org.in",
           "source_url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13739&Mode=0"
-        }
-      ]
-    },
-    {
-      "date": "2026-10-15",
-      "items": [
-        {
-          "cat": "Scheme",
-          "authority": "Reserve Bank of India",
-          "ref": "",
-          "headline": "Sovereign Gold Bond 2019-20 Series V prematurity redemption info",
-          "effective": "2026-10-15",
-          "what": "Agar aapke paas SGB 2019-20 Series V hai, to aap 5 saal baad, yaani 15 October 2026 ko bond ki wo unit jaldi bech sakte hain. Is baar, ek unit ka redemption price ₹14,725/- fix hua hai, gold ke average IBJA rate ki hisaab se.",
-          "who": "SGB 2019-20 Series V waale investors jinhe 15 October 2026 ko payment milega.",
-          "action": "Apne demat account ya SGB ki details check karein. Redemption proceeds bank mein credit honge. Tax treatment samajhne ko apne CA se poochhein.",
-          "source_name": "rbi.org.in",
-          "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=63807"
-        },
-        {
-          "cat": "Scheme",
-          "authority": "Reserve Bank of India",
-          "ref": "",
-          "headline": "Liberalised Remittance Scheme (LRS) 2026 ka naya guide aaya",
-          "effective": "",
-          "what": "RBI ke LRS ke tahat, ek saal mein USD 250,000 tak remittance allowed hai, jaise ki foreign education, investment, travel, gift wagairah. Isme Form A2, TCS aur FEMA compliance lagegi. Overseas assets ko income tax return mein bhi dikhana hai.",
-          "who": "Indian residents jo paisa bahar bhejna ya invest karna chaahte hain.",
-          "action": "Remittance se pehle apne bank se Form A2 aur TCS rules confirm karein. Overseas investment ki reporting schedule FA mein sahi se karein.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/finance/rbi-liberalised-remittance-scheme-2026-usd-250-000-limit-form-a2-tcs-fema-foreign-asset-reporting.html"
-        },
-        {
-          "cat": "RBI Policy",
-          "authority": "Punjab National Bank",
-          "ref": "",
-          "headline": "PNB ka 666 din wala FD - October 2026 Rates aur fayde",
-          "effective": "",
-          "what": "Punjab National Bank ne 666 din ki special FD scheme nikaali hai. Isme alag-alag interest rate seniors, super-seniors, aur dusre depositors ke liye hai. TDS aur DICGC cover ki bhi detail di gayi hai.",
-          "who": "PNB ke naye ya existing FD kholne waale depositors, including seniors.",
-          "action": "Fixed deposit kholne ke liye branch visit karein ya online apply karein. TDS aur insurance terms dhyaan se samjhein.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/finance/pnb-666-day-fixed-deposit-october-2026-6-50-percent-rate-senior-benefits-tds-dicgc.html"
-        },
-        {
-          "cat": "RBI Policy",
-          "authority": "Reserve Bank of India",
-          "ref": "RBI/2026-27/293 A.P. (DIR Series) Circular No. 27",
-          "headline": "RBI ne NDDCs ke rules badle for Non-Residents",
-          "effective": "2026-10-12",
-          "what": "Ab Authorised Dealer banks sirf hedging purpose ke liye Non-deliverable Derivative Contracts (NDDCs) INR basis par non-residents ko de sakenge. Pehle kisi bhi maqsad ke liye allowed tha, ab sirf risk se bachav ke liye.",
-          "who": "All Authorised Dealer Category-I banks, IFSC units, aur Standalone Primary Dealers dealing with non-resident clients.",
-          "action": "NDDC offer/accept karte waqt ensure karein ki client ka hedging document/proof submit ho. Non-resident clients ko naya rule samjhaa dein.",
-          "source_name": "rbi.org.in",
-          "source_url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13739&Mode=0"
-        },
-        {
-          "cat": "RBI Policy",
-          "authority": "National Payments Corporation of India (NPCI)",
-          "ref": "",
-          "headline": "UPI Merchant Discount Rate abhi defer ho gayi hai",
-          "effective": "",
-          "what": "NPCI ne decide kiya hai ki jo select UPI merchant transactions par Merchant Discount Rate (MDR) lagne wali thi, usko ab Diwali ke baad implement kiya jayega. Filhal business par is baat ka asar nahi padega.",
-          "who": "Jo bhi merchant ya business UPI payments accept karte hain.",
-          "action": "Diwali ke baad MDR ke rules check karein. Tab tak, koi naya charge nahi lagega. Apne payment service provider se detail samjhein.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/finance/upi-mdr-select-merchant-transactions-deferred-diwali-businesses.html"
         }
       ]
     }
