@@ -1,6 +1,58 @@
 {
-  "last_updated": "2026-11-28T01:31:01.043Z",
+  "last_updated": "2026-11-29T01:30:59.763Z",
   "digests": [
+    {
+      "date": "2026-11-29",
+      "summary": "Aaj ke digest mein GST aur Income Tax ke kuch latest tribunal rulings hai - mainly ITC claim, e-way bill, reverse charge aur reassessment notice par clarity ayi hai. Official updates nahi aaye, mostly sab trade press se hai.",
+      "items": [
+        {
+          "category": "Ruling",
+          "headline": "IGST Credit galat head mein report hua toh penalty nahi: GSTAT",
+          "detail": "Agar kisi ne IGST credit galti se CGST/SGST head mein dal diya, lekin actual eligibility mein koi dikkat nahi hai, toh Section 73 ke tahat tax ya penalty nahi lagti. Sirf bonafide clerical error hone par relief milegi.",
+          "cga_view": "Agar aapne ITC galat head mein dikha diya hai, lekin sahi genuine claim hai, toh penalty ka dar kam hai. Lekin rectification file karna zaruri hai.",
+          "source_type": "trade",
+          "source_name": "taxscan.in",
+          "source_url": "https://www.taxscan.in/gst/wrongly-reporting-eligible-igst-credit-under-cgst-and-sgst-heads-does-not-amount-to-wrongful-availment-of-itc-gstat-read-order"
+        },
+        {
+          "category": "Ruling",
+          "headline": "GSTR-2A mein ITC dikha toh bhi time limit ki pabandi: GSTAT",
+          "detail": "Sirf GSTR-2A mein ITC dikhne se availment nahi hota. Section 16 ke prescribed samay tak ITC avail karna zaruri hai, warna GST demand adjust nahi hogi.",
+          "cga_view": "GSTR-2A check zaroor karein, lekin ITC claim statutory time mein hi file karein, warna credit ka loss ho sakta hai.",
+          "source_type": "trade",
+          "source_name": "taxscan.in",
+          "source_url": "https://www.taxscan.in/gst/itc-reflected-in-gstr-2a-cannot-be-adjusted-against-gst-demand-unless-availed-within-statutory-time-limit-gstat-read-order"
+        },
+        {
+          "category": "Ruling",
+          "headline": "GST e-way bill expire hua toh har case mein penalty nahi: GSTAT",
+          "detail": "Agar vehicle breakdown ya other genuine reason se e-way bill expire ho jata hai aur koi tax evasion nahi dikhta, toh Section 129 ke tahat penalty nahi lagni chahiye.",
+          "cga_view": "Agar transport mein delay ho jaye toh proof zarur sambhalein. E-way bill expiry par proper explanation de sakte hain.",
+          "source_type": "trade",
+          "source_name": "taxscan.in",
+          "source_url": "https://www.taxscan.in/gst/gst-e-way-bill-expiry-due-to-vehicle-breakdown-does-not-establish-intent-to-evade-tax-gstat-read-order"
+        },
+        {
+          "category": "Ruling",
+          "headline": "Reverse charge GST on freight: GTA status check hona zaruri - GSTAT",
+          "detail": "Jo bhi reverse charge mechanism mein GST lagta hai, uspe actual transportation cost aur kya wo Goods Transport Agency hai ya nahi, yeh verify karna padega. Presumptive demand of tax set aside kar diya gaya, fresh adjudication ki order hai.",
+          "cga_view": "Freight ke case mein proper vendor classification aur documentation check kar lein before paying RCM GST.",
+          "source_type": "trade",
+          "source_name": "taxscan.in",
+          "source_url": "https://www.taxscan.in/gst/gst-under-reverse-charge-on-freight-gstat-sets-aside-presumptive-tax-demand-orders-fresh-adjudication-to-determine-gta-status-read-order"
+        },
+        {
+          "category": "Ruling",
+          "headline": "Unawareness of TDS demand ho toh appeal mein delay condone ho sakta: ITAT",
+          "detail": "Agar assessee ko TDS demand ka pata nahi tha, toh appeal file karne mein delay ko Section 249(3) ke tehat condone kiya ja sakta hai. Tribunal ne relief di.",
+          "cga_view": "Agar TDS demand late pata chale, toh documentation ke saath appeal delay ki explanation file karein.",
+          "source_type": "trade",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/income-tax/unawareness-tds-demands-justify-appeal-delay-condonation-249-3-itat-agra.html"
+        }
+      ],
+      "due_dates": []
+    },
     {
       "date": "2026-11-28",
       "summary": "Aaj mainly GST ITC, registration cancellation aur kuch latest court rulings ki updates hai. Business owners ko ITC ke liye documents ready rakhne aur registration rules ke changes pe dhyaan dena chahiye.",
@@ -3167,67 +3219,6 @@
           "source_type": "trade",
           "source_name": "taxguru.in",
           "source_url": "https://taxguru.in/corporate-law/income-tax-refund-cannot-adjusted-against-pre-cirp-dues-ibc-moratorium-nclt-ahmedabad.html"
-        }
-      ],
-      "due_dates": []
-    },
-    {
-      "date": "2026-09-26",
-      "summary": "Aaj mostly High Court aur ITAT ke GST/Incometax decisions aaye hain. Koi nayi deadline nahi hai, lekin compliance aur notices pe kaafi focus hai.",
-      "items": [
-        {
-          "category": "Ruling",
-          "headline": "GST interest allowed, TDS interest disallowed: ITAT Indore",
-          "detail": "ITAT Indore ne GST pe interest allow kiya compensatory nature samajh ke, lekin delayed TDS interest disallow kar diya. Travel expense add back bhi delete ho gaya.",
-          "cga_view": "Agar aapke case mein GST interest ya TDS delay issue hai, toh apna calculation recent judgments ke hisaab se check karlo. Notice aane par proper reply tayyar rakho.",
-          "source_type": "trade",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/income-tax/gst-interest-allowed-delayed-tds-interest-disallowed-travel-addition-deleted-itat-indore.html"
-        },
-        {
-          "category": "Ruling",
-          "headline": "ITAT: Section 11 claim re-examined due to ITR-7 error",
-          "detail": "ITAT Rajkot ne ek trust ke Section 11 exemption claim ko wapas Assessing Officer ko bheja, kyunki ITR-7 mein galati thi. Officer ko ab fresh verify karna hai.",
-          "cga_view": "Trusts apna ITR dhyan se file karein aur galti ho toh rectification karva lein; AO se follow-up zaroor karein.",
-          "source_type": "trade",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/income-tax/itr-7-reporting-error-requires-fresh-examination-section-11-claim-itat-rajkot.html"
-        },
-        {
-          "category": "Ruling",
-          "headline": "Form 10-IC lapse ke bawajood 115BAA benefit possible: ITAT Mumbai",
-          "detail": "ITAT Mumbai bola ki agar Form 10-IC file karne mein procedural lapse hua, toh bhi Section 115BAA ka 22% tax rate consider ho sakta hai. Fresh chance diya.",
-          "cga_view": "Agar Form 10-IC filing miss kar di ho, toh abhi application ya rectification karne ki koshish karein. Kaam time pe karein, CA se consult karein.",
-          "source_type": "trade",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/income-tax/form-10-ic-procedural-lapse-cannot-deny-section-115baa-benefit-itat-mumbai.html"
-        },
-        {
-          "category": "Ruling",
-          "headline": "1 din delay se GST detention penalty void: J&K HC",
-          "detail": "J&K High Court ne ruling di hai ki agar Section 129(3) notice time se na mile, toh poora penalty proceeding hi khatam ho sakta hai. Yaha ek din delay hua tha.",
-          "cga_view": "GST detention ya penalty case mein notice ki date aur procedure verify karo; delay milta hai toh HC order ka reference de sakte ho.",
-          "source_type": "trade",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/goods-and-service-tax/day-delay-section-129-3-notice-vitiates-gst-proceedings-hc.html"
-        },
-        {
-          "category": "Ruling",
-          "headline": "Gujarat HC: Analysis na ho paaye toh GST demand action nahi",
-          "detail": "Gujarat HC ne interim relief diya kyunki GST e-way bill/invoice bohot zyada the aur analysis na ho paaya. Section 74 ka demand ruk gaya hai filhal.",
-          "cga_view": "Agar aapka GST demand bohot high volume data pe hai toh court mein interim protection mil sakti hai. Proper documentation ready rakhein.",
-          "source_type": "trade",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/goods-and-service-tax/voluminous-bill-analysis-prompts-interim-gst-protection-gujarat-hc.html"
-        },
-        {
-          "category": "Ruling",
-          "headline": "Delayed GST refund interest: Authority se pehle approach karein",
-          "detail": "Himachal Pradesh HC ne bola ki agar refund pe interest chahiye toh pehle GST authority ko application de. 60 din mein order aana chahiye.",
-          "cga_view": "Interest ke liye pehle proper application likhein aur department ko dein. Record sambhaal ke rakhein, 60 din ke andar response expect karein.",
-          "source_type": "trade",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/goods-and-service-tax/delayed-gst-refund-interest-claim-approach-authority-himachal-pradesh-hc.html"
         }
       ],
       "due_dates": []
