@@ -1,6 +1,85 @@
 {
-  "last_updated": "2026-11-29T01:30:59.763Z",
+  "last_updated": "2026-11-30T01:31:00.400Z",
   "digests": [
+    {
+      "date": "2026-11-30",
+      "summary": "Aaj mainly GST aur Income Tax se judi kuch important tribunal/court rulings aayi hain. Official government release nahi hai, lekin trade press sources ne rulings ki detail di hai.",
+      "items": [
+        {
+          "category": "GST",
+          "headline": "E-way bill expire hua to bhi penalty fix nahi",
+          "detail": "GSTAT Ernakulam ne bola ki e-way bill lapse hone par sirf is wajah se penalty nahi lagayi ja sakti jab tak tax chori ka irada sabit na ho.",
+          "cga_view": "Agar aapke e-way bill lapse ho gaye hain aur koi tax evasion nahi, to penalty ka risk kam hai. Par documentation hamesha ready rakho.",
+          "source_type": "trade",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/goods-and-service-tax/no-gst-penalty-bill-lapse-without-intention-evade-tax-gstat-ernakulam.html"
+        },
+        {
+          "category": "GST",
+          "headline": "Sirf e-way bill expire hone se GST evasion nahi maana jayega",
+          "detail": "GSTAT Varanasi ne bhi yahi kaha ki sirf e-way bill expire ho jana, bina aur evidence ke, GST evasion nahi maani jayegi.",
+          "cga_view": "Practical tip: E-way bill time pe renew karo, lekin agar expire ho bhi jaye, toh panic mat karo—clear records rakho.",
+          "source_type": "trade",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/goods-and-service-tax/mere-expiry-bill-cannot-establish-intention-evade-gst-gstat-varanasi.html"
+        },
+        {
+          "category": "GST",
+          "headline": "Unaccounted stock pe Section 130 ka case quash",
+          "detail": "GSTAT Varanasi ne Section 130 ke tahat unaccounted stock par confiscation proceedings ko khatam kiya, shayad procedural ya evidence ki wajah se.",
+          "cga_view": "Agar aap par aisa koi case aaye toh sabhi documents aur explanations ready rakho, tribunal ki recent rulings helpful ho sakti hain.",
+          "source_type": "trade",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/goods-and-service-tax/gstat-quashes-confiscation-proceedings-section-130-unaccounted-stock-gstat-varanasi.html"
+        },
+        {
+          "category": "GST",
+          "headline": "Form 26AS mismatch par GST demand quash",
+          "detail": "GSTAT Prayagraj ne 2.05 crore ka GST demand sirf consolidated Form 26AS mismatch ki wajah se khatam kiya.",
+          "cga_view": "Aapke GST records aur Form 26AS mein difference ho toh panic mat karo, justify karne ki full koshish karo.",
+          "source_type": "trade",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/goods-and-service-tax/gstat-prayagraj-quashes-rs-2-05-crore-gst-demand-based-consolidated-form-26as-mismatch.html"
+        },
+        {
+          "category": "Income Tax",
+          "headline": "Excel entries ko arbitrary 100 se multiply nahi kar sakte: ITAT",
+          "detail": "ITAT Delhi ne bola ki assessing officer seedhe-seedhe excel sheet entries ko 100 se multiply kar ke income nahi bana sakte.",
+          "cga_view": "Agar assessment mein aapke entries inflate ho rahe hain, toh yeh ruling dikhana useful hoga. Proper explanation ready rakho.",
+          "source_type": "trade",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/income-tax/excel-sheet-entries-cannot-arbitrarily-multiplied-100-itat-delhi.html"
+        },
+        {
+          "category": "Income Tax",
+          "headline": "AO ka arbitrary multiplication par rok: ITAT Delhi",
+          "detail": "ITAT Delhi ne confirm kiya ki Assessing Officer ko entries ko bina reason ke 100 times nahi multiply karna chahiye.",
+          "cga_view": "Duplicate hai par ek aur supporting ruling hai, toh aapke favour mein case strong ho sakta hai agar tax authorities aisa karein.",
+          "source_type": "trade",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/income-tax/ao-cannot-arbitrarily-multiply-excel-sheet-entries-100-itat-delhi.html"
+        },
+        {
+          "category": "Income Tax",
+          "headline": "Domestic roaming TDS Royalty nahi: ITAT Hyderabad",
+          "detail": "ITAT Hyderabad ne bola ki domestic roaming charges royalty nahi hain aur is par TDS nahi katega.",
+          "cga_view": "Agar telco services ya roaming bills hai toh TDS deduct karne ki zarurat nahi, par supporting documents sambhal ke rakho.",
+          "source_type": "trade",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/income-tax/domestic-roaming-charges-not-royalty-liable-tds-itat-hyderabad.html"
+        },
+        {
+          "category": "GST",
+          "headline": "Transitional credit nahi milne par Dell ko refund",
+          "detail": "Delhi HC ne Dell ko 3 crore ka GST refund diya kyunki transitional credit mechanism timely nahi implement hua tha.",
+          "cga_view": "Kisi ka old credit pending hai toh yeh order reference ke liye use kar sakte ho. Refund claim try karo.",
+          "source_type": "trade",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/goods-and-service-tax/delhi-hc-orders-rs-3-crore-gst-refund-dell-failure-operationalise-transitional-credit-mechanism.html"
+        }
+      ],
+      "due_dates": []
+    },
     {
       "date": "2026-11-29",
       "summary": "Aaj ke digest mein GST aur Income Tax ke kuch latest tribunal rulings hai - mainly ITC claim, e-way bill, reverse charge aur reassessment notice par clarity ayi hai. Official updates nahi aaye, mostly sab trade press se hai.",
@@ -3167,58 +3246,6 @@
           "source_type": "trade",
           "source_name": "taxscan.in",
           "source_url": "https://www.taxscan.in/other-taxations/mca-imposes-rs-15l-penalty-on-company-cfo-and-director-for-delay-appointing-company-secretary"
-        }
-      ],
-      "due_dates": []
-    },
-    {
-      "date": "2026-10-01",
-      "summary": "Aaj ke digest mein GST court decisions, Income Tax ke ITAT rulings, aur NCLT ka ek important order cover kiya gaya hai. Sab updates compliance ya litigation se jude hain, business owners aur accountants dono ko practical implications samajh aayenge.",
-      "items": [
-        {
-          "category": "Ruling",
-          "headline": "Section 74 GST Demand Invalid Without Show Cause Notice",
-          "detail": "GSTAT Kolkata ne bola ki agar GST Section 74 ke demand notice ke liye mandatory Show Cause Notice (SCN) issue nahi hota, to poori demand void hai. Sirf hearing ya communication SCN ka substitute nahi hai.",
-          "cga_view": "Agar aapko GST demand bina SCN mila hai, to uske khilaaf turant legal remedy consider karo. Bina SCN action null ho sakta hai—document sambhal ke rakho.",
-          "source_type": "trade",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/goods-and-service-tax/section-74-demand-without-mandatory-show-notice-invalid-gstat-kolkata.html"
-        },
-        {
-          "category": "Income Tax",
-          "headline": "Mere Form 26AS & ITR Difference Par Addition Nahi Banegi",
-          "detail": "ITAT ne bola ki agar Form 26AS aur ITR mein salary numbers alag hain, sirf isi base par addition nahi ki ja sakti jab tak Form 16 se exempt components samjha diya gaya ho.",
-          "cga_view": "Salary details ko Form 16, 26AS, aur ITR me match karao. Agar difference hai to CA se explanation prepare kara lo, unnecessary demand se bachne ke liye.",
-          "source_type": "trade",
-          "source_name": "taxscan.in",
-          "source_url": "https://www.taxscan.in/income-tax/mere-difference-between-gross-receipts-reported-in-form-26as-and-taxable-salary-disclosed-in-itr-cannot-justify-addition-itat"
-        },
-        {
-          "category": "Ruling",
-          "headline": "GST Proceeding Bar Sirf Same Matter Pe Lagti Hai: Delhi HC",
-          "detail": "Delhi High Court ne clarify kiya ki Section 6(2)(b) CGST ki bar sirf tab apply hoti hai jab dono parallel proceedings exactly same subject matter pe ho. Sirf same taxpayer hone se bar nahi lagegi.",
-          "cga_view": "Agar aap pe kayi GST authorities se notices aaye hain, subject matter cross-check karo. Complete overlap na ho to proceedings challenge karna tough hoga.",
-          "source_type": "trade",
-          "source_name": "taxscan.in",
-          "source_url": "https://www.taxscan.in/gst/section-62b-cgst-bar-applies-only-when-parallel-proceedings-concern-same-subject-matter-delhi-hc-read-order"
-        },
-        {
-          "category": "Ruling",
-          "headline": "ITR Delay Condone Ho Sakta Hai Genuine Medical Urgency Mein",
-          "detail": "Karnataka HC ne decide kiya ki wife ki pregnancy-related emergency ek valid ground hai ITR late filing ki condonation ke liye.",
-          "cga_view": "Agar genuine medical emergency thi toh delay application file karte waqt proofs attach karo. Medical records bhejna mat bhoolo.",
-          "source_type": "trade",
-          "source_name": "taxscan.in",
-          "source_url": "https://www.taxscan.in/income-tax/wifes-pregnancy-related-medical-emergency-can-justify-condonation-of-itr-delay-karnataka-hc"
-        },
-        {
-          "category": "Ruling",
-          "headline": "Income Tax Refund Pre-CIRP Dues Pe Adjust Nahi Ho Sakta: NCLT",
-          "detail": "NCLT Ahmedabad ne bola ki IBC moratorium (Section 14) ke dauraan income tax refund ko pre-CIRP dues adjust karna allowed nahi hai, adjustment set aside ho gaya.",
-          "cga_view": "Agar company CIRP mein hai toh refund adjustment ka objection zarur file karo. CIRP companies ke liye direct cash inflow ho sakta hai.",
-          "source_type": "trade",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/corporate-law/income-tax-refund-cannot-adjusted-against-pre-cirp-dues-ibc-moratorium-nclt-ahmedabad.html"
         }
       ],
       "due_dates": []
