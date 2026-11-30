@@ -1,6 +1,95 @@
 {
-  "last_updated": "2026-11-29T02:15:25.531Z",
+  "last_updated": "2026-11-30T02:15:27.699Z",
   "days": [
+    {
+      "date": "2026-11-30",
+      "items": [
+        {
+          "cat": "RBI Policy",
+          "authority": "Reserve Bank of India",
+          "ref": "",
+          "headline": "Payment Banks mein suspicious debit pe nayi SOP",
+          "effective": "01-07-2027",
+          "what": "RBI ne Payment Banks ke liye ek time-bound Standard Operating Procedure (SOP) jari ki hai. Agar koi transaction ya account bahut suspicious lagta hai to debit hold lagane ka process ab fixed timeline ke hisaab se hoga.",
+          "who": "Payment Banks aur unke account holders jinke transactions suspicious paaye ja rahe hain.",
+          "action": "Aap Payment Bank ki KYC policy aur nayi SOP ko samjhein. Suspicious activity notice mile to turant clarification ya required document collect kar ke Bank ko submit karein.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/rbi/rbi-payment-banks-kyc-amendment-directions-2026-debit-hold-sop.html"
+        },
+        {
+          "cat": "RBI Policy",
+          "authority": "Reserve Bank of India",
+          "ref": "",
+          "headline": "Urban Co-op Banks: suspicious transactions pe naya SOP",
+          "effective": "01-07-2027",
+          "what": "RBI ne Urban Co-operative Banks ke liye suspicious accounts, debit hold, police reporting aur grievance redressal ka time-bound SOP lagu kiya hai. Isse process zyada transparent aur tez ho jayega.",
+          "who": "Urban Co-operative Banks aur unke customers, especially jinke accounts ya transactions suspicious hain.",
+          "action": "Aap apne account activity monitor karein. Agar Bank se koi suspicious activity notice aaye to journal response den aur SOP samjhe.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/rbi/rbi-urban-operative-banks-customer-amendment-directions-2026.html"
+        },
+        {
+          "cat": "RBI Policy",
+          "authority": "Reserve Bank of India",
+          "ref": "",
+          "headline": "Small Finance Banks mein suspicious debit pe nayi guideline",
+          "effective": "01-07-2027",
+          "what": "RBI ne Small Finance Banks ke liye suspicious accounts aur transactions ke liye ek time-bound SOP mandatory kiya hai. Banks yeh pehle bhi lagu kar sakte hain.",
+          "who": "Small Finance Banks aur unke account holders jinke accounts pe suspicious transaction hai.",
+          "action": "Jab bhi aapko Bank se suspicious transaction ka alert mile, notice padhein aur required document Bank ko time se dein.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/rbi/rbi-small-finance-banks-kyc-amendment-directions-2026-debit-hold-sop.html"
+        },
+        {
+          "cat": "RBI Policy",
+          "authority": "Reserve Bank of India",
+          "ref": "",
+          "headline": "Commercial Banks: suspicious account action ka naya SOP",
+          "effective": "01-07-2027",
+          "what": "RBI ne Commercial Banks mein suspicious accounts, debit hold, customer ko notification, police reporting aur grievance redressal ke liye time-bound SOP lagu kiya hai. Isse processes clear rahenge.",
+          "who": "Commercial Banks ke customers aur banks khud, jinke transactions ya accounts suspicious notice hue hain.",
+          "action": "Apni account activity par nazar rakhein. Notice aaye to required document bank ko turant bhejein aur SOP follow karein.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/rbi/rbi-commercial-banks-customer-amendment-directions-2026.html"
+        },
+        {
+          "cat": "RBI Policy",
+          "authority": "Reserve Bank of India",
+          "ref": "",
+          "headline": "Regional Rural Banks par suspicious debit pe naya SOP",
+          "effective": "01-07-2027",
+          "what": "RBI ne Regional Rural Banks ke liye bhi suspicious transactions aur accounts par debit hold SOP fix kiya hai. Isse process jaldi aur fixed timeline mein hoga.",
+          "who": "Regional Rural Banks aur unke account holders jinpe suspicious transactions identify hue hain.",
+          "action": "Aap apne account mein suspicious notice aaye to Bank ki guideline padhein. Required clarification ya documents dene ke liye ready rahein.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/rbi/rbi-regional-rural-banks-kyc-amendment-directions-2026-debit-hold-sop.html"
+        },
+        {
+          "cat": "RBI Policy",
+          "authority": "Reserve Bank of India",
+          "ref": "",
+          "headline": "Local Area Banks: Suspicious accounts pe debit hold SOP",
+          "effective": "01-07-2027",
+          "what": "RBI ne Local Area Banks ke liye bhi suspicious accounts, debit hold, police reporting aur customer grievances ka time-bound SOP mandatory kiya hai.",
+          "who": "Local Area Banks aur unke account holders jinpe koi suspicious activity notice hui ho.",
+          "action": "Account mein suspicious activity alert milne par Bank ki SOP samjhein aur required clarification de.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/rbi/rbi-local-area-banks-customer-amendment-directions-2026.html"
+        },
+        {
+          "cat": "SEBI",
+          "authority": "SEBI",
+          "ref": "",
+          "headline": "SEBI ne IPO Grey Market Premium par advisory jari ki",
+          "effective": "",
+          "what": "SEBI ne unregulated pre-listing premium jo 'Grey Market Premium' (GMP) ke naam se chalta hai, uspar advisory jari ki hai. IPO se pehle, GMP legal ya official nahi hai.",
+          "who": "IPO investors, brokers aur intermediaries jo Grey Market Premium ke basis pe decision lete hain.",
+          "action": "IPO mein invest karte samay sirf official channel ka use karein. Grey Market Premium pe bharosa na karein; SEBI ki advisory padhein.",
+          "source_name": "sebi.gov.in",
+          "source_url": "https://www.sebi.gov.in/media-and-notifications/press-releases/nov-2026/advisory-regarding-unregulated-pre-listing-premium-often-called-as-grey-market-premium-gmp-for-upcoming-initial-public-offers-ipos-_105942.html"
+        }
+      ]
+    },
     {
       "date": "2026-11-29",
       "items": [
@@ -2834,71 +2923,6 @@
           "action": "Agar aap AIF manage karte hain ya invest karne ki soch rahe hain, toh naya investor criteria aur dispute process samajh lo. Documentation update kar lo.",
           "source_name": "taxguru.in",
           "source_url": "https://taxguru.in/sebi/sebi-aif-amendment-2026-accredited-investor-criteria-dispute-resolution-rules.html"
-        }
-      ]
-    },
-    {
-      "date": "2026-10-16",
-      "items": [
-        {
-          "cat": "SEBI",
-          "authority": "SEBI",
-          "ref": "",
-          "headline": "SEBI ne SME IPO ke rules badalne ka proposal diya",
-          "effective": "",
-          "what": "SEBI ne October 2026 mein SME IPOs ke liye naye proposal laaye hain. Inmein market-cap eligibility, ₹3 crore operating profit, QIB allotment, lock-in, trading lots aur migration rules ka mention hai.",
-          "who": "SMEs jo IPO lane ki soch rahe hain ya process mein hain. Unke advisors aur investors bhi affected hain.",
-          "action": "Agar SME IPO la rahe ho ya planning kar rahe ho, apne merchant banker se naya eligibility aur allotment process samjho. Naye profitability aur market-cap requirements check karo.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/sebi/sebi-proposes-major-sme-ipo-reforms-eligibility-profitability-allotment-migration.html"
-        },
-        {
-          "cat": "SEBI",
-          "authority": "SEBI",
-          "ref": "",
-          "headline": "SEBI Research Analyst registration ka guide update",
-          "effective": "",
-          "what": "SEBI Research Analyst registration ke liye eligibility, NISM certificate, documents, fees aur RAASB deposit ki full guide aayi hai. Form A aur compliance process bhi include hai.",
-          "who": "Research analyst banna chahte candidates ya firms, aur jo already registered hain.",
-          "action": "Agar Research Analyst banna hai, to NISM certificate, Form A aur sab documents ready rakho. Registration fees aur compliance ki detail padh lo. Apne compliance officer ya consultant se process verify kar lo.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/sebi/sebi-research-analyst-registration-eligibility-nism-certification-documents-fees-compliance.html"
-        },
-        {
-          "cat": "Loan",
-          "authority": "RBI",
-          "ref": "",
-          "headline": "RBI ne import payments aur IDPMS ke naye rules lagu kiye",
-          "effective": "01-10-2026",
-          "what": "RBI ne import ka paisa bhejne ki process update ki hai. Ab contract-based payment, ₹10 lakh ke IDPMS closure, advance payments, guarantees, GST, TDS aur accounting par naye rules hai. Ye rules 1 October 2026 se lagu ho gaye hain.",
-          "who": "Import karne wale businesses, unke CA, CS aur accountants.",
-          "action": "Agar aap import karte ho, to bank se IDPMS closure aur payment ka latest process samjho. GST, TDS aur advance ke naye rules CA se check kar lo. Saare compliance timely complete karo.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/rbi/rbi-import-payments-idpms-october-2026-fema-rules-advances-gst-tax.html"
-        },
-        {
-          "cat": "Scheme",
-          "authority": "RBI",
-          "ref": "",
-          "headline": "RBI Liberalised Remittance Scheme 2026 guide nikali gayi",
-          "effective": "",
-          "what": "RBI ne LRS 2026 ka guide issue kiya hai. Ismein USD 250,000 annual limit, remittances, forex restrictions, TCS rates, Form A2, Schedule FA aur foreign asset reporting details hai.",
-          "who": "Individuals ya businesses jo foreign remittance karte hain ya assets rakhte hain bahar.",
-          "action": "Aapko apni remittance planning mei LRS ki limit, Form A2 aur TCS ka dhyan rakhna hai. Income tax return file karte waqt Schedule FA aur overseas asset reporting sahi karo.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/finance/rbi-liberalised-remittance-scheme-2026-usd-250-000-limit-form-a2-tcs-fema-foreign-asset-reporting.html"
-        },
-        {
-          "cat": "RBI Policy",
-          "authority": "RBI",
-          "ref": "RBI/2026-27/293 A.P. (DIR Series) Circular No. 27",
-          "headline": "RBI ne NDDC INR contracts ke rules badle",
-          "effective": "12-10-2026",
-          "what": "Ab Authorised Dealer banks INR wale Non-Deliverable Derivative Contracts (NDDC) non-resident users ko sirf hedging ke liye offer kar sakte hain. Pehle koi purpose restriction nahi thi, ab sirf hedging allowed hai.",
-          "who": "Authorised Dealer Category-I banks aur IFSC Banking Units jo NDDC offer karte hain, aur unke videshi clients.",
-          "action": "Agar aap NDDC INR contracts deal karte hain, to ensure karo ki saare naye hedge-specific guidelines follow ho rahe hain. Non-resident clients ko ijjat se changes batao. Compliance aur documentation update karo.",
-          "source_name": "rbi.org.in",
-          "source_url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13739&Mode=0"
         }
       ]
     }
