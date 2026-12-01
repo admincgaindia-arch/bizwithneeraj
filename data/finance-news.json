@@ -1,6 +1,95 @@
 {
-  "last_updated": "2026-11-30T02:15:27.699Z",
+  "last_updated": "2026-12-01T02:15:28.073Z",
   "days": [
+    {
+      "date": "2026-12-01",
+      "items": [
+        {
+          "cat": "RBI Policy",
+          "authority": "Reserve Bank of India",
+          "ref": "",
+          "headline": "RBI ne Urban Co-Operative Banks ke liye nayi guidelines jari ki",
+          "effective": "",
+          "what": "RBI ne urban co-operative banks ke licensing, scheduling aur regulatory framework ke liye naye guidelines laaye hain. Minimum ₹10,000 crore deposit, ₹300 crore net worth aur 12% CRAR ka rule hai. 4-tier regulatory framework bhi include hai.",
+          "who": "Urban co-operative banks aur jo naye bank shuru karna chahte hain.",
+          "action": "Agar aap UCBs mein kaam karte hain, to apni compliance team se nayi guidelines ki detail padhein aur management ko update karein.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/rbi/rbi-issues-2026-guidelines-tap-licensing-scheduling-regulatory-classification-urban-operative-banks.html"
+        },
+        {
+          "cat": "Loan",
+          "authority": "Reserve Bank of India",
+          "ref": "",
+          "headline": "RBI ne 2026 ke liye Money Market Directions jari kiye",
+          "effective": "",
+          "what": "RBI ne call, notice aur term money market ke liye naye rules diye hain. Isme eligible participants, borrowing ki limits, trading hours aur reporting include hai. Purane circulars cancel ho gaye hain.",
+          "who": "Banks, financial institutions aur money market mein participate karne wale entities.",
+          "action": "Aapki treasury ya compliance team se naya circular padh kar apne process ko update karen.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/rbi/reserve-bank-india-call-notice-term-money-markets-directions-2026.html"
+        },
+        {
+          "cat": "RBI Policy",
+          "authority": "City Union Bank",
+          "ref": "",
+          "headline": "City Union Bank ka Tax Saver Deposit: 5 saal lock-in aur Section 123",
+          "effective": "",
+          "what": "CUB ne Tax Saver Silver aur Gold deposit ka guide diya hai. 6.75% rate, 5 saal lock-in, section 123 deduction, taxable interest aur DICGC cover milega.",
+          "who": "Jo log tax saver deposit kholna chahte hain, salaried ya business persons dono.",
+          "action": "Tax saving ke liye CUB branch ya website par interest rate, TDS aur Section 123 ki eligibility check karen.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/finance/city-union-bank-income-tax-saver-deposit-6-75-percent-rate-year-lock-tax-dicgc-cover.html"
+        },
+        {
+          "cat": "RBI Policy",
+          "authority": "Karur Vysya Bank",
+          "ref": "",
+          "headline": "KVB Tax Saving Deposit: 5 year lock-in, 123 deduction aur DICGC",
+          "effective": "",
+          "what": "Karur Vysya Bank ne Tax Saving Deposit ki guide di hai. 6.55% general rate, 7.05% senior rate, 5 year lock-in, section 123 deduction, TDS aur DICGC cover hai.",
+          "who": "Individuals jo tax saving deposit option dekh rahe hain.",
+          "action": "Branch ya net banking par jaakar rate aur section 123 ki eligibility detail check karen.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/finance/kvb-tax-saving-deposit-6-55-percent-rate-year-lock-tax-dicgc-cover.html"
+        },
+        {
+          "cat": "RBI Policy",
+          "authority": "Federal Bank",
+          "ref": "",
+          "headline": "Federal Bank Tax Saving Deposit: 5 saal ki fixing aur DICGC cover",
+          "effective": "12 November 2026",
+          "what": "Federal Bank ne five-year tax saving deposit ka guide diya hai. 6.60% aur 7.20% rates, section 123, TDS aur DICGC cover shamil hain. 12 November 2026 se lagu.",
+          "who": "Log jo fixed deposit mein tax saving chaahte hain.",
+          "action": "Bank branch ya website par rates, lock-in aur section 123 deduction ki shartein check karen.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/finance/federal-bank-tax-savings-deposit-5-year-rates-lock-tax-dicgc-rules.html"
+        },
+        {
+          "cat": "RBI Policy",
+          "authority": "DBS Bank India",
+          "ref": "",
+          "headline": "DBS Bank India outward remittance ki detail guide aayi",
+          "effective": "",
+          "what": "DBS Bank India ne outward remittance ke liye LRS, KYC, pricing, settlement, GST, TCS aur customer complaints ka detail diya hai.",
+          "who": "Jo customers DBS Bank India se international payment bhejna chahte hain.",
+          "action": "Remittance se pehle LRS documents, pricing aur TCS rules DBS branch ya website se confirm karein.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/finance/dbs-bank-india-outward-remittance-lrs-scope-kyc-costs-settlement-grievance-tcs.html"
+        },
+        {
+          "cat": "SEBI",
+          "authority": "SEBI",
+          "ref": "",
+          "headline": "IPO Grey Market Premium par SEBI ne advisory di",
+          "effective": "",
+          "what": "SEBI ne initial public offers ke liye grey market premium (GMP) yaani IPO se pehle milne wale unofficial premium par advisory jari ki hai.",
+          "who": "IPO investors aur intermediaries jo GMP par deal karte hain.",
+          "action": "GMP se related advisory aur risk ko dhyan se padhein. Investing ya trading se pehle SEBI advisory par dhyan dein.",
+          "source_name": "sebi.gov.in",
+          "source_url": "https://www.sebi.gov.in/media-and-notifications/press-releases/nov-2026/advisory-regarding-unregulated-pre-listing-premium-often-called-as-grey-market-premium-gmp-for-upcoming-initial-public-offers-ipos-_105942.html"
+        }
+      ]
+    },
     {
       "date": "2026-11-30",
       "items": [
@@ -2870,59 +2959,6 @@
           "action": "Agar aap listed company mein compliance dekhte hain, toh nayi listing requirement ko dekhein aur future issuances ka process accordingly update karen.",
           "source_name": "taxguru.in",
           "source_url": "https://taxguru.in/sebi/sebi-amends-regulation-62a-mandatory-listing-subsequent-non-convertible-debt-securities.html"
-        }
-      ]
-    },
-    {
-      "date": "2026-10-17",
-      "items": [
-        {
-          "cat": "Scheme",
-          "authority": "Reserve Bank of India",
-          "ref": "F.No. 4(4)-B(W&M)/2020",
-          "headline": "Sovereign Gold Bond Series VII ka premature redemption 19 Oct ko",
-          "effective": "2026-10-19",
-          "what": "Sovereign Gold Bond 2020-21 Series VII ka premature redemption allowed hai 5 saal ke baad. Is batch ka redemption 19 October 2026 ko hoga, kyunki 20 October holiday hai. Redemption price ₹14,614 per unit hai, jo last 3 din ke average gold rate par depend karta hai.",
-          "who": "Un logon par jinke paas SGB 2020-21 Series VII bond hai.",
-          "action": "Agar aapke paas ye bond hai aur 5 saal ho gaye hain, toh 19 October 2026 ko bank/DP se redemption request daal sakte ho. Redemption price check kar lo aur required documents ready rakkho.",
-          "source_name": "rbi.org.in",
-          "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=63822"
-        },
-        {
-          "cat": "SEBI",
-          "authority": "SEBI",
-          "ref": "",
-          "headline": "Non-convertible debt securities ka naya listing rule",
-          "effective": "",
-          "what": "SEBI ne Regulation 62A amend kiya hai. Ab kuch listed companies ko jo naye non-convertible debt securities issue karte hain, unhe bhi list karna zaroori ho gaya hai.",
-          "who": "Woh listed companies jo naye non-convertible debt securities issue karti hain.",
-          "action": "Agar aap listed company mein compliance handle karte hain, toh non-convertible debt issue se pehle listing ki new requirement poori karna jaroori hai.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/sebi/sebi-amends-regulation-62a-mandatory-listing-subsequent-non-convertible-debt-securities.html"
-        },
-        {
-          "cat": "SEBI",
-          "authority": "SEBI",
-          "ref": "",
-          "headline": "REIT rules mein naye change: Depository receipts & sponsor exit",
-          "effective": "",
-          "what": "SEBI ne REIT Regulations ko amend kiya hai. Ab REITs depository receipts issue kar sakte hain. Unitholder voting aur sponsor ke exit rules bhi revise hue hain.",
-          "who": "Real Estate Investment Trusts (REITs) aur unke investors par lagu ho raha hai.",
-          "action": "REIT structure ya investment mein interest hai to naye rules padho, sponsor exit aur voting rights check karo. Compliance team ko update karo.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/sebi/sebi-reit-amendment-2026-depository-receipts-sponsor-exit-voting-rules.html"
-        },
-        {
-          "cat": "SEBI",
-          "authority": "SEBI",
-          "ref": "",
-          "headline": "SEBI ne AIF rules mein naya accredited investor criteria laya",
-          "effective": "",
-          "what": "AIF Regulations mein changes laye gaye hain. Ab accredited investor banne ke liye securities market exposure ka naya criteria lagega. Dispute resolution rules bhi update hue hain.",
-          "who": "Alternative Investment Funds (AIFs) aur naya capital raise karne wale funds/investors.",
-          "action": "Agar aap AIF manage karte hain ya invest karne ki soch rahe hain, toh naya investor criteria aur dispute process samajh lo. Documentation update kar lo.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/sebi/sebi-aif-amendment-2026-accredited-investor-criteria-dispute-resolution-rules.html"
         }
       ]
     }
