@@ -1,6 +1,91 @@
 {
-  "last_updated": "2026-11-30T02:00:24.269Z",
+  "last_updated": "2026-12-01T02:00:25.810Z",
   "days": [
+    {
+      "date": "2026-12-01",
+      "cases": [
+        {
+          "law": "Income Tax",
+          "court": "ITAT Mumbai",
+          "case_name": "DCIT Vs JSW Jaigarh Port Limited (ITAT Mumbai)",
+          "appeal_number": "",
+          "judgment_date": "",
+          "assessment_year": "2016-17",
+          "section": "",
+          "facts": "JSW Jaigarh Port Ltd ka case tha. Transfer pricing officer ne Rs. 22.93 crore ka adjustment kiya tha. Company ne mirror transactions dikhaye the aur bola dono side same impact hai (revenue neutral).",
+          "issue": "Kya transfer pricing adjustment sahi tha jab dono parties pe neutral effect hai?",
+          "held": "ITAT ne bola jab paisa dono taraf ek hi group mein ghoom raha hai aur net tax effect zero hai, to itna bada adjustment galat hai. Mirror transactions hone par aisa adjustment nahi ho sakta.",
+          "outcome": "Assessee",
+          "takeaway": "Agar aapke group mein paisa idhar-udhar sirf books ke liye ghoom raha hai aur net effect zero hai, to adjustment ke against proof dikhana zaroori hai – proper documents pakka rakhna.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/income-tax/itat-mumbai-upholds-deletion-rs-22-93-crore-transfer-pricing-adjustments-revenue-neutrality-mirror-transactions.html"
+        },
+        {
+          "law": "Income Tax",
+          "court": "ITAT Rajkot",
+          "case_name": "Mukesh Manekchand Sheth Vs DCIT/ACIT (ITAT Rajkot)",
+          "appeal_number": "",
+          "judgment_date": "",
+          "assessment_year": "",
+          "section": "Section 149",
+          "facts": "Mukesh Manekchand Sheth ka case tha. Income Tax Department ne reassessment ka notice bheja parunhone bata nahi paaye ki kitni income chhupai gayi aur section 149 ki condition fulfil hui ya nahi.",
+          "issue": "Kya bina exact escaped income bataye reassessment valid hai?",
+          "held": "ITAT ne reassessment radd kar diya kyunki department bata nahin paaya ki kitni income chhupi hai. Section 149 (old case kholne ki limit) ki shartein bhi nahi batayi gayi thi.",
+          "outcome": "Assessee",
+          "takeaway": "Jab notice mile, check karo ki yeh likha hai ki kitni income escape hui aur section 149 ki conditions fulfill hui ya nahi. Nahi hai to challenge kar sakte ho.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/income-tax/reassessment-quashed-failure-quantify-escaped-income-establish-section-149-conditions-itat-rajkot.html"
+        },
+        {
+          "law": "Income Tax",
+          "court": "ITAT Chennai",
+          "case_name": "ITO Vs Thirunavukarasu Janarthanan (ITAT Chennai)",
+          "appeal_number": "",
+          "judgment_date": "",
+          "assessment_year": "2018-19",
+          "section": "Section 69A",
+          "facts": "Thirunavukarasu Janarthanan ka case tha. Unke khilaaf Rs. 1.33 crore ka addition kiya gaya under Section 69A (unexplained money), magar unko saamne wale ki cross-examination ka mauka nahi diya gaya.",
+          "issue": "Kya bina cross-examination ka mauka diye addition valid hai?",
+          "held": "ITAT ne addition hata diya. Bola jab tak aapko cross-examination ka full mauka nahi milega, aise hi kisi statement pe aappe addition nahi ho sakta.",
+          "outcome": "Assessee",
+          "takeaway": "Agar aapke case mein kisi aur ke statement pe addition ho raha hai, judge se cross-examination ka mauka zaroor mango.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/income-tax/itat-chennai-deletes-rs-1-33-crore-addition-section-69a-denial-cross-examination.html"
+        },
+        {
+          "law": "Income Tax",
+          "court": "ITAT Bangalore",
+          "case_name": "Sarakki Educational Society Vs ITO (Exemptions) (ITAT Bangalore)",
+          "appeal_number": "",
+          "judgment_date": "",
+          "assessment_year": "2017-18",
+          "section": "",
+          "facts": "Sarakki Educational Society ka case tha, jo school chalate hain. AO ne unke management fees ko arbitrary profit margin laga ke disallow kar diya.",
+          "issue": "Kya bina proper basis ke management fees disallow ki ja sakti hai?",
+          "held": "ITAT ne bola ki management fees disallow karne ke liye koi scientific ya logical calculation zaruri hai. Sirf andaz se margin laga ke disallow nahi kar sakte.",
+          "outcome": "Assessee",
+          "takeaway": "Aapke business expenses pe if AO andaz se amount disallow kare, toh proof maang sakte ho ki calculation kis basis pe ki gayi hai.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/income-tax/school-management-fees-cannot-disallowed-arbitrary-profit-margin-itat-bangalore.html"
+        },
+        {
+          "law": "Income Tax",
+          "court": "ITAT Ahmedabad",
+          "case_name": "AIA Engineering Ltd Vs PCIT (ITAT Ahmedabad)",
+          "appeal_number": "",
+          "judgment_date": "",
+          "assessment_year": "2017-18",
+          "section": "Section 80G",
+          "facts": "AIA Engineering Ltd ka case tha. AO ne CSR donation ke liye Section 80G (donation deduction) allow kar diya. PCIT ne bola revision chahiye kyunki csr ki deduction par clarity nahi thi.",
+          "issue": "Kya AO ke examine karne ke baad bhi revision possible hai?",
+          "held": "ITAT ne bola ki AO ne facts jaanch liye the aur deduction sahi di thi. Sirf is basis par revision nahi ho sakta ki pcit ko dusra view hai.",
+          "outcome": "Assessee",
+          "takeaway": "Agar AO aapki CSR ya 80G deduction examine kar chuka hai, toh PCIT ki sirf alag opinion pe revision nahi ho sakti.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/income-tax/itat-ahmedabad-quashes-section-263-revision-section-80g-deduction-csr-donations.html"
+        }
+      ]
+    },
     {
       "date": "2026-11-30",
       "cases": [
@@ -4394,91 +4479,6 @@
           "takeaway": "Agar loan par clear dispute hai to direct insolvency proceedings nahi ho sakte. Proper documentation aur dispute ka record maintain karo.",
           "source_name": "taxguru.in",
           "source_url": "https://taxguru.in/corporate-law/nclt-guwahati-dismisses-srei-section-7-petition-against-kitply-industries.html"
-        }
-      ]
-    },
-    {
-      "date": "2026-10-17",
-      "cases": [
-        {
-          "law": "Income Tax",
-          "court": "Chhattisgarh High Court",
-          "case_name": "Sharda Jain Vs PCIT-1 (Chhattisgarh High Court)",
-          "appeal_number": "",
-          "judgment_date": "",
-          "assessment_year": "",
-          "section": "Section 148A(d), Section 148",
-          "facts": "Madam Sharda Jain ke case mein department ne assessment year 2015-16 ke liye 1 April 2021 ke baad naya reassessment notice bheja. Supreme Court ke TOLA limitation ke rules ke baad bhi aisa kiya.",
-          "issue": "Kya 1 April 2021 ke baad reassessment ka notice valid hai?",
-          "held": "Court ne bola ki ye notice illegal hai. Supreme Court ke order ke baad department aise notice nahi bhej sakta tha. Section 148A(d) orders aur Section 148 notices radd kar diye.",
-          "outcome": "Assessee",
-          "takeaway": "Agar aapko 1 April 2021 ke baad ka assessment notice mila hai to Supreme Court ki TOLA limitation check karo. Ho sakta hai notice invalid ho.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/income-tax/ay-2015-16-reassessment-notices-issued-1-april-2021-quashed-chhattisgarh-hc.html"
-        },
-        {
-          "law": "Income Tax",
-          "court": "ITAT Hyderabad",
-          "case_name": "ITO Vs NSL Nagapatnam Power Ventures Private Limited (ITAT Hyderabad)",
-          "appeal_number": "",
-          "judgment_date": "",
-          "assessment_year": "2017-18",
-          "section": "Section 14A",
-          "facts": "NSL Nagapatnam Power ne 2017-18 mein koi exempt income nahi dikhayi thi. Department ne phir bhi Rs. 3.60 crore Section 14A ke under disallow kar diya.",
-          "issue": "Jab exempt income hi nahi hai to Section 14A ka disallowance ho sakta hai kya?",
-          "held": "ITAT ne clear bola ki jab exempt income nahi hai to Section 14A disallowance nahi lag sakta. Jo 2022 mein law badla hai uska purane years par effect nahi hai.",
-          "outcome": "Assessee",
-          "takeaway": "Agar exempt income nahi hai to Section 14A ka disallowance nahin lagega, Finance Act 2022 ka amendment sirf future par lagega.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/income-tax/no-section-14a-disallowance-without-exempt-income-itat-deletes-rs-3-60-crore-addition.html"
-        },
-        {
-          "law": "Income Tax",
-          "court": "ITAT Rajkot",
-          "case_name": "Aditya Plastic Vs ITO (ITAT Rajkot)",
-          "appeal_number": "",
-          "judgment_date": "",
-          "assessment_year": "2013-14",
-          "section": "Section 151, Section 271(1)(b)",
-          "facts": "Aditya Plastic ke reassessment approval par officer ka sign nahi tha, na hi usme DIN (Document Identification Number) tha. Department ne assessment khola aur penalty bhi laga di.",
-          "issue": "Kya bina sahi approval ke reassessment valid hai?",
-          "held": "ITAT ne bola ki bina proper sign aur DIN ke approval valid nahi. Isliye reassessment aur penalty dono radd kar diye.",
-          "outcome": "Assessee",
-          "takeaway": "Reassessment approval mein officer ka sign aur DIN hona zaroori hai. Nahi hai to pura case gir sakta hai.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/income-tax/reassessment-quashed-invalid-section-151-approval-itat-rajkot.html"
-        },
-        {
-          "law": "Income Tax",
-          "court": "ITAT Hyderabad",
-          "case_name": "Biophore India Pharmaceuticals Private Limited Vs DCIT (ITAT Hyderabad)",
-          "appeal_number": "",
-          "judgment_date": "",
-          "assessment_year": "2020-21",
-          "section": "Section 263, Section 14A",
-          "facts": "Biophore India Pharmaceuticals ko department ne Section 263 lagaya aur Rs. 32.50 lakh ka Section 14A disallowance bola jabki koi exempt income nahi thi.",
-          "issue": "Kya Section 263 ka revision chal sakta hai jab exempt income hi nahi thi?",
-          "held": "ITAT Hyderabad ne Section 263 revision radd kar diya. Bola ki 2022 ka amendment prospective hai aur bina exempt income ke Section 14A nahi lagta.",
-          "outcome": "Assessee",
-          "takeaway": "Exempt income na ho to AO Section 14A disallowance par Section 263 lagaye to usko challenge kar sakte ho.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/income-tax/section-263-revision-section-14a-disallowance-without-exempt-income-quashed-itat-hyderabad.html"
-        },
-        {
-          "law": "Income Tax",
-          "court": "ITAT Delhi",
-          "case_name": "Sanjay Kalsi Vs Central Circle-04 (ITAT Delhi)",
-          "appeal_number": "",
-          "judgment_date": "",
-          "assessment_year": "2020-21",
-          "section": "Section 271DA",
-          "facts": "Sanjay Kalsi par Rs. 14.96 lakh ki Section 271DA penalty laga di gayi thi. Basis tha third party ki excel sheet entries aur department ne bola ki cash sales hui.",
-          "issue": "Kya sirf third party excel data par Section 271DA penalty lag sakti hai?",
-          "held": "ITAT ne penalty hata di. Bola ki bas kisi aur ki entry aur tax payment se cash sale prove nahi hota.",
-          "outcome": "Assessee",
-          "takeaway": "Agar department sirf doosre ke data par penalty laga raha hai, to strong defense ban sakta hai. Cash sales humesha documents se prove honi chahiye.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/income-tax/itat-delhi-deletes-rs-14-96-lakh-section-271da-penalty-based-party-excel-entries.html"
         }
       ]
     }
