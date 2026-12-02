@@ -1,6 +1,71 @@
 {
-  "last_updated": "2026-12-01T02:15:28.073Z",
+  "last_updated": "2026-12-02T02:15:27.845Z",
   "days": [
+    {
+      "date": "2026-12-02",
+      "items": [
+        {
+          "cat": "RBI Policy",
+          "authority": "Reserve Bank of India",
+          "ref": "",
+          "headline": "RBI ne Money-Mule debit-hold SOP final kiya",
+          "effective": "",
+          "what": "RBI ne final SOP jari ki hai jisme commercial banks ko KYC ke basis par customer account debit hold karne ki prakriya batayi hai. Ismein 7 din ki customer response time, police referral aur record-keeping ka process cover hai.",
+          "who": "Sabhi commercial banks, aur unke account holders jin par debit hold lag sakta hai.",
+          "action": "Agar aapka account hold hua hai toh 7 din ke andar bank ko jawab dein. Apne bank ki policy aur KYC documents ready rakhein.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/rbi/rbi-money-mule-debit-hold-sop-draft-final-commercial-bank-implementation-controls.html"
+        },
+        {
+          "cat": "RBI Policy",
+          "authority": "Reserve Bank of India",
+          "ref": "",
+          "headline": "Urban Co-operative Banks ke liye naye licensing guideline",
+          "effective": "",
+          "what": "RBI ne Urban Co-operative Banks ke liye on-tap licensing aur regulatory classification framework jari kiya hai. Guidelines mein minimum deposit, net worth, CRAR aur Net NPA ki requirements mention hai.",
+          "who": "Urban Co-operative Banks aur naye applicants jo UCB license lena chahte hain.",
+          "action": "UCBs ko apni financials aur compliance requirements check karni chahiye. Naye applicants ko eligibility criteria padhkar application ki taiyari karni hogi.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/rbi/rbi-introduces-tap-licensing-regulatory-classification-framework-urban-operative-banks.html"
+        },
+        {
+          "cat": "Loan",
+          "authority": "Reserve Bank of India",
+          "ref": "",
+          "headline": "RBI ne 2026 money market directions jari kiye",
+          "effective": "",
+          "what": "RBI ne call, notice aur term money market ko regulate karne ke liye naye directions diye hain. Ye guidelines eligible participants, borrowing limits, aur reporting process pe focus karti hain.",
+          "who": "Banks, financial institutions aur market participants jo money market mein trade karte hain.",
+          "action": "Participants ko naye directions ko padhna chahiye aur compliance ensure karna chahiye. Apne borrowing/trading process ko naye rules ke hisab se update karein.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/rbi/reserve-bank-india-call-notice-term-money-markets-directions-2026.html"
+        },
+        {
+          "cat": "SEBI",
+          "authority": "SEBI",
+          "ref": "",
+          "headline": "GPID Act mein deposit aur SEBI schemes ki definitions aayi",
+          "effective": "",
+          "what": "GPID Act ke analysis mein statutory definitions, kuch exclusions, SEBI ki schemes, co-operative societies aur asset attachment ki baat ki gayi hai.",
+          "who": "Financial establishments, deposit lene wali entities, SEBI regulated entities aur co-operative societies.",
+          "action": "Agar aap deposit accept kar rahe hain toh GPID Act aur SEBI scheme ke rules dhyan se samjhein. Apni compliance review karen.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/corporate-law/deposit-financial-establishment-gpid-act-statutory-definitions-exclusions-legal-remedies.html"
+        },
+        {
+          "cat": "SEBI",
+          "authority": "SEBI",
+          "ref": "",
+          "headline": "Currency derivatives trading ke liye KYC, registration aur settlement guide",
+          "effective": "",
+          "what": "Ek guide jari hui hai jisme currency derivatives trading ke liye SEBI aur exchange status, allowed products, KYC, cost aur settlement process ka detail diya gaya hai.",
+          "who": "Brokers, investors aur traders jo currency derivatives mein kaam karte hain ya karna chahte hain.",
+          "action": "Currency trading start karne se pehle KYC, registration aur cost structure samjhein. Apne broker se registration aur compliance ki poori jaankari lein.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/finance/anand-rathi-currency-derivatives-guide-registration-kyc-costs-settlement-risk.html"
+        }
+      ]
+    },
     {
       "date": "2026-12-01",
       "items": [
@@ -2894,71 +2959,6 @@
           "action": "FD ka interest rate, withdrawal rule aur insurance cover dhyan se check karo. TDS ka impact bhi dekh lo.",
           "source_name": "taxguru.in",
           "source_url": "https://taxguru.in/finance/hdfc-bank-18-month-fixed-deposit-october-2026-rates-tds-dicgc-cover.html"
-        }
-      ]
-    },
-    {
-      "date": "2026-10-18",
-      "items": [
-        {
-          "cat": "Scheme",
-          "authority": "Reserve Bank of India",
-          "ref": "F.No. 4(4)-B(W&M)/2020",
-          "headline": "SGB 2020-21 Series VII ka premature redemption 19 October 2026 ko",
-          "effective": "19 October 2026",
-          "what": "Sovereign Gold Bond (SGB) 2020-21 Series VII ke premature redemption ki date 19 October 2026 fix hui hai. Is date par aapka SGB aap chaahe to paisa lekar wapas kar sakte hain. Redemption price fix hua hai ₹14,614 per unit, gold ke last 3 din ke average par.",
-          "who": "SGB 2020-21 Series VII bond holders jin ka issue date 20 October 2020 tha.",
-          "action": "Agar aapke paas SGB 2020-21 Series VII hai, toh bank/DP se redemption form bhar sakte hain. Apne documents ready rakhein aur redemption process start karen.",
-          "source_name": "rbi.org.in",
-          "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=63822"
-        },
-        {
-          "cat": "SEBI",
-          "authority": "SEBI",
-          "ref": "",
-          "headline": "SEBI ne InvIT rules badle: depository receipts, voting naye",
-          "effective": "",
-          "what": "SEBI ne InvIT rules ko badla hai. Ab depository receipts allow honge. Sponsor exit par dissenting unitholders ki protection badhi hai, aur voting requirement mein bhi changes aaye hain.",
-          "who": "Jo bhi investors, sponsors ya unit holders InvITs mein involved hain.",
-          "action": "Agar aap InvIT sponsor ya investor hain, nayi depository receipts, voting rules aur sponsor exit ko samjhein. Legal ya compliance advisor se check karen.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/sebi/sebi-invit-amendment-regulations-2026-depository-receipts-voting.html"
-        },
-        {
-          "cat": "SEBI",
-          "authority": "SEBI",
-          "ref": "",
-          "headline": "SEBI ne REIT rules aur voting, sponsor exit mein badlaav kiya",
-          "effective": "",
-          "what": "SEBI ne REIT regulations update ki hai. Ab depository receipts milenge, voting rules badle aur sponsor exit aur infra se related provisions revise hue hain.",
-          "who": "REIT investors, sponsors, real estate fund managers, aur unitholders.",
-          "action": "REIT mein invest ya kaam karne wale nayi rules aur voting changes detail mein padhein. Apne compliance ya legal team se ek baar confirm karen.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/sebi/sebi-reit-amendment-2026-depository-receipts-sponsor-exit-voting-rules.html"
-        },
-        {
-          "cat": "SEBI",
-          "authority": "SEBI",
-          "ref": "",
-          "headline": "SEBI AIF rules mein naye accredited investor criteria aaye",
-          "effective": "",
-          "what": "SEBI ne AIF regulations mein securities market exposure ke basis par accredited investor ke naye criteria add kiye hain aur dispute resolution rules ko revise kiya hai.",
-          "who": "Alternative Investment Fund (AIF) managers, investors aur financial advisors.",
-          "action": "AIF managers aur investors apni eligibility aur compliance criteria check karen. Naye accredited investor rules samjhein aur dispute resolution process dekhein.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/sebi/sebi-aif-amendment-2026-accredited-investor-criteria-dispute-resolution-rules.html"
-        },
-        {
-          "cat": "SEBI",
-          "authority": "SEBI",
-          "ref": "",
-          "headline": "SEBI: Non-convertible debt securities ki mandatory listing",
-          "effective": "",
-          "what": "SEBI ne Regulation 62A revise kiya hai. Ab kuch listed entities ke subsequent non-convertible debt securities ki listing mandatory kar di gayi hai.",
-          "who": "Wo listed companies jo non-convertible debt securities issue karti hain.",
-          "action": "Agar aap listed company mein compliance dekhte hain, toh nayi listing requirement ko dekhein aur future issuances ka process accordingly update karen.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/sebi/sebi-amends-regulation-62a-mandatory-listing-subsequent-non-convertible-debt-securities.html"
         }
       ]
     }
