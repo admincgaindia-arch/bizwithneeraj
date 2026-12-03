@@ -1,6 +1,40 @@
 {
-  "last_updated": "2026-12-02T01:31:02.579Z",
+  "last_updated": "2026-12-03T01:30:57.424Z",
   "digests": [
+    {
+      "date": "2026-12-03",
+      "summary": "Aaj mostly GST aur Income Tax se judi updates aayi hain, zyada tar trade press se hain, toh final official circulars ka intezaar bhi zaroor karein.",
+      "items": [
+        {
+          "category": "GST",
+          "headline": "GSTN: Rule 14A taxpayers principal place amend ho sakta hai OTP se",
+          "detail": "GSTN ne Rule 14A ke taxpayers ke liye principal place of business update karne ki facility di hai, jo OTP verification se hoga. Yaani ab address change process aur asaan ho gaya hai.",
+          "cga_view": "Agar aapka business address update karna hai aur aap Rule 14A ke taxpayer ho, toh GST portal par OTP se verify karke jaldi amendment kara lo.",
+          "source_type": "trade",
+          "source_name": "TaxGuru",
+          "source_url": "https://taxguru.in/goods-and-service-tax/gstn-enables-principal-place-business-amendment-rule-14a-taxpayers-otp-verification.html"
+        },
+        {
+          "category": "GST",
+          "headline": "GST registration cancellation ab electronic processing se possible",
+          "detail": "GSTN ne electronic processing shuru ki hai GST registration cancel karne ke applications ke liye. Rule 20, return filing aur payment conditions follow hone chahiye.",
+          "cga_view": "Registration cancel karwana hai toh ab poora process electronic ho gaya hai—documents ready rakhke online apply karo, manual visits ki zarurat kam hai.",
+          "source_type": "trade",
+          "source_name": "TaxGuru",
+          "source_url": "https://taxguru.in/goods-and-service-tax/gstn-enables-electronic-processing-gst-registration-cancellation-applications.html"
+        },
+        {
+          "category": "Income Tax",
+          "headline": "CBDT ne G.S.R. 1016(E) notification ko null and void declare kiya",
+          "detail": "CBDT Notification No. 160/2026 ke through, pehle ka G.S.R. 1016(E) dated 27 Nov 2026 null and void ho gaya hai. Detail abhi limited hai.",
+          "cga_view": "Agar aapka koi compliance ya planning G.S.R. 1016(E) par based tha toh turant reconsider karein aur latest updates ka intezaar karein.",
+          "source_type": "trade",
+          "source_name": "TaxGuru",
+          "source_url": "https://taxguru.in/income-tax/cbdt-declares-notification-1016-dated-27-november-2026-null-void.html"
+        }
+      ],
+      "due_dates": []
+    },
     {
       "date": "2026-12-02",
       "summary": "Aaj ka digest: GST aur Income Tax ke kuch important tribunal/court decisions aaye hain - penalties, refund, TDS aur e-way bill se jude matters pe clarity mili hai.",
@@ -3185,85 +3219,6 @@
           "source_type": "trade",
           "source_name": "taxscan.in",
           "source_url": "https://www.taxscan.in/gst/s162c-of-gst-cannot-be-applied-mechanically-to-deny-itc-ph-hc-issues-14-guidelines-for-department"
-        }
-      ],
-      "due_dates": []
-    },
-    {
-      "date": "2026-10-04",
-      "summary": "Aaj ka digest key GST aur Income Tax rulings pe focused hai. Kaafi decisions business compliance ko affect kar sakte hain, especially transport, ITC aur refunds ke maamle mein.",
-      "items": [
-        {
-          "category": "GST",
-          "headline": "E-Invoice delay pe penalty tabhi jab tax evasion ho",
-          "detail": "GSTAT ne bola ki sirf e-invoice na banane pe, bina tax evasion ke evidence ke, Section 129 penalty nahi lag sakti. Agar transaction genuine hai to penalty justified nahi hai.",
-          "cga_view": "Agar e-invoice procedure miss ho gayi hai, lekin saara documentation sahi hai aur koi tax evasion nahi hai, to penalty defend ki ja sakti hai. Transport records sambhal ke rakho.",
-          "source_type": "trade",
-          "source_name": "taxscan.in",
-          "source_url": "https://www.taxscan.in/gst/failure-to-generate-e-invoice-before-movement-alone-cannot-justify-s-129-gst-penalty-without-evidence-of-tax-evasion-gstat"
-        },
-        {
-          "category": "GST",
-          "headline": "E-Way Bill Part-B na bharne pe bhi penalty nahi jab tak evasion nahi",
-          "detail": "GSTAT ka decision hai ki part-B update na karne se penalty nahi lag sakti jab tak transaction genuine hai aur tax evasion ka koi proof nahi hai.",
-          "cga_view": "Agar sirf procedural lapse hua hai, toh penalty se bachav ho sakta hai jab tak documentation aur movement proper ho. Transport praman sahi rakkho.",
-          "source_type": "trade",
-          "source_name": "taxscan.in",
-          "source_url": "https://www.taxscan.in/gst/non-updation-of-e-way-bill-part-b-alone-cant-attract-section-129-penalty-without-tax-evasion-intent-gstat-read-order"
-        },
-        {
-          "category": "GST",
-          "headline": "FORM GST MOV-09 mandatory hai, bina iss ke Section 129 penalty invalid",
-          "detail": "GSTAT ne kaha ki Section 129(3) ke tahat final order sirf FORM GST MOV-09 me hi ho sakta hai. Agar yeh missing hai to penalty proceedings khatam maani jayengi.",
-          "cga_view": "Agar aapko Section 129 notice mila hai par MOV-09 order nahi diya gaya, toh penalty ke order ko challenge kiya ja sakta hai. Notice aur orders carefully verify karo.",
-          "source_type": "trade",
-          "source_name": "taxscan.in",
-          "source_url": "https://www.taxscan.in/gst/failure-to-issue-mandatory-form-gst-mov-09-vitiates-section-129-gst-penalty-gstat"
-        },
-        {
-          "category": "Income Tax",
-          "headline": "Wrong assessment year me TDS credit allow nahi: ITAT Ahmedabad",
-          "detail": "Agar aapne galat year me TDS credit claim kiya hai toh ITAT ne us par dene se mana kar diya, chahe previous year ka refund claim abhi pending ho.",
-          "cga_view": "TDS credit sahi assessment year mein match karo. Galat year mein claim kiya toh abhi bhi time hai previous year ka refund file karne ka.",
-          "source_type": "trade",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/income-tax/wrong-year-tds-credit-cannot-allowed-pending-refund-claim-itat-ahmedabad.html"
-        },
-        {
-          "category": "Ruling",
-          "headline": "Sole GST S.74A proceedings S.61 scrutiny ke bina bhi ho sakti hain",
-          "detail": "Allahabad HC ne bola ki section 61 scrutiny mandatory nahi hai S.74A ki proceedings shuru karne ke liye. Department ke pass directly 74A lagane ka right hai.",
-          "cga_view": "GST me agar aapko S.74A ki notice aaye aur S.61 scrutiny nahi hui ho, toh bhi uska jawab tayyar karo. Delay expect mat karo.",
-          "source_type": "trade",
-          "source_name": "taxscan.in",
-          "source_url": "https://www.taxscan.in/gst/gst-s74a-proceedings-can-be-initiated-without-s-61-scrutiny-allahabad-hc-rejects-sole-gateway-interpretation"
-        },
-        {
-          "category": "GST",
-          "headline": "GSTR-9/9C mistake se valid ITC khatam nahi hota: GSTAT",
-          "detail": "Agar aapne annual return ya reconciliation me galati se galat ITC dikhaya hai, fir bhi jo ITC GSTR-3B me properly claim hua hai, woh aapka valid rahega. GSTAT ne yeh clarify kiya hai.",
-          "cga_view": "Agar aapne annual return me ITC galat report kiya hai to turant correction ke liye approach karein, lekin panic na karein agar GSTR-3B sahi hai.",
-          "source_type": "trade",
-          "source_name": "taxscan.in",
-          "source_url": "https://www.taxscan.in/gst/gstr-9-gstr-9c-reporting-errors-cannot-extinguish-itc-validly-availed-through-gstr-3b-gstat"
-        },
-        {
-          "category": "Ruling",
-          "headline": "Common supplier se hi case bar nahi lagta: Delhi HC",
-          "detail": "Delhi HC ne clarify kiya ki CGST/SGST ke proceedings me sirf common supplier ya ITC ground se same subject matter ka bar nahi lagta unless tax liability same ho.",
-          "cga_view": "Agar aap par dual proceedings ho rahe hain, to check karo ki kya exact same tax liability involved hai ya nahi. Defence accordingly design karo.",
-          "source_type": "trade",
-          "source_name": "taxscan.in",
-          "source_url": "https://www.taxscan.in/gst/common-supplier-alone-does-not-establish-same-subject-matter-bar-us-62b-cgst-act-delhi-hc"
-        },
-        {
-          "category": "GST",
-          "headline": "GST refund rok sakte hain jab investigation/chori ka shak ho: Delhi HC",
-          "detail": "Delhi HC kehta hai ki refund Section 54(11) ke tahat rok sakte hain, bina pending appeal ke, agar authority ko lagta hai ki fraud hua hai ya revenue at risk hai.",
-          "cga_view": "GST refund pe investigation chal rahi hai toh release expect mat karo. Supporting evidence strong rakho aur follow-up bana ke rakho.",
-          "source_type": "trade",
-          "source_name": "taxscan.in",
-          "source_url": "https://www.taxscan.in/gst/gst-refund-can-be-withheld-us-5411-despite-no-pending-appeal-if-investigation-is-pending-and-fraud-opinion-is-formed-delhi-hc-read-order"
         }
       ],
       "due_dates": []
