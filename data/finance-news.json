@@ -1,6 +1,71 @@
 {
-  "last_updated": "2026-12-03T02:15:26.533Z",
+  "last_updated": "2026-12-04T02:15:26.722Z",
   "days": [
+    {
+      "date": "2026-12-04",
+      "items": [
+        {
+          "cat": "RBI Policy",
+          "authority": "Reserve Bank of India",
+          "ref": "RBI/DOR/2026-27/321",
+          "headline": "Small Finance Banks ke Universal Bank banne ke rules update hue",
+          "effective": "2026-12-03",
+          "what": "RBI ne Small Finance Banks ke liye Universal Bank mein badalne ke rules ko revise kiya hai. Guidelines ka amendment turant lagu ho gaya hai. Yeh Chapter II mein diye voluntary transition wale rules ko update karta hai.",
+          "who": "Jo Small Finance Banks Universal Bank banne ka plan kar rahe hain, un par yeh lagu hai.",
+          "action": "Agar aap Small Finance Bank operate karte hain ya plan bana rahe hain, to latest amendment guidelines ko padhein aur apni eligibility check karein.",
+          "source_name": "rbi.org.in",
+          "source_url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13774&Mode=0"
+        },
+        {
+          "cat": "SEBI",
+          "authority": "SEBI",
+          "ref": "",
+          "headline": "HDFC Mutual Fund ne new long-short fund launch kiya",
+          "effective": "",
+          "what": "HDFC Asset Management Company ne ek naya long-short mutual fund start kiya hai jo mid aur small cap companies par focus karega.",
+          "who": "Jo investors mutual funds mein interest rakhte hain, khaaskar mid aur small cap segment mein.",
+          "action": "Agar aap mutual fund mein nivesh karte hain to fund ki details aur risk samjhkar investment ka plan bana sakte hain.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/finance/business/hdfc-mutual-fund-launches-new-long-short-fund-focused-on-mid-and-small-caps.html"
+        },
+        {
+          "cat": "Other",
+          "authority": "Bharti AXA Life",
+          "ref": "",
+          "headline": "Bharti AXA Life Guaranteed Wealth Pro: New payout options aur benefits",
+          "effective": "",
+          "what": "Guaranteed Wealth Pro plan mein savings ke saath life cover milta hai. Isme payout options aur surrender conditions bhi diye gaye hain.",
+          "who": "Jo log insurance ke saath guaranteed returns chahte hain unke liye yeh plan hai.",
+          "action": "Policy lene se pehle payout options, surrender aur tax terms dhyan se samjhein. Policy documents padhein.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/finance/bharti-axa-life-guaranteed-wealth-pro-payout-options-uin-cash-flow-tax.html"
+        },
+        {
+          "cat": "RBI Policy",
+          "authority": "Reserve Bank of India",
+          "ref": "",
+          "headline": "TMB Tax Savings Fixed Deposit: 5 saal ka lock-in aur deduction",
+          "effective": "",
+          "what": "Tamilnad Mercantile Bank ka tax-saving FD 5 saal ke lock-in aur deduction ke saath aata hai. Ismein TDS aur DICGC ka cover bhi milta hai.",
+          "who": "Jo log tax saving FD me invest karna chahte hain, especially apna tax plan karne ke liye.",
+          "action": "TMB ka FD lene se pehle lock-in period aur deduction ki terms samjhein. Bank se details lein.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/finance/tmb-tax-savings-fixed-deposit-5-year-lock-6-70-percent-rate-deduction-tds-dicgc.html"
+        },
+        {
+          "cat": "Loan",
+          "authority": "Taxguru Editorial",
+          "ref": "",
+          "headline": "Senior citizens ke liye 11 important rights and concessions",
+          "effective": "",
+          "what": "Senior citizens ko kai benefits milte hain jaise legal rights, income tax me concession, health care aur reverse mortgage jaise options.",
+          "who": "Jo log senior citizen hain ya unke family members/consultants hain.",
+          "action": "Aap senior citizen hain to apne legal aur financial rights ko zaroor check karein. Reverse mortgage aur banking facilities ki details samjhein.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/finance/11-important-rights-concessions-senior-citizens-not-widely.html"
+        }
+      ]
+    },
     {
       "date": "2026-12-03",
       "items": [
@@ -2906,47 +2971,6 @@
           "action": "Investment karte waqt direct aur regular plan ke expense aur returns compare karo. Apni investment strategy accordingly set karo.",
           "source_name": "taxguru.in",
           "source_url": "https://taxguru.in/finance/mutual-funds/mutual-fund-direct-regular-plans-expense-ratio-matters.html"
-        }
-      ]
-    },
-    {
-      "date": "2026-10-20",
-      "items": [
-        {
-          "cat": "RBI Policy",
-          "authority": "Reserve Bank of India",
-          "ref": "RBI/2026-27/296 DoR.AML.REC.250/14.06.001/2026-27",
-          "headline": "Banks ko UNSC sanctions list update follow karna hoga",
-          "effective": "",
-          "what": "RBI ne banking companies ko bola hai ki wo UAPA Act ke section 51A ke tahat, United Nations sanctions list mein latest changes ko immediately apne processes mein apply karein. 3 entries sanctions list mein update hui hain.",
-          "who": "Commercial banks, small finance banks, payment banks, co-operative banks, NBFCs aur financial institutions sab par lagu hai.",
-          "action": "Compliance team apni sanctions screening list update karein. Client onboarding aur due diligence mein naya list use karein.",
-          "source_name": "rbi.org.in",
-          "source_url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13742&Mode=0"
-        },
-        {
-          "cat": "SEBI",
-          "authority": "SEBI",
-          "ref": "",
-          "headline": "InvIT me depository receipts aur voting rule update",
-          "effective": "",
-          "what": "SEBI ne Infrastructure Investment Trusts (InvITs) ke rules badle hain. Ab depository receipts allow hain aur voting ke requirements revise hue hain. Sponsor exit par dissenting holders ki raksha ke provisions hain.",
-          "who": "InvITs banane wali companies aur unke investors par lagu hai.",
-          "action": "Legal/Compliance team ko InvIT structure aur voting policies review karni chahiye. Sponsor exit ke case mein naye dissent protections samjhein.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/sebi/sebi-invit-amendment-regulations-2026-depository-receipts-voting.html"
-        },
-        {
-          "cat": "SEBI",
-          "authority": "SEBI",
-          "ref": "",
-          "headline": "SEBI listing regulations 2026 me naye rules lagu",
-          "effective": "",
-          "what": "SEBI ne Listing Obligations and Disclosure Requirements (Third Amendment) Regulations, 2026 notify kiye hain. Isme listed companies ke liye fresh compliance rules aaye hain.",
-          "who": "Share market me listed companies aur unke compliance officer par lagu hai.",
-          "action": "Compliance team ko amendment document dhyan se padhna aur naye compliance steps tayar karna hai.",
-          "source_name": "sebi.gov.in",
-          "source_url": "https://www.sebi.gov.in/legal/regulations/oct-2026/securities-and-exchange-board-of-india-listing-obligations-and-disclosure-requirements-third-amendment-regulations-2026_105330.html"
         }
       ]
     }
