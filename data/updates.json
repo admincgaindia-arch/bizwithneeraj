@@ -1,6 +1,40 @@
 {
-  "last_updated": "2026-12-03T01:30:57.424Z",
+  "last_updated": "2026-12-04T01:30:57.805Z",
   "digests": [
+    {
+      "date": "2026-12-04",
+      "summary": "Aaj mainly GST aur Income Tax ke kuch latest rulings aur compliance updates pe dhyaan dein. Official circulars nahi aaye, par kuch important court decisions aur filing guidance hai.",
+      "items": [
+        {
+          "category": "GST",
+          "headline": "Gauhati HC: Vague GST SCN Pe Cancellation Quashed",
+          "detail": "Gauhati High Court ne ek vague show cause notice pe GST registration cancel karna sahi nahi mana. Yeh taxpayer ke favour mein decision hai.",
+          "cga_view": "Agar aapko bhi vague notice aata hai to turant contest karein, court ki recent approach aapke favour mein hai. Notice properly check karein.",
+          "source_type": "trade",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/goods-and-service-tax/gst-registration-cancellation-based-vague-show-notice-quashed-gauhati-hc.html"
+        },
+        {
+          "category": "GST",
+          "headline": "Gauhati HC: Cancelled GST Registration - 30 Din Mein Returns File Karein",
+          "detail": "Gauhati HC ne ek case mein GST registration cancellation khatam ki aur taxpayer ko 30 din ka time diya returns file karne ke liye.",
+          "cga_view": "Agar cancellation hua hai to turant returns file karne ke liye court approach kiya jaa sakta hai. Delay mat karein.",
+          "source_type": "trade",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/goods-and-service-tax/gauhati-hc-sets-gst-registration-cancellation-taxpayer-30-days-file-returns.html"
+        },
+        {
+          "category": "Income Tax",
+          "headline": "Dealer Discount Pe TDS nahi katega: ITAT Delhi",
+          "detail": "ITAT Delhi ke hisaab se dealer discounts ko commission nahi mana jayega, TDS under section 194H lagu nahi hoga.",
+          "cga_view": "Agar aap dealers ko discount dete hain aur commission nahi, to TDS 194H se related apne compliance check karein; over-deduction se bach sakte hain.",
+          "source_type": "trade",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/income-tax/dealer-discounts-not-commission-liable-tds-section-194h-itat-delhi.html"
+        }
+      ],
+      "due_dates": []
+    },
     {
       "date": "2026-12-03",
       "summary": "Aaj mostly GST aur Income Tax se judi updates aayi hain, zyada tar trade press se hain, toh final official circulars ka intezaar bhi zaroor karein.",
@@ -3167,58 +3201,6 @@
           "source_type": "trade",
           "source_name": "TaxGuru",
           "source_url": "https://taxguru.in/income-tax/itat-lucknow-reduces-section-271h-tds-penalty-rs-1-lakh-rs-10-000-quarter.html"
-        }
-      ],
-      "due_dates": []
-    },
-    {
-      "date": "2026-10-05",
-      "summary": "Aaj ke digest mein GST aur Income Tax ki kuch important compliance aur court rulings cover ki gayi hain. Sabhi updates trade press se hain, official notification pending hai.",
-      "items": [
-        {
-          "category": "GST",
-          "headline": "Additional GST Registration ab easy auto-filled details se",
-          "detail": "Agar aap ek hi PAN pe naya GST registration lete ho, toh ab GSTN existing details auto-fill kar dega. Baar baar repeat entry ki zarurat nahi.",
-          "cga_view": "Agar aap alag state ya branch ke liye registration le rahe hain, toh process ab quick ho jayega. Alert: final details submit karne se pehle check zarur karein.",
-          "source_type": "trade",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/goods-and-service-tax/gstn-simplifies-additional-gst-registrations-auto-population-facility.html"
-        },
-        {
-          "category": "GST",
-          "headline": "GSTAT: E-way bill pe 9 minute delay, penalty quash",
-          "detail": "GSTAT Lucknow ne bola ki agar genuine transaction ho aur sirf 9 min ka delay ho E-way bill mein, toh sec 129 ka penalty valid nahi hai.",
-          "cga_view": "Agar aapka E-way bill thoda late bana aur consignment genuine thi, toh penalty ko challenge kiya ja sakta hai. Proof ready rakhein.",
-          "source_type": "trade",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/goods-and-service-tax/gstat-lucknow-quashes-bill-penalty-bona-fide-9-minute-delay.html"
-        },
-        {
-          "category": "GST",
-          "headline": "Section 16(4) se mistakenly reversed ITC reclaim possible",
-          "detail": "Agar ITC sahi time pe liya tha par clerical galti se reverse kar diya, toh Section 16(4) ki time limit reclaim pe apply nahi hogi; reclaim possible hai.",
-          "cga_view": "Galti se reverse kiya ITC reclaim karna hai toh backup supporting ready rakho. Officer ko explanation dena padega.",
-          "source_type": "trade",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/goods-and-service-tax/section-16-4-cannot-bar-reclaim-itc-reversed-mistake.html"
-        },
-        {
-          "category": "Income Tax",
-          "headline": "Limited Scrutiny ka scope cross nahi kar sakta AO: ITAT Delhi",
-          "detail": "ITAT Delhi ne bola ki AO limited scrutiny ka reason cross karke addition nahi kar sakta jab tak proper approval na ho.",
-          "cga_view": "Aapke scrutiny notice mein agar specific point hai toh AO aur kuch add nahi kar sakta bina process follow kiye. Unnecessary addition ka response banao.",
-          "source_type": "trade",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/income-tax/addition-limited-scrutiny-scope-without-prior-approval-unsustainable-itat-delhi.html"
-        },
-        {
-          "category": "GST",
-          "headline": "Section 16(2)(c): ITC denial pe detailed guidelines (P&H HC)",
-          "detail": "P&H High Court ne Section 16(2)(c) ke cases mein department ko 14 guidelines follow karne ko bola hai, jisse ITC denial mechanical na ho.",
-          "cga_view": "Agar aapka ITC deny ho raha hai Section 16(2)(c) pe, toh ab guidelines ki copy officer se request karo aur detailed reply file karo.",
-          "source_type": "trade",
-          "source_name": "taxscan.in",
-          "source_url": "https://www.taxscan.in/gst/s162c-of-gst-cannot-be-applied-mechanically-to-deny-itc-ph-hc-issues-14-guidelines-for-department"
         }
       ],
       "due_dates": []
