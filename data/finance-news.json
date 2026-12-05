@@ -1,6 +1,71 @@
 {
-  "last_updated": "2026-12-04T02:15:26.722Z",
+  "last_updated": "2026-12-05T02:15:26.956Z",
   "days": [
+    {
+      "date": "2026-12-05",
+      "items": [
+        {
+          "cat": "RBI Policy",
+          "authority": "Reserve Bank of India",
+          "ref": "",
+          "headline": "RBI ne repo rate 6% tak badha diya, SDF aur MSF bhi badhe",
+          "effective": "",
+          "what": "RBI ne repo rate ko 6% kar diya hai. Saath hi SDF 5.75% aur MSF 6.25% tak badha diye hain. Ye changes turant lagu ho gaye hain.",
+          "who": "Saare banks, NBFCs aur unke borrower jo floating rate loans lete hain.",
+          "action": "Agar aapka loan floating rate par hai to EMI badh sakti hai. Bank se updated EMI details zarur check karein.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/rbi/rbi-hikes-repo-rate-6-percent-sdf-5-75-percent-msf-6-25-percent.html"
+        },
+        {
+          "cat": "MSME",
+          "authority": "Reserve Bank of India",
+          "ref": "Circular No. 30 dated December 3, 2026",
+          "headline": "Micro aur small enterprises ke liye forex reserve rule mein chhoot",
+          "effective": "",
+          "what": "RBI ne micro aur small enterprises ko Foreign Exchange Risk Reserve (FERR) rakhne ki requirement se exempt kar diya hai. Saath hi forex derivative rules mein bhi kuch badlav kiye gaye hain.",
+          "who": "Sirf micro aur small enterprises jo forex me deal karte hain.",
+          "action": "Agar aap micro ya small enterprise hain to ab FERR nahi rakhna. Naye forex derivative rules apne advisor se samjhein.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/rbi/rbi-exempts-micro-small-enterprises-foreign-exchange-risk-reserve-requirements.html"
+        },
+        {
+          "cat": "SEBI",
+          "authority": "SEBI",
+          "ref": "",
+          "headline": "SEBI ka naya disaster recovery circular stock market MIIs ke liye",
+          "effective": "3 December 2026",
+          "what": "SEBI ne BCP (Business Continuity Plan) aur disaster recovery ke liye naya circular nikala hai. Isme drill, data recovery aur SOPs ki guidelines di gayi hain.",
+          "who": "Stock exchanges, clearing corporation aur depositories (MIIs).",
+          "action": "Agar aap MII me kaam karte hain to naye SOPs aur drills ko implement karna hoga. Circular ko detail mein padhkar compliance plan banayein.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/sebi/sebi-bcp-disaster-recovery-circular-2026-mii-implementation-guide.html"
+        },
+        {
+          "cat": "RBI Policy",
+          "authority": "Reserve Bank of India",
+          "ref": "",
+          "headline": "Demat account holders ke liye periodic KYC zaruri hai",
+          "effective": "",
+          "what": "Demat account ke liye ab regular period par re-KYC, yaani KYC details update karni zaruri hai. Update online bhi kiya ja sakta hai.",
+          "who": "Sabhi demat account holders.",
+          "action": "Aapka demat account hai to KYC valid hai ya nahi, check kar lein. Agar update pending hai to turant details sahi karen.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/finance/online-demat-account-kyc-periodic-verification-required.html"
+        },
+        {
+          "cat": "Loan",
+          "authority": "Reserve Bank of India",
+          "ref": "",
+          "headline": "Repo rate badhne se loan EMI par asar padega",
+          "effective": "4 December 2026",
+          "what": "RBI ne repo rate 6% kar diya hai. Isse home loan, auto loan jaise floating rate loans ki EMI kuch badh sakti hai.",
+          "who": "Woh borrowers jinhone floating rate par loan liya hai.",
+          "action": "Loan statement bank se mangaen aur updated EMI dekhen. Dusra loan lene ya refinancing se pehle nayi rate confirm karen.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/rbi/rbi-hikes-repo-rate-50-bps-6-percent-impact-home-loan-emis-fds-stock-market-indian-economy.html"
+        }
+      ]
+    },
     {
       "date": "2026-12-04",
       "items": [
@@ -2906,71 +2971,6 @@
           "action": "Nayi amendment copy carefully padho. Disclosure aur compliance ki updated checklist bana lo. Q&A ke liye SEBI site check karo.",
           "source_name": "sebi.gov.in",
           "source_url": "https://www.sebi.gov.in/legal/regulations/oct-2026/securities-and-exchange-board-of-india-listing-obligations-and-disclosure-requirements-third-amendment-regulations-2026_105330.html"
-        }
-      ]
-    },
-    {
-      "date": "2026-10-21",
-      "items": [
-        {
-          "cat": "SEBI",
-          "authority": "Securities and Exchange Board of India",
-          "ref": "",
-          "headline": "SEBI ne listing aur disclosure rules ko amend kiya",
-          "effective": "",
-          "what": "SEBI ne Listing Obligations and Disclosure Requirements Regulations mein third amendment kiya hai. Is amendment se listed companies ko apni compliance responsibilities mein kuch changes aa sakte hain.",
-          "who": "Yeh sabhi listed companies aur jo listing ki planning kar rahe hain un par lagu hai.",
-          "action": "Agar aap listed company ho ya listing ki soch rahe ho, toh naye regulations ko padho. Compliance team ya company secretary se baat karo. SEBI site par regulation padho: links yahan neeche hai.",
-          "source_name": "sebi.gov.in",
-          "source_url": "https://www.sebi.gov.in/legal/regulations/oct-2026/securities-and-exchange-board-of-india-listing-obligations-and-disclosure-requirements-third-amendment-regulations-2026_105330.html"
-        },
-        {
-          "cat": "RBI Policy",
-          "authority": "Reserve Bank of India",
-          "ref": "RBI/2026-27/296 DoR.AML.REC.250/14.06.001/2026-27",
-          "headline": "RBI ne UAPA sanction list ko update kiya hai",
-          "effective": "October 19, 2026",
-          "what": "RBI ne Section 51A UAPA, 1967 ke tehat UNSC ki sanctions list mein 3 entries ka amendment notify kiya hai. Ye compliance se judi update hai.",
-          "who": "Commercial banks, Small Finance Banks, Payment Banks, Urban aur Rural Co-operative Banks, RRBs, Local Area Banks, NBFCs, Asset Reconstruction Companies aur All India Financial Institutions par lagu hai.",
-          "action": "IT aur compliance teams ko naye sanction list aur UNSC list ke amendments ko check karna chahiye. Apne KYC aur AML screening process update kar lo.",
-          "source_name": "rbi.org.in",
-          "source_url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13742&Mode=0"
-        },
-        {
-          "cat": "Scheme",
-          "authority": "ICICI Prudential Mutual Fund",
-          "ref": "",
-          "headline": "ICICI Prudential Large Cap Fund ka current scheme mandate",
-          "effective": "",
-          "what": "ICICI Prudential Large Cap Fund ka mandate large cap stocks mein invest karna hai. Ab iska naam aur official scheme ka structure badla gaya hai.",
-          "who": "Mutual fund investors jo ICICI Prudential ke is fund mein invest karte hain, un par lagu hai.",
-          "action": "Agar aap investor ho toh apne fund ka mandate, exit load aur tax implication check karo. Scheme ke naye documents padh lo.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/finance/icici-prudential-large-cap-fund-current-mandate-costs-risks-tax.html"
-        },
-        {
-          "cat": "SEBI",
-          "authority": "Securities and Exchange Board of India",
-          "ref": "",
-          "headline": "IPO mein fresh issue aur offer for sale ka farq",
-          "effective": "",
-          "what": "IPO mein fresh issue ka matlab company naye shares bechti hai aur paisa company ko milta hai. Offer for sale mein purane shareholders apne shares bechte hain.",
-          "who": "Jo bhi IPO mein invest karne ka plan bana rahe hain, un par lagu hai.",
-          "action": "IPO prospectus padho aur samjho ki issue fresh hai ya offer for sale hai. Investment decision lene se pehle structure samajh lo.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/finance/ipo/fresh-issue-offer-sale-ipos-capital-dilution-investor-risks.html"
-        },
-        {
-          "cat": "SEBI",
-          "authority": "Securities and Exchange Board of India",
-          "ref": "",
-          "headline": "Mutual fund direct aur regular plan mein kharcha ka asar",
-          "effective": "",
-          "what": "Direct plan aur regular plan dono mein same scheme hoti hai, par expense ratio alag hota hai. Expense ratio ka chhota farq lambi avadhi mein bada ho sakta hai.",
-          "who": "Sab mutual fund investors jo direct ya distributor ke through invest karte hain.",
-          "action": "Investment karte waqt direct aur regular plan ke expense aur returns compare karo. Apni investment strategy accordingly set karo.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/finance/mutual-funds/mutual-fund-direct-regular-plans-expense-ratio-matters.html"
         }
       ]
     }
