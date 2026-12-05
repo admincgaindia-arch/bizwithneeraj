@@ -1,6 +1,40 @@
 {
-  "last_updated": "2026-12-04T01:30:57.805Z",
+  "last_updated": "2026-12-05T01:30:57.852Z",
   "digests": [
+    {
+      "date": "2026-12-05",
+      "summary": "GST aur Income Tax se judi kuch latest court rulings aaye hain. Official notifications nahi aaye, lekin kuch trade press reports pe highlight kiya gaya hai.",
+      "items": [
+        {
+          "category": "GST",
+          "headline": "GST ITC nahi katega sirf e-way bill na hone par",
+          "detail": "Trade press ke mutabik, agar purchaser ne goods genuinely receive kiye hain, toh sirf e-way bill na hone ki wajah se ITC deny nahi hoga.",
+          "cga_view": "Agar genuine purchase ki proof hai, toh ITC claim karte waqt supporting documents sambhal ke rakho; lekin, final government clarification ka wait karo.",
+          "source_type": "trade",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/goods-and-service-tax/gst-itc-cannot-denied-solely-bill-genuine-purchaser.html"
+        },
+        {
+          "category": "Ruling",
+          "headline": "GSTAT: Excess stock par confiscation nahi, pehle tax assessment hoga",
+          "detail": "GSTAT Varanasi ke decision ke hisab se, search mein agar excess stock milta hai, toh pehle Section 73/74 ke andar tax assessment hoga, confiscation nahi.",
+          "cga_view": "Agar search mein excess stock pakda gaya hai toh apne records clear rakho; pehle tax assessment ka process follow hoga, bina dare.",
+          "source_type": "trade",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/goods-and-service-tax/excess-stock-gst-search-requires-tax-assessment-not-confiscation-gstat-varanasi.html"
+        },
+        {
+          "category": "Ruling",
+          "headline": "Section 115BBE: ITAT Mumbai ne retrospective tax rate ko mana",
+          "detail": "ITAT Mumbai ne decide kiya ki enhanced Section 115BBE ka higher tax rate retrospective nahi lagega. Purane cases par purana rate lagega.",
+          "cga_view": "Agar aapke case mein section 115BBE apply hua hai, toh assessment year check karo. Retrospective tax demand ke against appeal ka option consider karo.",
+          "source_type": "trade",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/income-tax/itat-mumbai-rejects-retrospective-application-enhanced-section-115bbe-tax-rate.html"
+        }
+      ],
+      "due_dates": []
+    },
     {
       "date": "2026-12-04",
       "summary": "Aaj mainly GST aur Income Tax ke kuch latest rulings aur compliance updates pe dhyaan dein. Official circulars nahi aaye, par kuch important court decisions aur filing guidance hai.",
@@ -3158,49 +3192,6 @@
           "source_type": "trade",
           "source_name": "taxscan.in",
           "source_url": "https://www.taxscan.in/income-tax/nri-buyer-fails-to-deduct-tds-on-225-cr-property-purchase-itat-deletes-112-lakh-penalty-as-seller-paid-tax"
-        }
-      ],
-      "due_dates": []
-    },
-    {
-      "date": "2026-10-06",
-      "summary": "Aaj kafi important GST aur Income Tax case rulings aayi hain, lekin aaj ke liye koi official notification ya due date nahi hai. Sab kuch trade press se hai, isliye implementation pe thoda wait karein.",
-      "items": [
-        {
-          "category": "GST",
-          "headline": "GST: Death ke baad bhi tax case legal rep se",
-          "detail": "Delhi HC ne bola ki taxpayer ki death ke baad bhi GST ki proceedings uske legal representative ke khilaf ho sakti hain, lekin liability sirf estate tak hi rahegi.",
-          "cga_view": "Agar kisi taxpayer ki death ho gayi hai, toh uske legal rep ko estate ka record achha rakhna hai – personal assets pe liability nahi aayegi.",
-          "source_type": "trade",
-          "source_name": "TaxGuru",
-          "source_url": "https://taxguru.in/goods-and-service-tax/section-93-permits-post-death-gst-proceedings-against-legal-representative-delhi-hc.html"
-        },
-        {
-          "category": "Income Tax",
-          "headline": "Income Tax Audit ki due date ab 21 Oct 2026",
-          "detail": "CBDT ne audit report ki due date 21 October 2026 kar di hai, aur ITR ki 21 November 2026. Relief mainly audit wale taxpayers ko hai. (Ye trade source hai, official notice ka intezaar karein.)",
-          "cga_view": "Audit clients ab extra time ka use kar sakein, lekin notification aane par check karein – tabhi final planning karein.",
-          "source_type": "trade",
-          "source_name": "TaxGuru",
-          "source_url": "https://taxguru.in/income-tax/income-tax-audit-due-date-extended-21-october-2026-relief.html"
-        },
-        {
-          "category": "GST",
-          "headline": "200% GST penalty e-way bill delay pe wrong: Cal HC",
-          "detail": "Calcutta HC ne 200% penalty sirf e-way bill extend na karne pe galat mana, especially jab delay traffic ki wajah se tha. Refund bhi order ho gaya.",
-          "cga_view": "Agar e-way bill technical fault ya traffic ki wajah se expire hua, toh penalty challenge ki ja sakti hai – documentation ready rakhein.",
-          "source_type": "trade",
-          "source_name": "TaxGuru",
-          "source_url": "https://taxguru.in/goods-and-service-tax/200-percent-penalty-non-extension-bill-unsustainable-calcutta-hc.html"
-        },
-        {
-          "category": "TDS",
-          "headline": "TDS penalty cut to ₹10k/quarter: ITAT   ",
-          "detail": "ITAT Lucknow ne Section 271H TDS penalty ₹1 lakh se ₹10,000 per quarter tak kam kar di, kyunki TDS deposit ho gaya tha, aur jyada penalty disproportionate thi.",
-          "cga_view": "TDS late file hua ho lekin deposit bhi ho gaya ho toh penalty kam hone ka chance hai – ITAT order cite karein.",
-          "source_type": "trade",
-          "source_name": "TaxGuru",
-          "source_url": "https://taxguru.in/income-tax/itat-lucknow-reduces-section-271h-tds-penalty-rs-1-lakh-rs-10-000-quarter.html"
         }
       ],
       "due_dates": []
