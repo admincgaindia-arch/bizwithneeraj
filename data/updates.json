@@ -1,6 +1,49 @@
 {
-  "last_updated": "2026-12-05T01:30:57.852Z",
+  "last_updated": "2026-12-06T01:30:58.348Z",
   "digests": [
+    {
+      "date": "2026-12-06",
+      "summary": "Aaj ke digest mein GST aur Income Tax ki important updates cover ki gayi hain jo business owners ko compliance aur audits me help karegi.",
+      "items": [
+        {
+          "category": "GST",
+          "headline": "CBIC ne GST demand/adjudication process pe clarification diya",
+          "detail": "CBIC Circular 258/04/2026-GST se clear guidelines aayi hain show cause notice, fraud, sunwayi, order reasoning, demand figures aur taxpayer rights par.",
+          "cga_view": "Agar aapke khilaaf GST demand ya notice aaya hai, toh naye CBIC guideline ka dhyaan rakhein; practical steps legal advisor se samjhein.",
+          "source_type": "trade",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/goods-and-service-tax/unsigned-section-148-notice-invalidates-reassessment-penalties-bombay-high-court.html"
+        },
+        {
+          "category": "GST",
+          "headline": "GST Section 73: Penalty bachegi sirf 30 din mein sab payment par",
+          "detail": "Section 73(8) GST me penalty se immunity tabhi milegi jab aapne show cause notice ke 30 din ke andar tax + interest pay kar diya ho.",
+          "cga_view": "SCN agar receive hua hai toh due amount jaldi clear kar dein, penalty automatically lag sakti hai agar delay hua toh.",
+          "source_type": "trade",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/goods-and-service-tax/gst-section-73-penalty-mandatory-non-payment-tax-interest-30-days-scn.html"
+        },
+        {
+          "category": "Income Tax",
+          "headline": "Penalty limb specify na ho toh 271(1)(c) ITAT ne proceedings cancel ki",
+          "detail": "Delhi ITAT ka verdict: agar AO ne penalty notice me specific limb nahi likha toh pura penalty proceeding hi khatam mana jayega.",
+          "cga_view": "Agar aapko aisi koi penalty notice mili hai toh apne consultant se notice wording check karwayein, nok-jhok karne ki scope ho sakti hai.",
+          "source_type": "trade",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/income-tax/non-specification-penalty-limb-vitiates-proceedings-section-271-1-itat-delhi.html"
+        },
+        {
+          "category": "Income Tax",
+          "headline": "HRA exemption: Rent proof nahi toh ITAT ne exemption reject kari",
+          "detail": "ITAT Ranchi ne ruling di, sirf Form 16 se HRA exemption nahi milegi agar proper rent payment ka documentary proof nahi hai.",
+          "cga_view": "HRA claim kar rahe hain toh actual rent ki receipts ready rakhein, bina proof ke claim reject ho sakta hai.",
+          "source_type": "trade",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/income-tax/hra-exemption-denied-lack-rent-payment-proof-form-16-itat-ranchi.html"
+        }
+      ],
+      "due_dates": []
+    },
     {
       "date": "2026-12-05",
       "summary": "GST aur Income Tax se judi kuch latest court rulings aaye hain. Official notifications nahi aaye, lekin kuch trade press reports pe highlight kiya gaya hai.",
@@ -3131,67 +3174,6 @@
           "source_type": "trade",
           "source_name": "taxscan.in",
           "source_url": "https://www.taxscan.in/income-tax/bona-fide-education-cess-claim-based-on-prevailing-judicial-position-not-liable-to-s270a-penalty-under-income-tax-act-despite-retrospective-amendment-by-finance-act-2022-itat-read-order"
-        }
-      ],
-      "due_dates": []
-    },
-    {
-      "date": "2026-10-07",
-      "summary": "Aaj GST council ka meeting postpone hua aur kuch important ITAT rulings aaye, mainly GST aur income tax par focus kiya gaya hai. Agle 10 din mein koi statutory due date confirm nahi hui hai.",
-      "items": [
-        {
-          "category": "GST",
-          "headline": "GST Council meeting 8 Oct ko Bharat Mandapam mein",
-          "detail": "57th GST Council meeting ab 8 October 2026 ko morning 11 baje se New Delhi, Bharat Mandapam mein hogi. Pehle yeh 7 October ko thi par ab postpone ho gayi hai.",
-          "cga_view": "Agar aap GST ke changes ya notifications ka intezaar kar rahe hain toh 8 October ke meeting ke baad hi koi naya update expect karein.",
-          "source_type": "trade",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/goods-and-service-tax/57th-gst-council-meeting-rescheduled-8-october-2026-bharat-mandapam.html"
-        },
-        {
-          "category": "GST",
-          "headline": "GSTAT ne e-way bill expired aur galat vehicle par penalty sahi mani",
-          "detail": "GSTAT Agra ne bola ki agar expired e-way bill mein alag vehicle number tha aur taxpayer ne proper jawab nahi diya toh Section 129 ke tahat penalty justified hai.",
-          "cga_view": "E-way bill details har shipment pe sahi update karein; galat ya expired bill aaya toh penalty ka risk hai. Transit mein check zaroor karein.",
-          "source_type": "trade",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/goods-and-service-tax/gstat-agra-upholds-gst-penalty-expired-bill-vehicle-number.html"
-        },
-        {
-          "category": "GST",
-          "headline": "P&H HC ne retrospective GST cancellation ko quash kiya",
-          "detail": "Punjab & Haryana High Court ne bola ki agar show cause notice mein pehle se retrospective cancellation nahi likha tha toh registration ke cancellation ko pichhle date se lagana galat hai.",
-          "cga_view": "Agar aapko GST registration ka SCN mila hai toh check karein usmein kya likha hai, backdated cancellation nahi ho sakta bina proper notice ke.",
-          "source_type": "trade",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/goods-and-service-tax/hc-quashes-retrospective-gst-cancellation-not-proposed-scn.html"
-        },
-        {
-          "category": "Income Tax",
-          "headline": "Sirf Form 26AS ki entry par full addition nahi ho sakta: ITAT",
-          "detail": "ITAT ne kaha ki Form 26AS mein high amount dikhne par bhi agar actual paisa year-wise mila hai aur return mein dikhaya hai toh total consideration ek saal mein tax nahi ho sakta.",
-          "cga_view": "Agar 26AS aur aapke received amount match nahi karte, toh proper documentation rakhein. Scrutiny aaye toh actual receipts zaroor explain karein.",
-          "source_type": "trade",
-          "source_name": "taxscan.in",
-          "source_url": "https://www.taxscan.in/income-tax/taxpayer-received-only-25-lakh-but-286-cr-reflected-in-form-26as-itat-deletes-245-cr-addition"
-        },
-        {
-          "category": "Ruling",
-          "headline": "Section 148 notice bina enquiry ke valid nahi: Karnataka HC",
-          "detail": "Karnataka HC ne reassessment ko quash kiya kyunki AO ne taxpayer ka explanation ya document properly examine nahi kiya tha.",
-          "cga_view": "Section 148 notice aae toh har document timely file karein aur AO ke enquiry pe dhyaan dein; sahi records help karega.",
-          "source_type": "trade",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/income-tax/section-148-notice-cannot-rest-unexamined-taxpayer-explanation.html"
-        },
-        {
-          "category": "Income Tax",
-          "headline": "TDS nahi katega toh bhi penalty nahi jab seller tax de de: ITAT",
-          "detail": "ITAT ne NRI buyer ki penalty hata di kyunki seller ne property sale ka tax khud pay kar diya aur Form 26A diya.",
-          "cga_view": "Agar TDS galti se miss ho jaye toh seller se Form 26A le aayen aur ensure karein ki tax pay kiya gaya hai. Penalty se bach sakte hain.",
-          "source_type": "trade",
-          "source_name": "taxscan.in",
-          "source_url": "https://www.taxscan.in/income-tax/nri-buyer-fails-to-deduct-tds-on-225-cr-property-purchase-itat-deletes-112-lakh-penalty-as-seller-paid-tax"
         }
       ],
       "due_dates": []
