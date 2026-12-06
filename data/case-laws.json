@@ -1,6 +1,91 @@
 {
-  "last_updated": "2026-12-05T02:00:22.722Z",
+  "last_updated": "2026-12-06T02:00:21.931Z",
   "days": [
+    {
+      "date": "2026-12-06",
+      "cases": [
+        {
+          "law": "Income Tax",
+          "court": "ITAT Mumbai",
+          "case_name": "Wadhwa Group Holdings Private Limited Vs DCIT (ITAT Mumbai)",
+          "appeal_number": "",
+          "judgment_date": "",
+          "assessment_year": "2020-21",
+          "section": "Section 270A",
+          "facts": "Wadhwa Group Holdings ka case tha. Interest capitalisation par dispute tha. Revenue ne Rs. 8.78 crore ka penalty Section 270A ke tahat lagaya, jo penalty underreporting/disallowance ke liye lagti hai.",
+          "issue": "Kya Section 270A ki penalty sahi thi interest capitalisation wale mamle mein?",
+          "held": "ITAT ne penalty hata di. Court ne dekha ki yeh ek genuine difference of opinion tha, koi galat intention nahi tha.",
+          "outcome": "Assessee",
+          "takeaway": "Agar koi addition sirf technical dispute of opinion par ho, toh Section 270A ki penalty lagne ka khatra kam hai. Assessing Officer ke har decision ko penalty ka base nahi mana jayega.",
+          "source_name": "TaxGuru",
+          "source_url": "https://taxguru.in/income-tax/itat-mumbai-deletes-rs-8-78-crore-section-270a-penalty-interest-capitalisation-dispute.html"
+        },
+        {
+          "law": "Income Tax",
+          "court": "ITAT Delhi",
+          "case_name": "Tarun Puri Vs ACIT (ITAT Delhi)",
+          "appeal_number": "",
+          "judgment_date": "",
+          "assessment_year": "2024-25",
+          "section": "",
+          "facts": "Tarun Puri ke case mein Assessing Officer ne assessment kiya, lekin upar se Additional CIT ka approval bina zarurat le liya gaya.",
+          "issue": "Kya bina zaroorat Additional CIT ki approval lene se pura assessment hi radd ho sakta hai?",
+          "held": "ITAT ne assessment ko radd kar diya. Court bola ki unnecessary approval lene se pura process invalid ho jata hai.",
+          "outcome": "Assessee",
+          "takeaway": "Agar department bina mandatory requirement ke kisi upar authority ki approval leta hai, toh pura assessment process invalid ho sakta hai. Notice par technical lapses pe bhi dhyan do.",
+          "source_name": "TaxGuru",
+          "source_url": "https://taxguru.in/income-tax/regular-assessment-quashed-unwarranted-additional-cit-approval-itat-delhi.html"
+        },
+        {
+          "law": "Income Tax",
+          "court": "Calcutta High Court",
+          "case_name": "PCIT Vs SPPL Property Management Pvt. Ltd. (Calcutta High Court)",
+          "appeal_number": "",
+          "judgment_date": "",
+          "assessment_year": "2012-13",
+          "section": "Section 80IA",
+          "facts": "SPPL Property Management Pvt. Ltd. ne apne project par Section 80IA (infrastructure projects par deduction milta hai) claim kiya. ITAT ne consent order de diya tha assessee ke haq mein. Revenue ne High Court mein appeal ki.",
+          "issue": "Kya Revenue ki appeal ITAT ke consent order ke khilaaf maintainable thi?",
+          "held": "High Court ne Revenue ki appeal kharij kar di. Bola ki jab ITAT ka consent order hai, toh uske khilaaf generally appeal nahi ho sakti.",
+          "outcome": "Assessee",
+          "takeaway": "Agar ITAT ne consent order pass kiya hai, toh uske khilaaf Revenue ki appeal turant nahi chalegi. Agar aapka case consent order se favor mein resolve ho jaye toh us par usually challenge nahi banta.",
+          "source_name": "TaxGuru",
+          "source_url": "https://taxguru.in/income-tax/revenue-appeal-against-itat-consent-order-section-80ia-deduction-dismissed-calcutta-hc.html"
+        },
+        {
+          "law": "Income Tax",
+          "court": "ITAT Pune",
+          "case_name": "Bajaj Housing Finance Limited Vs PCIT (ITAT Pune)",
+          "appeal_number": "",
+          "judgment_date": "",
+          "assessment_year": "2018-19",
+          "section": "Section 36(1)(viia)",
+          "facts": "Bajaj Housing Finance ne standard assets par Section 36(1)(viia) mein deduction claim kiya. PCIT ne revision utha liya ki deduction galat claim hua.",
+          "issue": "Kya PCIT revision le sakta hai jab deduction standard assets par claim hua ho?",
+          "held": "ITAT ne PCIT ka revision radd kar diya. Bola ki deduction standard assets par allowed hai agar law ke hisaab se kiya hai.",
+          "outcome": "Assessee",
+          "takeaway": "Agar Section 36(1)(viia) ke claims records ke hisaab se sahi hain, toh department revision nahi utha sakta. Claim karte waqt terms puri tarah samajh lo.",
+          "source_name": "TaxGuru",
+          "source_url": "https://taxguru.in/income-tax/itat-pune-quashes-revision-section-36-1-viia-deduction-standard-assets.html"
+        },
+        {
+          "law": "Income Tax",
+          "court": "ITAT Delhi",
+          "case_name": "Blue Bell Promoters Pvt. Ltd. Vs ACIT (ITAT Delhi)",
+          "appeal_number": "",
+          "judgment_date": "",
+          "assessment_year": "2011-12",
+          "section": "Section 68",
+          "facts": "Blue Bell Promoters Pvt. Ltd. ke case mein Section 68 (jo unexplained cash credit ke liye hai) mein loans ko add kiya gaya. Though reassessment valid tha, loan creditors ki verification complete nahi hui thi.",
+          "issue": "Kya Section 68 add karne se pehle loan creditors ki proper verification jaruri hai?",
+          "held": "ITAT ne addition ko wapas bhej diya verification ke liye. Bola ki bina sahi checking ke Section 68 ka addition sahi nahi hai.",
+          "outcome": "",
+          "takeaway": "Agar aap ke books mein loan dikh raha hai, toh har creditor ka proof zaroor jama karo. Chahe reassessment valid ho, verification complete karana jaruri hai.",
+          "source_name": "TaxGuru",
+          "source_url": "https://taxguru.in/income-tax/section-68-addition-remanded-verification-loan-creditors-valid-reassessment-itat-delhi.html"
+        }
+      ]
+    },
     {
       "date": "2026-12-05",
       "cases": [
@@ -4394,107 +4479,6 @@
           "takeaway": "Agar aapke against third-party entry par addition ho raha hai to pucca proof maang sakte ho, bina corroboration ke addition nahi hona chahiye.",
           "source_name": "taxguru.in",
           "source_url": "https://taxguru.in/income-tax/itat-pune-deletes-rs-30-lakh-section-69-addition-based-party-entry.html"
-        }
-      ]
-    },
-    {
-      "date": "2026-10-22",
-      "cases": [
-        {
-          "law": "Income Tax",
-          "court": "ITAT Lucknow",
-          "case_name": "Sahkari Ganna Vikas Samiti Limited Vs ACIT Sitapur/CPC (ITAT Lucknow)",
-          "appeal_number": "",
-          "judgment_date": "",
-          "assessment_year": "2019-20",
-          "section": "Section 80P (Deduction to co-op societies)",
-          "facts": "Ek co-op society ka case tha. Inhone apni ITR late bhari thi. CPC ne is wajah se Section 80P ki ₹1.64 crore deduction disallow kar di.",
-          "issue": "Kya CPC late ITR file hone par Section 80P ki deduction mana kar sakta hai?",
-          "held": "ITAT Lucknow ne kaaha ki CPC ke paas yeh power nahi hai ki woh late ITR ke chakkar mein Section 80P deduction rok de. Isliye society ko puri deduction milni chahiye.",
-          "outcome": "Assessee",
-          "takeaway": "Agar aap co-op society hain aur late ITR file hui ho, fir bhi Section 80P deduction mil sakti hai. Disallowance sirf department notice se ho, CPC apne aap nahi kar sakta.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/income-tax/section-80p-deduction-cannot-disallowed-cpc-belated-itr-ay-2019-20-itat-lucknow.html"
-        },
-        {
-          "law": "Income Tax",
-          "court": "ITAT Mumbai",
-          "case_name": "DCIT Vs Hitesh S. Mehta (ITAT Mumbai)",
-          "appeal_number": "",
-          "judgment_date": "",
-          "assessment_year": "1992-93",
-          "section": "",
-          "facts": "Yahaan Revenue ne unexplained share investment aur bank deposit pe addition kari thi. Assessee ne ₹2.77 crore interest expense claim kiya tha.",
-          "issue": "Kya unexplained investment add ho sakti hai aur kya interest expense allow hoga?",
-          "held": "ITAT ne sari unexplained investment aur deposit wali addition hata di. ₹2.77 crore ka interest expense bhi allow kar diya. Revenue ki appeal fail ho gayi.",
-          "outcome": "Assessee",
-          "takeaway": "Agar aap ke investment transactions genuine hain aur records dikh gaye, toh addition hata di jayegi. Interest claim bhi sahi ho toh mil sakta hai.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/income-tax/unexplained-share-investments-deleted-interest-deduction-allowed-itat-mumbai.html"
-        },
-        {
-          "law": "Income Tax",
-          "court": "ITAT Ahmedabad",
-          "case_name": "Yanfeng India Automotive Interior Systems Pvt. Ltd. Vs Joint CIT (OSD) (ITAT Ahmedabad)",
-          "appeal_number": "",
-          "judgment_date": "",
-          "assessment_year": "2015-16",
-          "section": "",
-          "facts": "Company ne apne associated enterprise (AE) ko ₹3.07 crore reimburse kiye. Department ne bola koi actual service ya business proof nahi diya gaya, toh ALP zero lagayi.",
-          "issue": "Kya reimbursement pe ALP zero ho sakta hai jab tak koi business link ka proof na ho?",
-          "held": "ITAT ne kaaha, kyunki assessee ne service aur business connection ka koi saboot nahi diya, isliye ₹3.07 crore ka ALP zero theek hai.",
-          "outcome": "Revenue",
-          "takeaway": "Agar AE ko payment kar rahe ho toh har service ka kaam aur proof zaroor file karo, nahi toh pura ALP zero ho jayega.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/income-tax/itat-upholds-nil-alp-rs-3-07-crore-ae-reimbursement-lack-evidence.html"
-        },
-        {
-          "law": "Income Tax",
-          "court": "ITAT Hyderabad",
-          "case_name": "Adama India Pvt. Ltd. Vs DCIT (ITAT Hyderabad)",
-          "appeal_number": "",
-          "judgment_date": "",
-          "assessment_year": "2013-14",
-          "section": "",
-          "facts": "Assessee ne AE ko management services ke ₹5.10 crore diye. Department ne ALP zero laga diya aur ya SBI lending rate laga kar adjustment kara tha.",
-          "issue": "Kya AE se management services liye paison pe ALP zero ya SBI lending rate se adjustment sahi hai?",
-          "held": "ITAT Hyderabad ne bola department ALP zero nahi kar sakta bina basis ke. SBI lending rate se bhi adjustment galat hai. Sari TP adjustment hata di.",
-          "outcome": "Assessee",
-          "takeaway": "AE ki services ka sahi benchmarking aur documents zaruri hain. Department bina logic zero nahi kar sakta.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/income-tax/itat-deletes-rs-5-10-crore-tp-adjustments-management-services-ae-receivables.html"
-        },
-        {
-          "law": "Income Tax",
-          "court": "ITAT Mumbai",
-          "case_name": "Henkel Chembond Surface Technologies Ltd. Vs ACIT (ITAT Mumbai)",
-          "appeal_number": "",
-          "judgment_date": "",
-          "assessment_year": "2013-14",
-          "section": "",
-          "facts": "Yahaan regional management services pe ₹3.73 crore ka TP adjustment hua. Department ne ALP ko bina method ka use kiye direct zero kar diya.",
-          "issue": "Kya TPO ALP ko bina koi prescribed method ke use kiye zero kar sakta hai?",
-          "held": "ITAT ne ₹3.73 crore ka adjustment hata diya. Bola bina method ke direct ALP zero lagana galat hai.",
-          "outcome": "Assessee",
-          "takeaway": "Transfer pricing mein, department ko prescribed method use karna padega. Sirf andaz se ALP zero nahi kar sakte.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/income-tax/tpo-cannot-determine-alp-nil-without-prescribed-method-itat-mumbai-deletes-rs-3-73-crore-tp-adjustment.html"
-        },
-        {
-          "law": "Income Tax",
-          "court": "ITAT Mumbai",
-          "case_name": "Balakrishna Venkapppa Bhandary Vs DCIT (ITAT Mumbai)",
-          "appeal_number": "",
-          "judgment_date": "",
-          "assessment_year": "2018-19",
-          "section": "Section 56(2)(x) (gifts/under-value asset transfer)",
-          "facts": "Assessee ne property purchase ki. Department ne allotment date pe stamp duty value check kari aur ₹26.98 lakh ka addition Section 56(2)(x) mein kiya.",
-          "issue": "Kya stamp duty allotment-date pe 10% se andar ho toh Section 56(2)(x) addition banti hai?",
-          "held": "ITAT ne addition hata di kyunki allotment date stamp value market value se 10% ke andar thi.",
-          "outcome": "Assessee",
-          "takeaway": "Property lene dene mein allotment date ki stamp value aur 10% ka margin check karo, extra addition nahi hogi.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/income-tax/section-56-2-addition-deleted-allotment-date-stamp-10-percent-limit-itat-mumbai.html"
         }
       ]
     }
