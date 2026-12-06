@@ -1,6 +1,107 @@
 {
-  "last_updated": "2026-12-05T02:15:26.956Z",
+  "last_updated": "2026-12-06T02:15:29.242Z",
   "days": [
+    {
+      "date": "2026-12-06",
+      "items": [
+        {
+          "cat": "Other",
+          "authority": "-",
+          "ref": "",
+          "headline": "2026 mein naye company aur LLP registration tezi se badhe",
+          "effective": "",
+          "what": "FY 2026-27 ke pehle 7 mahine mein 1.54 lakh nayi companies aur 68,938 LLP banaayi gayi. Business incorporation mein zor aaya hai.",
+          "who": "Naya business shuru karne wale log, startups ya LLP ya company banwane ki soch rahe hain.",
+          "action": "Agar nayi company ya LLP shuru karni hai to, registration process samajh lijiye. Naye registration ka trend dekh kar decision le sakte hain.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/finance/business/company-llp-registrations-driving-economic-growth-2026.html"
+        },
+        {
+          "cat": "RBI Policy",
+          "authority": "IDFC FIRST Bank",
+          "ref": "",
+          "headline": "IDFC FIRST Bank ka 5 saal ka tax saver deposit scheme",
+          "effective": "04-11-2026",
+          "what": "IDFC FIRST Bank ne 5 saal ke tax saver deposit par latest rates, lock-in period, aur Section 123 deduction ki jaankari di hai. TDS aur DICGC cover bhi hai.",
+          "who": "Individuals jo tax bachane ke liye fixed deposit lena chahte hain.",
+          "action": "Tax saving deposit ke liye IDFC FIRST Bank ki branch ya website par updates check karein. Eligible banne par hi invest karein.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/finance/idfc-bank-tax-saver-deposit-5-year-rates-lock-tax-deduction-tds.html"
+        },
+        {
+          "cat": "RBI Policy",
+          "authority": "CSB Bank",
+          "ref": "",
+          "headline": "CSB Bank ka 5 saal ka tax saving deposit update aaya",
+          "effective": "03-12-2026",
+          "what": "CSB Bank ki tax saving term deposit ki details update hui hain. 5 saal ka lock-in, nayi rates, Section 123 ki deduction, TDS aur DICGC cover ka option diya gaya hai.",
+          "who": "Tax saving fixed deposit lene wale persons, investors.",
+          "action": "Deposit karne se pehle CSB Bank ki branch ya website se eligibility aur nayi shartein confirm karein.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/finance/csb-tax-savings-support-5-year-deposit-rate-lock-tax-guide.html"
+        },
+        {
+          "cat": "RBI Policy",
+          "authority": "Reserve Bank of India",
+          "ref": "",
+          "headline": "RBI ne repo rate ab 6% kar diya, turant effect",
+          "effective": "",
+          "what": "RBI ne repo rate ko 6% kiya, SDF ko 5.75% aur MSF ko 6.25% kar diya hai. Effect turant hai.",
+          "who": "Banks aur unse loan lene waale customers, FD karwane wale log.",
+          "action": "Bank loan ya FD lene se pehle nayi rates ka effect check kar lijiye. Loan ke EMI ya FD ka interest badal sakta hai.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/rbi/rbi-hikes-repo-rate-6-percent-sdf-5-75-percent-msf-6-25-percent.html"
+        },
+        {
+          "cat": "RBI Policy",
+          "authority": "Reserve Bank of India",
+          "ref": "",
+          "headline": "RBI ne repo rate 6% par ki, foreign investment aur FDI rules badle",
+          "effective": "",
+          "what": "RBI ne repo rate 6% kara hai, 2026–27 ke liye 7.5% GDP growth ka estimate diya, foreign debt investment aur FDI records ke rules mein bhi badlav kiye.",
+          "who": "Banks, foreign investors, FDI se jude professionals.",
+          "action": "Foreign investment ya FDI se related compliance check karein. Naye RBI circulars ka pura detail padhein.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/rbi/rbi-raises-repo-rate-50-basis-points-6-percent-announces-regulatory-measures.html"
+        },
+        {
+          "cat": "Loan",
+          "authority": "Reserve Bank of India",
+          "ref": "",
+          "headline": "RBI ka repo rate 6% hone se loan EMI par asar padega",
+          "effective": "04-12-2026",
+          "what": "RBI ne repo rate 6% kar diya hai. Isse home loan ki EMI, FD ke interest, aur dusre sectors par asar ho sakta hai.",
+          "who": "Home loan, other loan borrowers aur FD rakhne wale log.",
+          "action": "Apni EMI ya FD interest par iss change ka effect apne bank se confirm kar lein. Loan rate change notice dhyan se dekhein.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/rbi/rbi-hikes-repo-rate-50-bps-6-percent-impact-home-loan-emis-fds-stock-market-indian-economy.html"
+        },
+        {
+          "cat": "MSME",
+          "authority": "Reserve Bank of India",
+          "ref": "RBI Circular No. 30 dated December 3, 2026",
+          "headline": "RBI ne micro aur small enterprises ko forex risk reserve se chhut di",
+          "effective": "03-12-2026",
+          "what": "RBI ne micro aur small enterprises ko foreign exchange risk reserve requirement se mukt kiya hai. Forex derivative guidelines bhi revise hui hain.",
+          "who": "Micro aur small enterprises jo forex transactions karte hain.",
+          "action": "Aap micro ya small enterprise hain to apne forex reserve requirements ke naye rules check karein. Nayi guideline padh kar implementation karein.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/rbi/rbi-exempts-micro-small-enterprises-foreign-exchange-risk-reserve-requirements.html"
+        },
+        {
+          "cat": "SEBI",
+          "authority": "SEBI",
+          "ref": "",
+          "headline": "SEBI ne 2026 ke BCP aur disaster recovery rules diye",
+          "effective": "03-12-2026",
+          "what": "SEBI ne stock exchange, clearing corporation, depository ke liye business continuity aur disaster recovery process ka circular jari kiya hai. Usme data recovery aur drills ka mention hai.",
+          "who": "Stock exchange, clearing corporation, depository ya inke IT compliance professionals.",
+          "action": "BCP aur disaster recovery guidelines ki implementation dates aur SOPs padhkar action plan bana lein.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/sebi/sebi-bcp-disaster-recovery-circular-2026-mii-implementation-guide.html"
+        }
+      ]
+    },
     {
       "date": "2026-12-05",
       "items": [
@@ -2870,107 +2971,6 @@
           "action": "Remit karne se pehle KYC, process aur cost details SBI ki website pe thoroughly check karein.",
           "source_name": "taxguru.in",
           "source_url": "https://taxguru.in/finance/state-bank-india-overseas-remittance-profile-fxout-lrs-kyc-costs-tcs.html"
-        }
-      ]
-    },
-    {
-      "date": "2026-10-22",
-      "items": [
-        {
-          "cat": "RBI Policy",
-          "authority": "Reserve Bank of India",
-          "ref": "",
-          "headline": "Kotak Bank ki new callable FD: 365 din se 15 mahine tak",
-          "effective": "",
-          "what": "Kotak Mahindra Bank ka domestic callable fixed deposit profile aaya hai. Isme rate, premature closure, DICGC cover aur income tax ka treatment diya gaya hai. Ye fixed deposit 365 din se kam 15 mahine tak ke liye hai.",
-          "who": "Jo Kotak Mahindra Bank mein FD rakhwana chahte hain, un domestic depositors ke liye hai.",
-          "action": "Agar FD soch rahe ho to rate aur premature closure condition thoroughly check karo. DICGC insurance aur tax ka effect bhi samajh lo.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/finance/kotak-mahindra-bank-callable-fixed-deposit-365-days-15-months-rates-premature-closure-dicgc-tax.html"
-        },
-        {
-          "cat": "RBI Policy",
-          "authority": "Reserve Bank of India",
-          "ref": "",
-          "headline": "EbixCash World Money: Forex aur Remittance ki RBI AD-II profile",
-          "effective": "",
-          "what": "EbixCash World Money ka profile diya gaya hai - isme RBI AD-II ke under currency notes, travel card, permitted remittances, KYC aur TCS ka coverage hai. Grievance redressal, GST aur settlement ki bhi jankari hai.",
-          "who": "Jo travel, remittance ya forex transaction EbixCash World Money ke through karte hain, unke liye hai.",
-          "action": "Remittance ya forex lene se pehle apna KYC aur TCS ka structure check karo. Permitted transactions aur charges samajh lo.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/finance/ebixcash-world-money-rbi-ad-ii-forex-remittance-kyc-costs-tcs.html"
-        },
-        {
-          "cat": "RBI Policy",
-          "authority": "Reserve Bank of India",
-          "ref": "",
-          "headline": "SBI Overseas Remittance Profile: FxOUT, LRS aur KYC details",
-          "effective": "",
-          "what": "SBI ke overseas remittance ki poori profile aayi hai - YONO FxOUT, branch processing, LRS eligibility, KYC, costs, GST, TCS ki saari details hain.",
-          "who": "SBI se foreign remittance ya LRS use karne wale customers ke liye hai.",
-          "action": "Agar foreign remittance karna hai to YONO ya branch process samajh lo. KYC aur eligibility document ready rakho. Charges aur TCS ka dhyan rakho.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/finance/state-bank-india-overseas-remittance-profile-fxout-lrs-kyc-costs-tcs.html"
-        },
-        {
-          "cat": "RBI Policy",
-          "authority": "Reserve Bank of India",
-          "ref": "",
-          "headline": "UCO Bank 444 din ki FD: Rate, senior citizen premium aur tax",
-          "effective": "",
-          "what": "UCO Bank ki 444 din ki domestic FD ke rate, senior citizen premium, premature closure, DICGC cover aur tax treatment ki jaankari di gayi hai.",
-          "who": "UCO Bank mein 444 din ki FD lene wale individual ya senior citizen ke liye hai.",
-          "action": "Rate table, premature closure, insurance cover aur tax rule detail mein study karo. Pan card ya KYC ready rakhein.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/finance/uco-bank-444-day-domestic-term-deposit-rates-tax-deposit-insurance.html"
-        },
-        {
-          "cat": "SEBI",
-          "authority": "Securities and Exchange Board of India",
-          "ref": "",
-          "headline": "NCD BSE/NSE par list karne ka SEBI guide",
-          "effective": "",
-          "what": "NCD yaani non-convertible debenture ko BSE/NSE par list karne ke complete rules aur process ka practical guide diya gaya hai, including eligibility, approvals, documents aur private placement process.",
-          "who": "Jo companies ya professionals NCD list karna chahte hain ya NCD issue deal handle karte hain, unke liye hai.",
-          "action": "List karne se pehle SEBI rules, document requirement aur approvals ka full checklist refer karo. Timeline ka dhyan rakho.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/sebi/listing-non-convertible-debentures-bse-nse-practitioners-guide.html"
-        },
-        {
-          "cat": "SEBI",
-          "authority": "Securities and Exchange Board of India",
-          "ref": "",
-          "headline": "Zerodha NSE Currency Derivatives: SEBI registration details",
-          "effective": "",
-          "what": "Zerodha ki NSE currency derivatives service ka profile hai, jo SEBI registered hai. Isme eligible INR currency pairs, declaration, charges, settlement aur risks diye gaye hain.",
-          "who": "Currency trading karne wale individuals aur entities jo Zerodha platform use karte hain, unke liye hai.",
-          "action": "Currency derivatives mein trade karne se pehle SEBI registration check karo, saare eligible pairs aur charges samajh lo, aur KYC complete karo.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/finance/zerodha-currency-derivatives-profile-sebi-registration-nse-pairs-fees-kyc-tax.html"
-        },
-        {
-          "cat": "Scheme",
-          "authority": "ICICI Prudential Mutual Fund",
-          "ref": "",
-          "headline": "ICICI Prudential Large Cap Fund ki nayi scheme details aayi",
-          "effective": "",
-          "what": "ICICI Prudential Large Cap Fund ke official scheme features, mandate, exit load, plan aur NIFTY 100 TRI ke linkage ki jaankari mili hai. Isme risk aur tax impact bhi bataya gaya hai.",
-          "who": "Jo investors apna paisa large cap mutual fund schemes me daalna soch rahe hain ya ICICI Prudential ke client hain, unke liye hai.",
-          "action": "Fund ka mandate, costs, exit load aur risk profile achhi tarah samajh lo. Investment se pehle offer document padh lo.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/finance/icici-prudential-large-cap-fund-current-mandate-costs-risks-tax.html"
-        },
-        {
-          "cat": "SEBI",
-          "authority": "Securities and Exchange Board of India",
-          "ref": "",
-          "headline": "SEBI Listing Regulations 2026 mein amendment lagu",
-          "effective": "",
-          "what": "SEBI ne apne Listing Obligations and Disclosure Requirements Regulations, 2026 mein amendment kiya hai. Isme listed companies ke compliance aur disclosure rules mein badlav hua hai.",
-          "who": "Listed companies ya jo listing ki planning kar rahe hain, unke directors, compliance officers aur CS ke liye hai.",
-          "action": "Nayi amendment copy carefully padho. Disclosure aur compliance ki updated checklist bana lo. Q&A ke liye SEBI site check karo.",
-          "source_name": "sebi.gov.in",
-          "source_url": "https://www.sebi.gov.in/legal/regulations/oct-2026/securities-and-exchange-board-of-india-listing-obligations-and-disclosure-requirements-third-amendment-regulations-2026_105330.html"
         }
       ]
     }
