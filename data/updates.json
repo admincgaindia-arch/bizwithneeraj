@@ -1,6 +1,58 @@
 {
-  "last_updated": "2026-12-07T01:30:58.943Z",
+  "last_updated": "2026-12-08T01:30:59.470Z",
   "digests": [
+    {
+      "date": "2026-12-08",
+      "summary": "Aaj mostly Income Tax aur GST related tribunal rulings aaye hain, kuch compliance process par bhi trade press coverage mili hai. Official notification waali koi major update nahi hai.",
+      "items": [
+        {
+          "category": "GST",
+          "headline": "Revenue Neutrality ne tax evasion allegation hata diya",
+          "detail": "GSTAT Thiruvanthapuram ne bola, agar transaction revenue-neutral hai to Section 74 CGST Act ke tahat tax evasion ka allegation nahi lag sakta. Ye mainly un cases mein lagega jahan aakhri mein govt ko loss nahi hua.",
+          "cga_view": "Agar aapke case mein revenue neutrality hai, to GST department ke notices ka jawab dene mein yeh point zarur check kara lo. GST litigation mein yeh precedent helpful hai.",
+          "source_type": "trade",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/goods-and-service-tax/revenue-neutrality-negates-tax-evasion-allegation-section-74-cgst-act-gstat-thiruvanthapuram.html"
+        },
+        {
+          "category": "Income Tax",
+          "headline": "PCIT Section 263 sirf apne satisfaction par hi chala sakta hai",
+          "detail": "ITAT Delhi ne clarify kiya—Principal Commissioner AO ki borrowed satisfaction par Section 263 invoke nahi kar sakta. Matlab reasoned judgement hona zaruri hai.",
+          "cga_view": "Agar aapke case mein PCIT ne bas AO ki finding utha kar revision kiya hai, to challenge possible hai. Draft response bana lo.",
+          "source_type": "trade",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/income-tax/pcit-cannot-invoke-section-263-borrowed-satisfaction-assessing-officer-itat-delhi.html"
+        },
+        {
+          "category": "Income Tax",
+          "headline": "Sirf Form 26AS mismatch se income add nahi ho sakti",
+          "detail": "ITAT Chennai ne bola, sirf Form 26AS mismatch hone se income addition justify nahi hota jab tak aur koi evidence na ho.",
+          "cga_view": "Aapke tax assessment mein agar sirf 26AS difference ke basis par addition ho, to zarur object karo. Proper documentation submit karo.",
+          "source_type": "trade",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/income-tax/form-26as-mismatch-cannot-justify-income-addition-itat-chennai.html"
+        },
+        {
+          "category": "Income Tax",
+          "headline": "Section 148 notice invalid agar CBDT income-jurisdiction breach ho",
+          "detail": "ITAT Jaipur ne kaha, agar CBDT ki income-based jurisdiction ki breach ho jaye to section 148 notice valid nahi rahegi.",
+          "cga_view": "Aapko agar 148 notice aayi hai, to issuing officer ki jurisdiction check kara lo. Galat jurisdiction pe notice challenge karna strong ground hai.",
+          "source_type": "trade",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/income-tax/section-148-notice-invalid-breach-cbdts-income-based-jurisdiction-itat-jaipur.html"
+        },
+        {
+          "category": "Income Tax",
+          "headline": "Industrial park deduction, CBDT notification delay se deny nahi hogi",
+          "detail": "ITAT Kolkata ne bola, agar industrial park approved hai to CBTD notification delay ki wajah se deduction deny nahi ki ja sakti.",
+          "cga_view": "Industrial park claim waale deduction agar stuck hain, to ye precedent tribunal mein quote kar sakte ho. Required approval documents ready rakho.",
+          "source_type": "trade",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/income-tax/cbdt-notification-delay-cannot-deny-deduction-approved-industrial-park-itat-kolkata.html"
+        }
+      ],
+      "due_dates": []
+    },
     {
       "date": "2026-12-07",
       "summary": "Aaj ki digest mein GST aur Income Tax ke kuch important tribunal rulings cover kiye hain. Sab items trade press se hain, toh official circular ya notification aane ka wait bhi karein.",
@@ -3113,49 +3165,6 @@
           "source_type": "trade",
           "source_name": "taxguru.in",
           "source_url": "https://taxguru.in/income-tax/itat-agra-deletes-sbi-tds-demands-foreign-lfc-court-protection.html"
-        }
-      ],
-      "due_dates": []
-    },
-    {
-      "date": "2026-10-09",
-      "summary": "Aaj kis digest mein GST Council ke kayi naye proposals aur recent court rulings ko highlight kiya gaya hai. Sabhi updates business owners ke liye relevant hai, compliance par dhyan dena zaroori hai.",
-      "items": [
-        {
-          "category": "GST",
-          "headline": "GST Council: Simplified Scheme for B2C Businesses Proposed",
-          "detail": "GST Council ne propose kiya hai ki B2C businesses jinka turnover ₹5 crore tak hai, woh ek hi annual GST return file karein aur taxes quarterly pay karein. Abhi sirf proposal stage par hai, implementation details pending hain.",
-          "cga_view": "Agar aapka turnover ₹5 crore ke andar hai, to news pe nazar rakhein. Scheme finalize ho jaye to compliance load kam ho sakta hai.",
-          "source_type": "trade",
-          "source_name": "taxscan.in",
-          "source_url": "https://www.taxscan.in/gst/gst-council-meeting-one-annual-gst-return-quarterly-tax-payments-proposed-for-b2c-businesses-with-turnover-up-to-5-crore"
-        },
-        {
-          "category": "GST",
-          "headline": "GST Council: General Penalty Reduce Karne Ki Recommendation",
-          "detail": "GST Council ne general penalty ko ₹25,000 se kam karke ₹10,000 karne ki recommendation di hai. Abhi apply nahi hui, official notification ka wait hai.",
-          "cga_view": "Abhi koi action na lein, lekin penalty provisions mein mildness ane ki umeed hai. Official update aate hi review karein.",
-          "source_type": "trade",
-          "source_name": "taxscan.in",
-          "source_url": "https://www.taxscan.in/gst/57th-gst-council-recommends-reduction-in-general-penalty-from-25000-to-10000"
-        },
-        {
-          "category": "GST",
-          "headline": "GSTR-3B vs GSTR-2A Mismatch Pe Direct ITC Rejection Nahi",
-          "detail": "GST Appellate Tribunal ne bola hai ki sirf GSTR-3B aur 2A ka mismatch hona ITC reject karne ke liye kaafi nahi hai. Verification, invoices, supplier records bhi dekhne zaroori hain.",
-          "cga_view": "Agar aapka ITC mismatch notice aaye to sab documents ready rakhein aur CBIC Circular ke hisaab se verification ki demand karein.",
-          "source_type": "trade",
-          "source_name": "taxscan.in",
-          "source_url": "https://www.taxscan.in/gst/gstr-3b-vs-gstr-2a-mismatch-alone-cannot-deny-gst-itc-verification-under-cbic-circular-required-gstat-read-order"
-        },
-        {
-          "category": "Ruling",
-          "headline": "DCIT Assessment Without Jurisdiction Quashed: ITAT Kolkata",
-          "detail": "ITAT Kolkata ne ek assessment ko khatam kar diya kyunki DCIT ne apni pecuniary limit se bahar assessment kiya tha. CBDT instructions ka violation hua hai.",
-          "cga_view": "Agar department ne aapke case mein similar jurisdiction galti ki ho, to aap bhi appeal ya objection file kar sakte hain.",
-          "source_type": "trade",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/income-tax/dcit-assessment-without-pecuniary-jurisdiction-quashed-itat-kolkata.html"
         }
       ],
       "due_dates": []
