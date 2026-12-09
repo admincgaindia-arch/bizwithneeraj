@@ -1,6 +1,95 @@
 {
-  "last_updated": "2026-12-08T02:15:28.275Z",
+  "last_updated": "2026-12-09T02:15:29.753Z",
   "days": [
+    {
+      "date": "2026-12-09",
+      "items": [
+        {
+          "cat": "MSME",
+          "authority": "MSEFC, MSME Ministry",
+          "ref": "",
+          "headline": "MSME ko late payment par kaise milega recovery support",
+          "effective": "",
+          "what": "MSME business agar maal bech kar paise nahi mila hai to 18.75% statutory interest mil sakta hai. MSEFC arbitration aur MSME ODR portal ke zariye aap delayed payment recover kar sakte hain. Buyer ki payment deadline aur zimmedari bhi explain ki gayi hai.",
+          "who": "Un MSME suppliers par jo goods ya services bech kar payment ka intezaar kar rahe hain.",
+          "action": "Agar aap MSME ho jinka payment delay ho gaya hai, to MSME ODR portal try karo ya MSEFC arbitration ke options dekho. Interest claim ka bhi adhikar hai.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/finance/sold-delivered-not-paid-msmes-recover-delayed-payments-msme-odr.html"
+        },
+        {
+          "cat": "RBI Policy",
+          "authority": "DBS Bank India",
+          "ref": "",
+          "headline": "DBS Tax Saver Deposit: lock-in, tax benefit aur cover",
+          "effective": "",
+          "what": "DBS Bank India ka Tax Saver Deposit ek 5 year fixed deposit hai. Ye Section 123 ka deduction deta hai. Biyaj taxable hai, TDS lag sakta hai. DICGC deposit insurance bhi milta hai.",
+          "who": "Jo bhi DBS Bank mein Tax Saver Fixed Deposit lena chahte hain.",
+          "action": "Agar tax-saving FD chahiye, to bank se section 123 deduction aur TDS ka process samjho. Insurance coverage aur lock-in check karo.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/finance/dbs-bank-india-tax-saver-deposit-5-year-rate-lock-tax-dicgc-guide.html"
+        },
+        {
+          "cat": "RBI Policy",
+          "authority": "YES BANK",
+          "ref": "",
+          "headline": "YES BANK Tax Saver FD: Section 123 deduction available",
+          "effective": "20 November 2026",
+          "what": "YES BANK Tax Saver Fixed Deposit mein 5 saal ka lock-in hai. Section 123 ka deduction milta hai. Biyaj taxable hai. TDS aur DICGC cover bhi included hai.",
+          "who": "Jo YES BANK mein tax saving FD kholna chahte hain.",
+          "action": "Fixed deposit karne se pehle deduction aur lock-in samajh lo. Section 123 proof collect karo. TDS aur DICGC ka status pooch lo.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/finance/bank-tax-saver-fixed-deposit-5-year-rates-lock-tax-deduction-dicgc-cover.html"
+        },
+        {
+          "cat": "RBI Policy",
+          "authority": "South Indian Bank",
+          "ref": "",
+          "headline": "South Indian Bank outward remittance: documents aur charge guide",
+          "effective": "",
+          "what": "South Indian Bank ka AD Category-I outward remittance service hai. LRS eligible purposes, documentation, charges, settlement aur TCS cover karta hai. Grievance redressal ka process bhi diya gaya hai.",
+          "who": "Jinko South Indian Bank ke through foreign outward remittance karna hai.",
+          "action": "Remittance se pehle banka se eligible purpose, documents, charges aur TCS detail check karo. Agar issue aaye to grievance process follow karo.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/finance/south-indian-bank-outward-remittance-ad-scope-lrs-kyc-charges-settlement-tcs.html"
+        },
+        {
+          "cat": "SEBI",
+          "authority": "SEBI",
+          "ref": "",
+          "headline": "SEBI BCP-DR Circular: March aur June 2027 tak implement",
+          "effective": "3 December 2026",
+          "what": "SEBI ne exchanges, clearing corporations, aur depositories ke liye BCP-DR (Business Continuity Planning aur Disaster Recovery) roadmap diya hai. Implement March aur June 2027 tak hona hai.",
+          "who": "Stock exchange, clearing corporation, depository participants par lagu hai.",
+          "action": "Aap agar in entities mein kaam karte ho to circular ki implementation timeline aur steps ko dekho. Compliance ke process start karo.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/sebi/sebi-mii-bcp-dr-circular-2026-march-june-2027-implementation-roadmap.html"
+        },
+        {
+          "cat": "SEBI",
+          "authority": "SEBI",
+          "ref": "",
+          "headline": "Mirae Asset ELSS Tax Saver Fund: lock-in, risk aur tax points",
+          "effective": "",
+          "what": "Mirae Asset ELSS Tax Saver Fund ka review hai. 3 saal ka lock-in, current mandate aur October 2026 portfolio details di gayi hai. TER, risk aur tax aspects samjhai gayi hai.",
+          "who": "Jo tax-saving ELSS mutual funds mein invest karna chahte hain.",
+          "action": "Invest karne se pehle lock-in, TER, risk aur portfolio structure check karo. Tax treatment samajh lo.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/finance/mutual-funds/mirae-asset-elss-tax-saver-fund-lock-portfolio-ter-risk-tax.html"
+        },
+        {
+          "cat": "RBI Policy",
+          "authority": "RBL Bank",
+          "ref": "",
+          "headline": "RBL Bank Tax Saving FD: lock-in, cap aur deduction",
+          "effective": "1 October 2026",
+          "what": "RBL Bank ka Tax Saving FD 5 saal ke lock-in ke saath aata hai. ₹1.5 lakh cap hai. Section 123 deduction mil sakta hai, saath mein TDS aur DICGC cover bhi diya gaya hai.",
+          "who": "Jo RBL Bank mein tax-saving FD rakhna chahte hain.",
+          "action": "Deposit se pehle deduction ka process, deposit limit aur DICGC insurance check karo. Bank se documents aur process ki puri details lo.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/finance/rbl-bank-tax-savings-fixed-deposit-5-year-rates-lock-tax-deduction-dicgc-cover.html"
+        }
+      ]
+    },
     {
       "date": "2026-12-08",
       "items": [
@@ -2892,71 +2981,6 @@
           "what": "Ab listed NCD issuers ko SEBI LODR, debenture trustee reports aur Companies Act requirements follow karne ke liye updated calendar aur checklist mil gaya hai.",
           "who": "Sabhi listed Non Convertible Debenture (NCD) issuers aur unke debenture trustees.",
           "action": "Aap listed NCD issue karte hain to naya compliance calendar download karen. Sab deadline aur reporting document cross-check karen.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/sebi/listed-ncd-compliance-calendar-2026-sebi-lodr-debenture-trustee-companies-act-requirements.html"
-        }
-      ]
-    },
-    {
-      "date": "2026-10-25",
-      "items": [
-        {
-          "cat": "Loan",
-          "authority": "Reserve Bank of India",
-          "ref": "A.P. (DIR Series) Circular. No 28/2026-27",
-          "headline": "FEMA contravention compounding ab regional offices handle karengi",
-          "effective": "2026-10-23",
-          "what": "Ab RBI ki Central Office ki jagah, overseas investment, loan, lending aur guarantees se judi FEMA contraventions ka compounding Regional Offices karegi, kuch specific cases ko chhod ke.",
-          "who": "Authorised Dealer Category-I banks aur jo log overseas investment, borrowing, lending ya guarantee se judi transactions karte hain.",
-          "action": "Agar aapko FEMA contravention compounding karani hai to ab apne regional RBI office se sampark karo, Central Office ke bajaye.",
-          "source_name": "rbi.org.in",
-          "source_url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13745&Mode=0"
-        },
-        {
-          "cat": "Scheme",
-          "authority": "Indian Overseas Bank",
-          "ref": "",
-          "headline": "IOB Eighty Plus term deposit: 80+ ke liye khaas FD scheme",
-          "effective": "",
-          "what": "Indian Overseas Bank ne 80 saal se upar ke logon ke liye 'Eighty Plus' term deposit scheme chalayi hai. Guide mein term deposit ke rate, tenure, loan, TDS aur insurance ki jaankari di gayi hai.",
-          "who": "Wo customers jo 80 saal ya usse zyada ke hain aur IOB me deposit khulwana chahte hain.",
-          "action": "Agar aap ya aapke parivar me koi 80+ hai, to IOB ki local branch se Eighty Plus deposit scheme ki detail puchh sakte hain.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/finance/indian-overseas-bank-iob-term-deposit-rates-tenure-loan-tds-dicgc.html"
-        },
-        {
-          "cat": "Loan",
-          "authority": "Reserve Bank of India",
-          "ref": "",
-          "headline": "UAE company funding - equity ya loan? FEMA rules samjho",
-          "effective": "",
-          "what": "India se UAE company ko fund karne ke liye equity ya loan dono ka option hai. Guide mein FEMA ODI rules, net worth limit, shareholder loan ki rules aur UAE tax samjhaya gaya hai.",
-          "who": "Wo Indian businesses ya investors jo UAE me company ko directly fund karna chahte hain.",
-          "action": "Agar UAE me company ko fund kar rahe hain, to latest FEMA ODI rules aur loan/equity related guidelines zaroor check karo.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/rbi/funding-uae-company-india-equity-loan-fema-tax.html"
-        },
-        {
-          "cat": "SEBI",
-          "authority": "SEBI",
-          "ref": "",
-          "headline": "SEBI propose karta hai automatic route stock exchange aur depository ke liye",
-          "effective": "",
-          "what": "SEBI ne ek naya proposal diya hai jisme stock exchange aur depository apne kuch related kaam automatic route se kar sakte hain. Ismein financial limit aur governance safeguard bhi honge.",
-          "who": "Stock exchanges, depositories aur unke regulated activities me kaam karne wale businesses.",
-          "action": "Agar aap exchange ya depository business se jude hain to proposal ki detail SEBI ki website par check karo, taki future compliance plan kar sako.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/sebi/automatic-route-related-mii-activities-proposed-sebi.html"
-        },
-        {
-          "cat": "SEBI",
-          "authority": "SEBI",
-          "ref": "",
-          "headline": "Listed NCDs ke liye 2026 ka compliance calendar jaari",
-          "effective": "",
-          "what": "SEBI ne listed Non-Convertible Debentures (NCDs) ke liye naya compliance guide jaari kiya hai. Isme LODR filings, debenture trustee reports aur Companies Act requirements ki detail deadlines hai.",
-          "who": "Jitni bhi companies listed NCDs issue karti hain ya debenture trustees jo SEBI compliant hain.",
-          "action": "Aapki company listed NCD se judi hai to compliance calendar mein diye gaye filings aur requirements dekh lo aur schedule bana lo.",
           "source_name": "taxguru.in",
           "source_url": "https://taxguru.in/sebi/listed-ncd-compliance-calendar-2026-sebi-lodr-debenture-trustee-companies-act-requirements.html"
         }
