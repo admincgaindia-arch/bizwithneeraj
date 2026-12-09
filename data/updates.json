@@ -1,6 +1,40 @@
 {
-  "last_updated": "2026-12-08T01:30:59.470Z",
+  "last_updated": "2026-12-09T01:30:59.196Z",
   "digests": [
+    {
+      "date": "2026-12-09",
+      "summary": "Aaj GST aur Income Tax mein kuch important practical points nikle hain, saare trade press sources par based hain. Official notifications ka intezaar hai.",
+      "items": [
+        {
+          "category": "GST",
+          "headline": "GST update: RCM E-invoicing aur new E-way bill rules",
+          "detail": "December 2026 ki GST updates mein RCM self-invoice IRN, Metro Rail transport mein changes, aur January 2027 se 14-digit e-way bill/ERP compliance aa raha hai. Yeh sab trade reports ke mutabik hai, abhi official notification ka intezaar hai.",
+          "cga_view": "ERP system aur invoicing process ko update karne ki tayyari rakho, especially agar RCM ya Metro rail supply affected hai. Official GST notification aate hi implementation karo.",
+          "source_type": "trade",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/goods-and-service-tax/gst-update-december-2026-rcm-invoicing-bill-rules.html"
+        },
+        {
+          "category": "GST",
+          "headline": "GSTR-9 Table 8A mismatch: ITC reconcile ka guide",
+          "detail": "FY 2025-26 ka GSTR-9 file karte waqt Table 8A mein jo ITC mismatch hai, usko solve karne ke liye invoice-level reconciliation, Table 8D checks aur blocked credit rules ki jaanakari di gayi hai. Yeh ek trade guidance hai.",
+          "cga_view": "ITC claim accurate dikhane ke liye, supplier se data matching aur reconciliation process jaldi complete karo. Mismatches ignore mat karo, notice aa sakta hai.",
+          "source_type": "trade",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/goods-and-service-tax/gstr-9-table-8a-mismatch-itc-reconciliation-guide-fy-2025-26.html"
+        },
+        {
+          "category": "Income Tax",
+          "headline": "Section 44ADA vs Section 58: Presumptive tax for professionals",
+          "detail": "Section 58 presumptive scheme mein ₹50 lakh ya ₹75 lakh limit, 50% income presumptive basis pe count hogi. Books of account aur audit rules bhi point kiye gaye hain. Yeh trade summary hai, official notification ka wait hai.",
+          "cga_view": "Professionals ko apni income aur receipts ka record ready rakhna chahiye, taki scheme ka labh ya audit limit ka compliance sahi ho sake. Scheme ka detail official release par hi rely karo.",
+          "source_type": "trade",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/income-tax/section-44ada-section-58-presumptive-taxation-professionals-income-tax-act-2025.html"
+        }
+      ],
+      "due_dates": []
+    },
     {
       "date": "2026-12-08",
       "summary": "Aaj mostly Income Tax aur GST related tribunal rulings aaye hain, kuch compliance process par bhi trade press coverage mili hai. Official notification waali koi major update nahi hai.",
@@ -3131,40 +3165,6 @@
           "source_type": "trade",
           "source_name": "taxscan.in",
           "source_url": "https://www.taxscan.in/income-tax/calcutta-hc-quashes-transfer-pricing-order-us-92ca-3-of-income-tax-act-on-failure-to-grant-personal-hearing-read-order"
-        }
-      ],
-      "due_dates": []
-    },
-    {
-      "date": "2026-10-10",
-      "summary": "Aaj ki digest mein GST Council ki nai recommendations aur Income Tax ITAT ki do rulings cover ki gayi hain. Abhi saari details official notification ka intezaar kar rahi hain.",
-      "items": [
-        {
-          "category": "GST",
-          "headline": "57th GST Council: ITC, refunds, late fee waiver par proposals",
-          "detail": "GST Council ne ITC, refund, arrest, e-invoicing, aur small taxpayers ke liye late fees waiver par kai recommendations diye hain. Abhi ye proposals official notification ka intezaar kar rahe hain.",
-          "cga_view": "Filhaal koi step urgently na le – government notification aane par hi implementation hogi. Updates ka dhyan rakhein.",
-          "source_type": "trade",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/goods-and-service-tax/57th-gst-council-meeting-key-gst-reforms-itc-refund-relief.html"
-        },
-        {
-          "category": "Ruling",
-          "headline": "ITAT Kolkata: Wrong officer reassessment order quashed",
-          "detail": "ITAT Kolkata ne assessment ko quash kiya kyunki DCIT ka pecuniary jurisdiction nahi tha as per CBDT instruction.",
-          "cga_view": "Agar assessment officer appointment disputed hai, toh uska reference CBDT instruction ke saath check karen; galat officer order pass kare toh appeal consider karen.",
-          "source_type": "trade",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/income-tax/dcit-reassessment-without-pecuniary-jurisdiction-quashed-itat-kolkata.html"
-        },
-        {
-          "category": "Ruling",
-          "headline": "ITAT Agra: SBI par TDS demand court protection ke chalte hatayi",
-          "detail": "ITAT Agra ne seven SBI appeals allow kar di aur kaha ki Madras HC ke binding orders ke period mein TDS default nahi maana jayega.",
-          "cga_view": "Agar kisi case mein court ka protection hai, toh relevant period ka TDS dispute legal precedent ke according evaluate karein. Documents ready rakhen.",
-          "source_type": "trade",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/income-tax/itat-agra-deletes-sbi-tds-demands-foreign-lfc-court-protection.html"
         }
       ],
       "due_dates": []
