@@ -1,6 +1,58 @@
 {
-  "last_updated": "2026-12-09T01:30:59.196Z",
+  "last_updated": "2026-12-10T01:31:02.566Z",
   "digests": [
+    {
+      "date": "2026-12-10",
+      "summary": "Aaj mostly Income Tax ke rulings dominate kar rahe hain, ek important GST decision bhi hai. Official government notification ka item aaj nahi tha.",
+      "items": [
+        {
+          "category": "Income Tax",
+          "headline": "India-Montenegro DTAA Notification ab khatam",
+          "detail": "CBDT ne India-Montenegro Double Taxation Avoidance Agreement (DTAA) ka 2009 wala notification 8 December 2026 se rescind kar diya hai. Ab yeh agreement apply nahi hoga.",
+          "cga_view": "Agar aapka Montenegro ke saath transaction hai ya tha, to apne treaty benefit calculation phir se check karo.",
+          "source_type": "trade",
+          "source_name": "TaxGuru",
+          "source_url": "https://taxguru.in/income-tax/cbdt-rescinds-2009-india-montenegro-dtaa-notification.html"
+        },
+        {
+          "category": "GST",
+          "headline": "Sirf GSTR-2A mismatch par GST Sec 74 proceedings nahi chal sakti",
+          "detail": "GSTAT Pune ne bola hai ki agar sirf GSTR-2A mein mismatch mila, to akele isi base par GST Section 74 ki proceeding start nahi ki ja sakti. Extra investigation zaruri hai.",
+          "cga_view": "Aapko show-cause notice sirf 2A mismatch par mile to legal advice lo, har ek case automatic nahi banta.",
+          "source_type": "trade",
+          "source_name": "TaxGuru",
+          "source_url": "https://taxguru.in/goods-and-service-tax/gstr-2a-mismatch-cannot-justify-gst-section-74-proceedings-gstat-pune.html"
+        },
+        {
+          "category": "Income Tax",
+          "headline": "Reopening bina jurisdiction ke valid nahi: ITAT Delhi",
+          "detail": "ITAT Delhi ne kuch reassessment cases ko cancel kiya kyunki officer ke paas proper pecuniary jurisdiction nahi tha, aur notices bhi time-barred the. Section 292BB is defect ko cure nahi kar sakta.",
+          "cga_view": "Aapke assessment notice mein officer ki jurisdiction check karo, galat hoye to appeal file kar sakte ho.",
+          "source_type": "trade",
+          "source_name": "TaxGuru",
+          "source_url": "https://taxguru.in/income-tax/reopening-without-pecuniary-jurisdiction-cannot-cured-292bb-itat-delhi.html"
+        },
+        {
+          "category": "Income Tax",
+          "headline": "Incorrect ITR entry par Section 143(1) adjustment wapas ho sakta hai",
+          "detail": "ITAT Delhi ne bola ki agar ITR galat bhar diya aur us base par adjustment hua, to case ko re-examine karna padega.",
+          "cga_view": "Agar appne ITR galat file kar diya aur intimation galat aaya, toh rectification ke liye application file karo.",
+          "source_type": "trade",
+          "source_name": "TaxGuru",
+          "source_url": "https://taxguru.in/income-tax/section-143-1-adjustment-based-incorrect-itr-entries-requires-examination-itat-delhi.html"
+        },
+        {
+          "category": "Income Tax",
+          "headline": "Faceless appeal mein video hearing ka mauka milna chahiye: ITAT Raipur",
+          "detail": "ITAT Raipur ne faceless appeal order ko cancel kiya kyunki assessee ko video nahi sunaya gaya. Appeal fair taraike se sunna mandatory hai.",
+          "cga_view": "Appeal phase mein technical glitch ya sunwai ka mauka nahi mila toh usko challenge kar sakte ho.",
+          "source_type": "trade",
+          "source_name": "TaxGuru",
+          "source_url": "https://taxguru.in/income-tax/faceless-appeal-order-set-denial-video-hearing-itat-raipur.html"
+        }
+      ],
+      "due_dates": []
+    },
     {
       "date": "2026-12-09",
       "summary": "Aaj GST aur Income Tax mein kuch important practical points nikle hain, saare trade press sources par based hain. Official notifications ka intezaar hai.",
@@ -3113,58 +3165,6 @@
           "source_type": "trade",
           "source_name": "TaxScan",
           "source_url": "https://www.taxscan.in/gst/calcutta-hc-refuses-to-entertain-621-cr-consolidated-gst-demand-us-74-stays-coercive-action"
-        }
-      ],
-      "due_dates": []
-    },
-    {
-      "date": "2026-10-11",
-      "summary": "Aaj ka digest GST aur Income Tax par kuch latest court rulings aur reforms cover karta hai. Official notification nahi aayi hai, toh council proposals aur court orders par focus hai.",
-      "items": [
-        {
-          "category": "Ruling",
-          "headline": "GSTAT ne ₹63.72 lakh penalty hatayi",
-          "detail": "GSTAT Lucknow ne delayed e-invoice par section 129 ki ₹63.72 lakh ki penalty tab hata di jab invoice, e-way bill & transport docs sab the. Sirf late se e-invoice banne par penalty valid nahi mani gayi.",
-          "cga_view": "Agar documents proper hain, to delayed e-invoicing cases mein penalty challenge kar sakte ho. Document record sambhalo.",
-          "source_type": "trade",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/goods-and-service-tax/gstat-lucknow-deletes-rs-63-72-lakh-section-129-penalty-delayed-invoice.html"
-        },
-        {
-          "category": "GST",
-          "headline": "E-way bill reforms ke FAQs release hue",
-          "detail": "FAQs ne bataya hai ki ab e-way bills ke interception aur detention ko restrict kiya ja raha hai. Jurisdictional powers, missing docs, confiscation ki details bhi di gayi hain.",
-          "cga_view": "Transport mein unnecessary roko-toko se bache rehne ke liye FAQs padh lo aur proper documents ready rakho.",
-          "source_type": "trade",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/goods-and-service-tax/faqs-bill-reforms-interception-inspection-detention-goods-transit.html"
-        },
-        {
-          "category": "Ruling",
-          "headline": "IBC Moratorium ke dauran tax refund adjust nahi hoga",
-          "detail": "NCLT Mumbai ne income tax refunds (₹1.7 crore & ₹2.69 crore) release karne ka order diya, insolvency cases mein IBC moratorium ke duran refund adjustment mana kiya.",
-          "cga_view": "Agar aapka business IBC process mein hai, to income tax refund direct lene ka claim rakho, tax dept ke adjustment pe objection file karo.",
-          "source_type": "trade",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/corporate-law/income-tax-refund-adjustment-ibc-moratorium-invalid-nclt-mumbai.html"
-        },
-        {
-          "category": "Ruling",
-          "headline": "Income tax refund set-off liquidation mein claim ke bina nahi",
-          "detail": "NCLAT Delhi ne bola, liquidation ke samay income tax refund set-off tab hi hoga jab IT dept IBC ka claim procedure follow kare. Direct adjust nahi kar sakte.",
-          "cga_view": "Liquidation cases mein, claim file kiye bina refund adjust nahi hoga, proper IBC process follow karwana hoga.",
-          "source_type": "trade",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/company-law/income-tax-refund-set-off-liquidation-requires-filing-claim-nclat-delhi.html"
-        },
-        {
-          "category": "Ruling",
-          "headline": "Transfer pricing order bina sunwai ke quash",
-          "detail": "Calcutta HC ne ek transfer pricing order sirf isliye khatam kar diya kyunki personal hearing aur adequate reason nahi diye the.",
-          "cga_view": "Notice aaye to sunwai ke liye written request daalo; bina opportunity ke order pass ho toh challenge kar sakte ho.",
-          "source_type": "trade",
-          "source_name": "taxscan.in",
-          "source_url": "https://www.taxscan.in/income-tax/calcutta-hc-quashes-transfer-pricing-order-us-92ca-3-of-income-tax-act-on-failure-to-grant-personal-hearing-read-order"
         }
       ],
       "due_dates": []
