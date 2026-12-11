@@ -1,6 +1,67 @@
 {
-  "last_updated": "2026-12-10T01:31:02.566Z",
+  "last_updated": "2026-12-11T01:31:00.205Z",
   "digests": [
+    {
+      "date": "2026-12-11",
+      "summary": "Aaj ke digest mein GST aur Income Tax par key tribunal judgements cover kiye hain. Official notifications ka intezaar hai, par rulings business decisions ko impact kar sakte hain.",
+      "items": [
+        {
+          "category": "Ruling",
+          "headline": "MRP par bechna GST ki collection nahi: Section 76",
+          "detail": "Trade press reports ke mutabik, Section 76 CGST Act par discussion hua hai—MRP par bechne se GST ka alag se collection nahi maana jaayega. Retailers aur hospitals ko judicial precedents ka dhyan rakhna hai.",
+          "cga_view": "Agar MRP hi final price hai, alag se GST ke hisaab mein dhyan dein. Final official notification ka intezaar karein.",
+          "source_type": "trade",
+          "source_name": "TaxGuru",
+          "source_url": "https://taxguru.in/goods-and-service-tax/section-76-cgst-act-selling-mrp-amount-collection-gst.html"
+        },
+        {
+          "category": "Ruling",
+          "headline": "Possession me delay par bhi Section 54F deduction: ITAT Bangalore",
+          "detail": "Agar flat ki payment pura ITR due date se pehle ho gayi, to delayed possession hone par bhi Section 54F deduction mil sakta hai—aisa ITAT Bangalore ne decide kiya hai.",
+          "cga_view": "Flat ki payment poori hone par deduction ka claim zaroor karein, chahe possession delay ho. Notice ya assessment aaye to yeh ruling cite karein.",
+          "source_type": "trade",
+          "source_name": "TaxGuru",
+          "source_url": "https://taxguru.in/income-tax/section-54f-deduction-allowed-full-payment-itr-due-date-delayed-possession-itat-bangalore.html"
+        },
+        {
+          "category": "Ruling",
+          "headline": "GST turnover mismatch par Section 69C ka addition nahi: ITAT Delhi",
+          "detail": "ITAT Delhi ke hisaab se, agar GST turnover ka mismatch reconcile ho jaye, to Income Tax section 69C ki addition justified nahi hai.",
+          "cga_view": "Reconciliation ka proper record banayein. Agar mismatch hai, to tax authorities ko documentation submit karein.",
+          "source_type": "trade",
+          "source_name": "TaxGuru",
+          "source_url": "https://taxguru.in/income-tax/reconciled-gst-turnover-mismatch-cannot-justify-section-69c-addition-itat-delhi.html"
+        },
+        {
+          "category": "Ruling",
+          "headline": "GST Appeal Limitation communication se chalegi, portal upload se nahi: Bombay HC",
+          "detail": "Bombay High Court ne bola hai ki GST appeal ki limitation period tab start hoti hai jab order communicate hota hai, na ki sirf portal pe upload hone se.",
+          "cga_view": "Order communicate hote hi appeal file karne ki taiyaari rakhein, upload date se limitation mat count karein.",
+          "source_type": "trade",
+          "source_name": "TaxGuru",
+          "source_url": "https://taxguru.in/goods-and-service-tax/gst-appeal-limitation-runs-communication-order-not-mere-portal-upload-bombay-hc.html"
+        },
+        {
+          "category": "Ruling",
+          "headline": "E-invoice missing hone par alone Section 129 demand nahi: GSTAT",
+          "detail": "GSTAT Thiruvananthapuram ke mutabik, sirf e-invoice missing hai to Section 129 ka GST demand nahi lag sakta, aur additional grounds check karne honge.",
+          "cga_view": "E-invoice ki compliance karein, but agar sirf missing invoice par demand aaye to is ruling ka reference dein.",
+          "source_type": "trade",
+          "source_name": "TaxGuru",
+          "source_url": "https://taxguru.in/goods-and-service-tax/missing-invoice-not-justify-section-129-demand-gstat-thiruvananthapuram.html"
+        },
+        {
+          "category": "Ruling",
+          "headline": "Actual airfare & hotel reimbursement par Section 195 TDS nahi: ITAT Delhi",
+          "detail": "Agar actual airfare ya hotel expense reimburse kar rahe hain, to uspe Section 195 TDS applicable nahi—yeh ITAT Delhi ne clarify kiya hai.",
+          "cga_view": "Sirf reimbursement pe TDS deduct na karein; genuine expenses ka supporting record rakhein.",
+          "source_type": "trade",
+          "source_name": "TaxGuru",
+          "source_url": "https://taxguru.in/income-tax/actual-airfare-hotel-reimbursements-not-attract-section-195-tds-itat-delhi.html"
+        }
+      ],
+      "due_dates": []
+    },
     {
       "date": "2026-12-10",
       "summary": "Aaj mostly Income Tax ke rulings dominate kar rahe hain, ek important GST decision bhi hai. Official government notification ka item aaj nahi tha.",
@@ -3122,49 +3183,6 @@
           "source_type": "trade",
           "source_name": "taxscan.in",
           "source_url": "https://www.taxscan.in/income-tax/itat-upholds-penalty-of-205-crore-on-zee-group-entity-for-claiming-depreciation-and-amortization-on-accommodation-entries"
-        }
-      ],
-      "due_dates": []
-    },
-    {
-      "date": "2026-10-12",
-      "summary": "Aaj GST aur Income Tax pe kuch important court rulings aur compliance issues report hue hain. Saari info latest trade press par based hai, abhi tak koi official notification nahi aayi hai.",
-      "items": [
-        {
-          "category": "GST",
-          "headline": "GST Council Meeting par key reforms discuss hue",
-          "detail": "57th GST Council ki meeting mein GST registration, ITC, refund, arrest powers aur enforcement related proposals discuss hue. Abhi ye sirf trade reports hain, koi official circular ya notification nahi aaya hai.",
-          "cga_view": "Abhi changes lagu nahi huye. Official notification ka intezaar karein, koi process ya system tab badlein jab notification aayega.",
-          "source_type": "trade",
-          "source_name": "TaxGuru",
-          "source_url": "https://taxguru.in/goods-and-service-tax/57th-gst-council-meeting-key-reforms-registration-itc-refunds-enforcement.html"
-        },
-        {
-          "category": "GST",
-          "headline": "GST Appeals: Time Limit aur Pre-Deposit ki practical baatein",
-          "detail": "Section 107 ke under GST appeals file karte time 3 mahine ki limit, APL-01 filing aur 10% pre-deposit ka mention hai. Trade press ne practical challenges aur taxpayer rights pe highlight kiya hai.",
-          "cga_view": "Agar appeal file karni hai to limitation deadline aur pre-deposit amount dhyan mein rakhein. Sahi documents ready karein aur grounds properly likhein.",
-          "source_type": "trade",
-          "source_name": "TaxGuru",
-          "source_url": "https://taxguru.in/goods-and-service-tax/appeal-gst-practical-view.html"
-        },
-        {
-          "category": "Income Tax",
-          "headline": "Time-barred reassessment notice quashed: Gujarat HC ka order",
-          "detail": "Gujarat High Court ne Section 148 notice aur 148A(d) order (AY 2014-15) limitation ground par cancel kiya, Keenara Industries matter follow karte hue. Yeh High Court ka judgement hai, abhi notification nahi.",
-          "cga_view": "Agar aapke against similar time-barred reassessment proceedings hai to apne consultant se discuss karke judicial remedy consider karein.",
-          "source_type": "trade",
-          "source_name": "TaxGuru",
-          "source_url": "https://taxguru.in/income-tax/time-barred-reassessment-proceedings-cannot-continue-section-148-gujarat-hc.html"
-        },
-        {
-          "category": "Ruling",
-          "headline": "Calcutta HC stays coercive action on GST demand",
-          "detail": "Calcutta High Court ne ₹6.21 crore GST demand u/s 74 par coercive action stay kar diya, par main demand entertain nahi ki.",
-          "cga_view": "Agar similar GST demand hai, to aapko bhi High Court stay ka legal option dekhna chahiye. Immediate payment se pehle legal advice lein.",
-          "source_type": "trade",
-          "source_name": "TaxScan",
-          "source_url": "https://www.taxscan.in/gst/calcutta-hc-refuses-to-entertain-621-cr-consolidated-gst-demand-us-74-stays-coercive-action"
         }
       ],
       "due_dates": []
