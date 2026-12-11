@@ -1,6 +1,59 @@
 {
-  "last_updated": "2026-12-10T02:15:27.483Z",
+  "last_updated": "2026-12-11T02:15:27.439Z",
   "days": [
+    {
+      "date": "2026-12-11",
+      "items": [
+        {
+          "cat": "Scheme",
+          "authority": "Reserve Bank of India",
+          "ref": "",
+          "headline": "Sovereign Gold Bond ko jaldi chhudane ka price naya aaya",
+          "effective": "2026-12-11",
+          "what": "Agar aapke paas SGB 2019-20 Series I hai, to 5 saal ke baad aap December 11, 2026 ko usko redeem kar sakte ho. Premature redemption price final ho gaya hai: ₹12,894 per bond.",
+          "who": "SGB 2019-20 Series I ke investors jo 5 saal poore kar chuke hain.",
+          "action": "Apne demat ya bank se baat karo agar aap time se pehle bond bechna chahte ho. Settlement aapko ₹12,894 per unit par milega.",
+          "source_name": "rbi.org.in",
+          "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64174"
+        },
+        {
+          "cat": "MSME",
+          "authority": "Ministry of MSME",
+          "ref": "",
+          "headline": "MSME delayed payment ke liye ODR portal se recovery ka option",
+          "effective": "",
+          "what": "MSME sellers agar payment time pe nahi mil raha hai to statutory interest lagta hai aur ODR (Online Dispute Resolution) portal ka use kar sakte hain. MSEFC arbitration bhi available hai.",
+          "who": "MSME vendors jinki payments customers ne delay kar di hain.",
+          "action": "Agar payment due ho gaya hai, to MSME ODR portal par apna case file karo ya MSEFC arbitration mein jao, interest bhi claim kar sakte ho.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/finance/sold-delivered-not-paid-msmes-recover-delayed-payments-msme-odr.html"
+        },
+        {
+          "cat": "RBI Policy",
+          "authority": "DBS Bank India",
+          "ref": "",
+          "headline": "DBS Bank India Tax Saver Deposit pe guide",
+          "effective": "",
+          "what": "DBS Bank India ka Tax Saver Deposit 5 saal ke liye lock-in hota hai. Is par deduction, taxable interest aur TDS ka guide diya gaya hai. DICGC cover bhi hai.",
+          "who": "Individual customers jo tax saver FD lena chahte hain.",
+          "action": "Agar tax benefit chahiye to bank se poochkar Tax Saver Deposit details check karo. Section 123 ke deduction aur TDS rules samjho.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/finance/dbs-bank-india-tax-saver-deposit-5-year-rate-lock-tax-dicgc-guide.html"
+        },
+        {
+          "cat": "SEBI",
+          "authority": "SEBI",
+          "ref": "",
+          "headline": "Mirae Asset ELSS Tax Saver Fund ka fund details update",
+          "effective": "",
+          "what": "Fund ka naam, 3 saal ka lock-in, mandate, portfolio, TER, risk aur tax ki details verified hui hain. Fund portfolio October 2026 update hai.",
+          "who": "Investors jo ELSS ya tax saver mutual fund dekh rahe hain.",
+          "action": "ELSS fund mein nivesh karne se pehle portfolio, lock-in aur risk-check kar lo. October 2026 ka latest update padh lo.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/finance/mutual-funds/mirae-asset-elss-tax-saver-fund-lock-portfolio-ter-risk-tax.html"
+        }
+      ]
+    },
     {
       "date": "2026-12-10",
       "items": [
@@ -2930,59 +2983,6 @@
           "action": "Apne compliance team se bol kar amendments list verify karayein aur client screening aur KYC controls turant update kar lein.",
           "source_name": "rbi.org.in",
           "source_url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13748&Mode=0"
-        }
-      ]
-    },
-    {
-      "date": "2026-10-27",
-      "items": [
-        {
-          "cat": "Scheme",
-          "authority": "DPIIT",
-          "ref": "",
-          "headline": "Startup India Recognition details for 2026",
-          "effective": "",
-          "what": "2026 ke liye Startup India Recognition ke rules aaye. Ismein eligibility, deep tech rules, turnover, tax benefits, required documents aur apply karne ka process cover hai.",
-          "who": "Naye startups jo DPIIT se apni recognition lena chahte hain, especially deep tech wale businesses.",
-          "action": "Agar naya startup plan kar rahe ho, eligibility check karo. DPIIT ki site se documents aur apply process samjho.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/corporate-law/startup-india-recognition-eligibility-benefits-documents-dpiit-application-process.html"
-        },
-        {
-          "cat": "RBI Policy",
-          "authority": "Reserve Bank of India",
-          "ref": "",
-          "headline": "UAE company disinvestment ke liye FEMA ODI rules",
-          "effective": "",
-          "what": "UAE company se exit ya disinvestment ke case mein FEMA ke under ODI rules follow karne honge. Valuation, 90 din mein paisa wapas lana, Form FC reporting, guarantee aur tax compliance detail diye hain.",
-          "who": "Jo log ya Indian companies UAE company mein investment nikal rahe hain.",
-          "action": "Disinvestment se pehle Form FC, valuation aur tax compliance check karo. 90 din ke andar paisa India lana hoga.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/rbi/uae-company-disinvestment-fema-rules-form-fc-reporting-repatriation.html"
-        },
-        {
-          "cat": "Loan",
-          "authority": "Reserve Bank of India",
-          "ref": "A.P. (DIR Series) Circular. No 28/2026-27",
-          "headline": "FEMA compounding ab RBI ke Regional Offices kareinge",
-          "effective": "",
-          "what": "FEMA violate karne par compounding ki applications ab Overseas Investments, Borrowing, Lending aur Guarantee se related kuch cases mein RBI ke Regional Offices handle kareinge. Pahle yeh central office karta tha.",
-          "who": "Authorised Dealer banks, other Authorised Persons aur jo log FEMA ka violation ka compounding chahte hain.",
-          "action": "Compounding application bhejne se pehle check karo ki kaunsa Regional Office responsible hai. Saare documents ready rakho.",
-          "source_name": "rbi.org.in",
-          "source_url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13745&Mode=0"
-        },
-        {
-          "cat": "Loan",
-          "authority": "Indian Overseas Bank",
-          "ref": "",
-          "headline": "IOB Eighty Plus term deposit scheme guide",
-          "effective": "",
-          "what": "Indian Overseas Bank ne 80 saal se upar ke logon ke liye Eighty Plus term deposit scheme ka detail diya hai. Ismein current rates, tenure, TDS, premature closure aur loan facility samjhaya gaya hai.",
-          "who": "IOB customers jo 80+ hain ya unke nominee/family member.",
-          "action": "Scheme ki details samjho. Investment ya loan lene se pehle terms aur TDS dekho.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/finance/indian-overseas-bank-iob-term-deposit-rates-tenure-loan-tds-dicgc.html"
         }
       ]
     }
