@@ -1,6 +1,91 @@
 {
-  "last_updated": "2026-12-11T02:00:26.347Z",
+  "last_updated": "2026-12-12T02:00:20.648Z",
   "days": [
+    {
+      "date": "2026-12-12",
+      "cases": [
+        {
+          "law": "Income Tax",
+          "court": "ITAT Lucknow",
+          "case_name": "Ehsan Ullah Khan Vs DCIT (ITAT Lucknow)",
+          "appeal_number": "",
+          "judgment_date": "",
+          "assessment_year": "2017-18",
+          "section": "Section 54B",
+          "facts": "Assessee ne apni agricultural land bechi aur naye khet kharid liye. Nayi land apne bete ke naam par kharidi. Department ne exemption rok di kyunki land assessee ke naam par nahi thi.",
+          "issue": "Kya Section 54B ki exemption mil sakti hai jab nayi land bete ke naam par ho?",
+          "held": "ITAT ne decide kiya ki aise case mein bhi Section 54B exemption mil sakti hai. Sirf yahi kaafi hai ki paisa genuine transaction mein laga ho.",
+          "outcome": "Assessee",
+          "takeaway": "Agar aap agricultural land bech kar family member ke naam nayi land kharidte ho, to Section 54B exemption mil sakti hai. Documents genuine hone chahiye aur paisa family mein hi use hua ho.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/income-tax/section-54b-exemption-allowed-agricultural-land-purchased-sons-itat-lucknow.html"
+        },
+        {
+          "law": "Income Tax",
+          "court": "Delhi High Court",
+          "case_name": "PCIT Vs Teras Hotels and Resorts Pvt. Ltd. (Delhi High Court)",
+          "appeal_number": "",
+          "judgment_date": "",
+          "assessment_year": "",
+          "section": "Section 153(6)",
+          "facts": "Company ka assessment poora ITAT ne set aside kar diya tha. Department ne phir se assess kiya with reference to Section 153(6), jo time limit ka provision hai.",
+          "issue": "Agar ITAT poora assessment set aside kar de to kya department ko Section 153(6) ki limit follow karni hai?",
+          "held": "Court ne bola jab pura assessment set aside ho jaye to Section 153(6) wali time limit apply nahi hoti. Naya assessment fresh case jaisa treat hota hai.",
+          "outcome": "Assessee",
+          "takeaway": "Agar aapka assessment poora ITAT ya tribunal set aside kar de, to department par kuch specific old time limits apply nahi hoti. Naya assessment nayi proceeding ki tarah treat hota hai.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/income-tax/section-153-6-inapplicable-itat-completely-sets-assessment-delhi-hc.html"
+        },
+        {
+          "law": "Income Tax",
+          "court": "ITAT Amritsar",
+          "case_name": "Magna Wires Private Ltd. Vs ACIT (ITAT Amritsar)",
+          "appeal_number": "",
+          "judgment_date": "",
+          "assessment_year": "2017-18",
+          "section": "Section 69A",
+          "facts": "Company ke khilaaf demonetisation ke time cash redeposit ki wajah se unexplained money ka addition ho gaya tha. Unhone cash deposit ka pura explanation diya.",
+          "issue": "Kya explained cash redeposit demonetisation period mein Section 69A se taxable ho sakta hai?",
+          "held": "Court ne addition hata diya. Bola ki jab assessee saboot de de ki cash genuine hai to addition valid nahi.",
+          "outcome": "Assessee",
+          "takeaway": "Demonetisation mein cash deposit ki puri explanation aapke paas ho, to Section 69A se bach sakte ho. Bank slip, purane cash balance ki details ready rakho.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/income-tax/itat-amritsar-deletes-section-69a-addition-explained-cash-redeposits-demonetisation.html"
+        },
+        {
+          "law": "Income Tax",
+          "court": "ITAT Chennai",
+          "case_name": "Thummalapalli Dasarathy Vs ITO (ITAT Chennai)",
+          "appeal_number": "",
+          "judgment_date": "",
+          "assessment_year": "2021-22",
+          "section": "",
+          "facts": "Yeh case ek retired employee ka hai jise leave encashment pe exemption chahiye thi. Department ne purane limit ki hisab se rs 3 lakh hi exemption di.",
+          "issue": "Kya naya Rs 25 lakh leave encashment exemption AY 2021-22 par lagu hota hai?",
+          "held": "ITAT ne naya enhanced exemption Rs 25 lakh tak allow kar diya. Bola ki government notification ke baad limit bad gayi hai.",
+          "outcome": "Assessee",
+          "takeaway": "Retirement ke baad leave encashment pe Rs 25 lakh tak ki exemption claim kar sakte ho agar aapka case current financial year ka hai. Government notification check karo.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/income-tax/itat-chennai-enhanced-rs-25-lakh-leave-encashment-exemption-ay-2021-22.html"
+        },
+        {
+          "law": "Income Tax",
+          "court": "ITAT Chennai",
+          "case_name": "Duraisamy Mohan Vs ITO (ITAT Chennai)",
+          "appeal_number": "",
+          "judgment_date": "",
+          "assessment_year": "2021-22",
+          "section": "Section 10(10B)",
+          "facts": "Assessee ko BSNL VRS ka benefit mila tha. Appeal file karne mein 1,423 din ki der ho gayi thi. Department ne exemption deny kar di.",
+          "issue": "Kya VRS exemption milegi agar appeal bahut late file ho?",
+          "held": "ITAT ne exemption allow kar di. Bola genuine reason ho to appeal late hone pe bhi relief mil sakta hai, aur VRS exemption sahi thi.",
+          "outcome": "Assessee",
+          "takeaway": "Agar BSNL ya PSU VRS case mein delay ho jaye to bhi Section 10(10B) ki exemption mil sakti hai, bas aapka reason genuine hona chahiye. VRS documents sambhal ke rakho.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/income-tax/itat-chennai-bsnl-vrs-exemption-section-10-10b-1-423-day-appeal-delay.html"
+        }
+      ]
+    },
     {
       "date": "2026-12-11",
       "cases": [
@@ -4378,107 +4463,6 @@
           "takeaway": "Agar 80G ya CSR claim kar rahe ho to AO ko pura evidence upfront do. Varna PCIT revision ho sakta hai.",
           "source_name": "taxguru.in",
           "source_url": "https://taxguru.in/income-tax/no-enquiry-csr-donation-claim-itat-upholds-section-263-revision.html"
-        }
-      ]
-    },
-    {
-      "date": "2026-10-28",
-      "cases": [
-        {
-          "law": "Income Tax",
-          "court": "ITAT Surat",
-          "case_name": "Deepak Kanubhai Bhatt Vs Assessing Officer (ITAT Surat)",
-          "appeal_number": "",
-          "judgment_date": "",
-          "assessment_year": "2019-20",
-          "section": "Section 270A",
-          "facts": "Ek aadmi ne Section 80GGC ka claim return mein kiya tha, baad mein woh claim withdraw kar diya. Department ne bina specific misreporting clause bataye ₹3.74 lakh ka penalty dala.",
-          "issue": "Kya jab notice mein misreporting ki clause likhi hi nahi, to penalty lag sakti hai?",
-          "held": "ITAT ne bola notice mein misreporting clause nahi bataya, isliye penalty radd kar di.",
-          "outcome": "Assessee",
-          "takeaway": "Agar aapko Section 270A penalty ka notice aaye, to check karo usmein misreporting ya underreporting ka clause clearly likha hai ya nahi. Nahi likha to penalty illegal hogi.",
-          "source_name": "TaxGuru",
-          "source_url": "https://taxguru.in/income-tax/section-270a-penalty-deleted-misreporting-clause-missing-notice-itat-surat.html"
-        },
-        {
-          "law": "Income Tax",
-          "court": "ITAT Jaipur",
-          "case_name": "ITO Vs Mahima Sahu (ITAT Jaipur)",
-          "appeal_number": "",
-          "judgment_date": "",
-          "assessment_year": "2025-26",
-          "section": "",
-          "facts": "Taxpayer ne Section 111A ka short-term capital gain dikhaya tha. Revenue ne Section 87A ka ₹24,995 rebate deny kar diya.",
-          "issue": "Kya Section 87A rebate STCG par bhi mil sakta hai, jab gain Section 111A mein ayega?",
-          "held": "ITAT ne bola Section 87A rebate yahan valid hai. Revenue ki appeal kharij kar di.",
-          "outcome": "Assessee",
-          "takeaway": "Agar aapke total income limit ke andar hai, to Section 87A rebate STCG (Section 111A) par bhi claim kar sakte ho.",
-          "source_name": "TaxGuru",
-          "source_url": "https://taxguru.in/income-tax/itat-jaipur-rs-24-995-section-87a-rebate-section-111a-stcg.html"
-        },
-        {
-          "law": "Income Tax",
-          "court": "ITAT Ahmedabad",
-          "case_name": "Shantilal Mafaji Kachchhava Vs ITO (ITAT Ahmedabad)",
-          "appeal_number": "",
-          "judgment_date": "",
-          "assessment_year": "2023-24",
-          "section": "Section 69C",
-          "facts": "Assessing Officer ne ₹3.13 lakh ka addition kiya Section 69C mein. Evidence taxpayer ko dikhaya hi nahi. Income presumptive basis par thi (Section 44AD).",
-          "issue": "Kya bina taxpayer ko documents dikhaye Section 69C ka addition sahi hai?",
-          "held": "Court ne bola jab tak incriminating evidence assessee ko na dikhaya jaye, addition valid nahi hai. Yahan 44AD bhi apply ho raha tha.",
-          "outcome": "Assessee",
-          "takeaway": "Agar aapke khilaaf koi addition ho, to AO se evidence ki copy maang lo. Bina dikhaye addition radd ho sakta hai, khas taur se presumptive income pe.",
-          "source_name": "TaxGuru",
-          "source_url": "https://taxguru.in/income-tax/itat-deletes-rs-3-13-lakh-section-69c-addition-evidence-not-confronted.html"
-        },
-        {
-          "law": "Income Tax",
-          "court": "ITAT Ahmedabad",
-          "case_name": "Tushar Jayantibhai Thakkar Vs ITO (ITAT Ahmedabad)",
-          "appeal_number": "",
-          "judgment_date": "",
-          "assessment_year": "2021-22",
-          "section": "Section 69A",
-          "facts": "Taxpayer par ₹13.53 lakh Section 69A addition lagayi gayi. Taxpayer ne bank statements, ledger aur company ka confirmation diya. Sab documents sahi paaye gaye.",
-          "issue": "Kya jab genuine documents diye gaye hain, tab bhi Section 69A addition justified hai?",
-          "held": "ITAT ne decide kiya ki bank statements, ledger aur confirmation sufficient evidence hai. Addition hata di.",
-          "outcome": "Assessee",
-          "takeaway": "Agar aapke khilaaf unexplained money ka case ho, toh turant apne bank statement, ledger entry aur company ka confirmation letter present karo.",
-          "source_name": "TaxGuru",
-          "source_url": "https://taxguru.in/income-tax/itat-ahmedabad-deletes-rs-13-53-lakh-section-69a-additions-documentary-evidence.html"
-        },
-        {
-          "law": "Companies Act",
-          "court": "NCLAT Delhi",
-          "case_name": "Bhuvan Kumar Gupta Vs Maverick Developers and Colonisers Pvt. Ltd. & Anr. (NCLAT Delhi)",
-          "appeal_number": "",
-          "judgment_date": "",
-          "assessment_year": "",
-          "section": "Section 9 (IBC)",
-          "facts": "Creditor ne CIRP start karne ke liye application daala. Lekin NeSL record mein dispute dikh raha tha aur creditor ko bhi pehle se pata tha.",
-          "issue": "Kya pre-existing dispute ki wajah se CIRP admission radd ho sakta hai?",
-          "held": "NCLAT ne bola ki NeSL record mein jab dispute pehle se recorded hai, toh insolvency application allow nahi ho sakta.",
-          "outcome": "Assessee",
-          "takeaway": "Agar aap secured creditor ho aur dispute already NeSL portal par recorded hai to Section 9 IBC mein insolvency claim bar ho sakta hai.",
-          "source_name": "TaxGuru",
-          "source_url": "https://taxguru.in/corporate-law/nclat-delhi-sets-cirp-admission-pre-existing-dispute-recorded-nesl.html"
-        },
-        {
-          "law": "Companies Act",
-          "court": "Supreme Court",
-          "case_name": "Vijay Kumar Singhania Vs Bank of Baroda and Anr (Supreme Court of India)",
-          "appeal_number": "",
-          "judgment_date": "",
-          "assessment_year": "",
-          "section": "Section 7 (IBC)",
-          "facts": "Corporate debtor par IBC Section 7 ke tahat insolvency proceeding daali gayi. NCLAT ne alternative evidence of default aur OTS acknowledgement bhi accept ki.",
-          "issue": "Kya alternative evidence of default, jaise OTS documents, IBC proceedings mein chalega?",
-          "held": "Supreme Court ne NCLAT ka decision uphold kiya. Court ne bola OTS acknowledgement bhi default prove karne ke liye valid hai.",
-          "outcome": "Revenue",
-          "takeaway": "Agar aap kisi loan default par insolvency process start kar rahe ho, to OTS documents ya alternative default ki bhi value hai.",
-          "source_name": "TaxGuru",
-          "source_url": "https://taxguru.in/corporate-law/supreme-court-upholds-nclat-order-section-7-ibc-admission-proof-default.html"
         }
       ]
     }
