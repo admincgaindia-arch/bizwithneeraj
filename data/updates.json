@@ -1,6 +1,67 @@
 {
-  "last_updated": "2026-12-11T01:31:00.205Z",
+  "last_updated": "2026-12-12T01:30:59.536Z",
   "digests": [
+    {
+      "date": "2026-12-12",
+      "summary": "Aaj ka digest: GST aur Income Tax ke kuch important high court aur tribunal rulings aaye hain. Official notification nahi hai, sirf trade press reports hain.",
+      "items": [
+        {
+          "category": "GST",
+          "headline": "GST Investigation Close Hone Par Refund Nahi Milta",
+          "detail": "Rajasthan High Court ne bola ki sirf GST investigation close hone se taxpayer ko automatic refund ka right nahi milta. Refund alag process se hi milega.",
+          "cga_view": "Agar aapke upar GST investigation thi aur ab woh close ho gayi hai, to refund ke liye normal process follow karo. Auto refund expect mat karo.",
+          "source_type": "trade",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/goods-and-service-tax/closure-gst-investigation-not-automatically-entitle-taxpayer-refund-rajasthan-hc.html"
+        },
+        {
+          "category": "GST",
+          "headline": "GSTR-3B Late Filing Par Section 16(5) Lagoo Hoga",
+          "detail": "Karnataka High Court ne clarify kiya hai ki agar GSTR-3B late file kia but extended deadline ke andar hai, to bhi Section 16(5) kaam karega.",
+          "cga_view": "Agar aapne GSTR-3B extension lata hai aur late file kia, to bhi ITC claim par impact ho sakta hai. Compliance time par karo.",
+          "source_type": "trade",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/goods-and-service-tax/section-16-5-applies-late-gstr-3b-returns-filed-extended-deadline-karnataka-hc.html"
+        },
+        {
+          "category": "GST",
+          "headline": "GST Demand Show Cause Se Zyada Hua To Invalid Hai",
+          "detail": "Allahabad High Court ne bola hai ki GST officer agar aapko jitna amount show cause notice diya hai usse zyada demand karta hai, to woh demand legal nahi hai.",
+          "cga_view": "Aapke khilaaf demand notice aaya hai to notice amount aur final order ko match karo. Agar mismatch hai, to challenge kar sakte ho.",
+          "source_type": "trade",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/goods-and-service-tax/gst-demand-exceeding-show-notice-without-jurisdiction-allahabad-hc.html"
+        },
+        {
+          "category": "Income Tax",
+          "headline": "Section 263 Revision Tab Invalid Jab AO Ne Lease Deduction Dekh Liya",
+          "detail": "ITAT Mumbai ne decide kiya ki agar Assessing Officer ne lease rental deduction Ind AS 116 ke hisab se check kar liya tha, to Commissioner Section 263 se revise nahi kar sakte.",
+          "cga_view": "Agar Section 263 ka notice mila hai aur AO ne pehle se issue examine kiya hai, to aap defence le sakte ho. Case document sambhal ke rakho.",
+          "source_type": "trade",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/income-tax/section-263-revision-invalid-ao-examined-lease-rental-deduction-ind-116-itat-mumbai.html"
+        },
+        {
+          "category": "Income Tax",
+          "headline": "BSNL VRS Compensation Non-Claim Karne Par Bhi Exempt Hai",
+          "detail": "ITAT Chennai ne kaha hai ki agar BSNL VRS compensation Section 10(10B) ke under exempt hai, to original ITR mein claim na karde to bhi ab exemption mil sakti hai.",
+          "cga_view": "Agar BSNL VRS compensation claim miss ho gaya tha, revise/correct karna consider karo. Supreme Court/Department se bhi confirm kar lena.",
+          "source_type": "trade",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/income-tax/bsnl-vrs-compensation-exempt-section-10-10b-not-claimed-original-itr-itat-chennai.html"
+        },
+        {
+          "category": "Income Tax",
+          "headline": "Excise Duty Exemption Capital Receipt Maani Gayi, Taxable Nahi",
+          "detail": "ITAT Delhi ne maana hai ki Excise Duty exemption ek capital receipt hai, isliye normal tax ya MAT ke under taxable nahi hogi.",
+          "cga_view": "Excise Duty exemption mil rahi hai, to usko capital receipt mana ja sakta hai. Return file karte waqt accountant se details verify kara lo.",
+          "source_type": "trade",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/income-tax/excise-duty-exemption-capital-receipt-not-taxable-normal-provisions-mat-itat-delhi.html"
+        }
+      ],
+      "due_dates": []
+    },
     {
       "date": "2026-12-11",
       "summary": "Aaj ke digest mein GST aur Income Tax par key tribunal judgements cover kiye hain. Official notifications ka intezaar hai, par rulings business decisions ko impact kar sakte hain.",
@@ -3134,58 +3195,6 @@
           "what": "GSTR-3B filing due (QRMP state group 3), September 2026"
         }
       ]
-    },
-    {
-      "date": "2026-10-13",
-      "summary": "Aaj zyada tar updates GST case law se related hain, kuch naye angles compliance pe impact kar sakte hain. Income tax ke kuch ITAT orders bhi noteworthy hain.",
-      "items": [
-        {
-          "category": "GST",
-          "headline": "GST Demand can't exceed Show Cause Notice: Madras HC",
-          "detail": "Madras HC ne bola ki GST department notice mein jo demand dikhai gayi hai, usse zyada demand fresh proceedings ke bina nahi ki ja sakti. Assessment ko reconsider karne order diya gaya.",
-          "cga_view": "Agar aapke khilaaf GST demand notice aaye, toh ensure karein ki final order notice se zyada demand na kare. Notice aur assessment carefully cross-check karein.",
-          "source_type": "trade",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/goods-and-service-tax/gst-demand-cannot-exceed-show-notice-without-fresh-proceedings-madras-hc.html"
-        },
-        {
-          "category": "GST",
-          "headline": "₹18 Lakh GST Penalty Set Aside: Allahabad HC",
-          "detail": "Allahabad HC ne ₹18.15 lakh penalty hata di, kyunki department ne ownership docs ignore kiye. CBIC circular ke hisab se case dubara dekha jayega.",
-          "cga_view": "Agar aapka vehicle detention ya penalty matter hai, to proper documents present karein aur circulars cite karein. Right legal grounds pe appeal karein.",
-          "source_type": "trade",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/goods-and-service-tax/rs-18-15-lakh-gst-penalty-set-ignoring-bill-invoice-allahabad-hc.html"
-        },
-        {
-          "category": "Income Tax",
-          "headline": "No Section 14A Disallowance Before Finance Act 2022: ITAT",
-          "detail": "ITAT ne Section 14A ka disallowance (₹61 lakh) hata diya kyunki wo Finance Act 2022 ke Explanation se pehle applicable nahi tha.",
-          "cga_view": "Aapka assessment purana hai toh sec 14A disallowance ka check karein. Agar Explanation new law ke baad hi effect mein aaya, toh relief mil sakta hai.",
-          "source_type": "trade",
-          "source_name": "taxscan.in",
-          "source_url": "https://www.taxscan.in/income-tax/no-income-earned-prior-to-explanation-to-section-14a-of-the-finance-act-2022-itat-holds-disallowance-unsustainable"
-        },
-        {
-          "category": "Income Tax",
-          "headline": "TDRs on Land Surrender liable to Capital Gains: ITAT",
-          "detail": "ITAT ne bola ki land surrender pe milne wale development rights (TDR) bechte time aapko Capital Gains tax dena padega. Acquisition cost allowable hogi.",
-          "cga_view": "Land surrender karne par TDRs milte hain toh sale pe capital gains compute karte waqt unki cost dhang se document karein.",
-          "source_type": "trade",
-          "source_name": "taxscan.in",
-          "source_url": "https://www.taxscan.in/income-tax/tdrs-received-against-surrender-of-land-liable-to-capital-gains-tax-on-sale-itat-read-order"
-        },
-        {
-          "category": "Income Tax",
-          "headline": "Zee Group pe ₹2 Cr Penalty: Accommodation Entries",
-          "detail": "ITAT ne Zee Group entity ki penalty uphold ki, kyunki depreciation/accommodation entries bogus mane gaye, survey mein issue pakda gaya tha.",
-          "cga_view": "Aapke accounts mein accommodation entries ya suspicious depreciation/amortisation claims na ho. Department strict action le raha hai.",
-          "source_type": "trade",
-          "source_name": "taxscan.in",
-          "source_url": "https://www.taxscan.in/income-tax/itat-upholds-penalty-of-205-crore-on-zee-group-entity-for-claiming-depreciation-and-amortization-on-accommodation-entries"
-        }
-      ],
-      "due_dates": []
     }
   ]
 }
