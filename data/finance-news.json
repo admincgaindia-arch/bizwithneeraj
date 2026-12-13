@@ -1,6 +1,71 @@
 {
-  "last_updated": "2026-12-12T02:15:28.445Z",
+  "last_updated": "2026-12-13T02:15:28.957Z",
   "days": [
+    {
+      "date": "2026-12-13",
+      "items": [
+        {
+          "cat": "MSME",
+          "authority": "Ministry of MSME",
+          "ref": "",
+          "headline": "Udyam registration karte waqt common galtiyan aur 43B(h) bhi samjho",
+          "effective": "",
+          "what": "1,070 Udyam registration ke cases se seekh mili hai, jaise PAN duplication, NIC code galti, ya MSME classification ka confusion. Registration process aur Section 43B(h) se judi practical problems batayi gayi hain.",
+          "who": "Jo bhi MSME apni firm ka Udyam registration kar raha hai ya kar chuka hai.",
+          "action": "Apne registration ki details cross-check karo, PAN aur NIC codes galat mat dalna. MSME benefits samjho aur Section 43B(h) ke rules CA se confirm karo.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/corporate-law/udyam-registration-practical-lessons-common-errors-msme-benefits-section-43b.html"
+        },
+        {
+          "cat": "Loan",
+          "authority": "Reserve Bank of India",
+          "ref": "",
+          "headline": "RBI ne rural co-op banks ke liye nayi exposure limit lagai",
+          "effective": "April 2027",
+          "what": "RBI ne rural co-operative banks par borrower, sector aur inter-bank exposure ki nayi limit prescribe ki hai. Ye limits April 2027 se lagu hongi. Risk manage karne ke liye ye guidelines lai gayi hain.",
+          "who": "Sare Rural Co-operative Banks par lagu hai.",
+          "action": "Rural co-op banks ko ab borrower aur sector wise exposure policy banana hoga. Board ko new limits implement karne ki tayari abhi se shuru karni hai.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/rbi/rbi-rural-operative-banks-concentration-risk-management-directions-2026.html"
+        },
+        {
+          "cat": "Scheme",
+          "authority": "Vedanta Iron and Steel Limited",
+          "ref": "",
+          "headline": "Vedanta Iron & Steel ka naya scheme of arrangement",
+          "effective": "",
+          "what": "Vedanta Iron and Steel Limited ne NSE par ek major scheme of arrangement announce ki hai. Shareholders ko is se related figure aur fayda samjhaya gaya hai.",
+          "who": "Vedanta Iron and Steel ke shareholders par ye lagu hai.",
+          "action": "Company ke shareholders aur advisers ko NSE filing padhkar scheme ka business impact samajhna chahiye.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/finance/business/vedanta-iron-and-steel-announces-major-scheme-of-arrangement.html"
+        },
+        {
+          "cat": "Loan",
+          "authority": "Insurance Regulatory and Development Authority of India (IRDAI)",
+          "ref": "",
+          "headline": "HDFC ERGO Sarv Suraksha policy: Premium refund aur review ka order",
+          "effective": "",
+          "what": "IRDAI ne HDFC ERGO ko bola hai ki Sarv Suraksha policies (2017–18 ke baad) review kare aur extra premium refund kare.",
+          "who": "HDFC Bank ke borrowers jinhe Sarv Suraksha policy milli thi.",
+          "action": "Agar aap HDFC Bank borrower hai aur Sarv Suraksha policy hai, toh apna policy document check karo aur refund status HDFC ERGO ya bank se pooch lo.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/corporate-law/irdai-fines-hdfc-ergo-rs-2-crore-orders-sarv-suraksha-premium-refunds.html"
+        },
+        {
+          "cat": "RBI Policy",
+          "authority": "Insurance Regulatory and Development Authority of India (IRDAI)",
+          "ref": "",
+          "headline": "2026 mein IRDAI direct broker licence ke naye requirements",
+          "effective": "",
+          "what": "Direct broker licence lene ko IRDAI ne capital, net worth, FD, documents, annual fee aur registration process ke naye rules diye hain.",
+          "who": "Insurance broking business ya agent jo 2026 mein direct broker licence lena chahte hain.",
+          "action": "Licence apply karne se pehle saare new capital, document aur fees ke requirements ka checklist bana lo. Apne application documents update karo.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/corporate-law/irdai-direct-broker-licence-2026-capital-documents-fees-registration-process.html"
+        }
+      ]
+    },
     {
       "date": "2026-12-12",
       "items": [
@@ -2930,71 +2995,6 @@
           "action": "Agar aap MSME hain to dekhiye kya EPR registration aap par laagu hoti hai ya koi exemption milti hai. Certificate lene aur annual return file karne ka process samjhen.",
           "source_name": "taxguru.in",
           "source_url": "https://taxguru.in/corporate-law/epr-registration-plastic-waste-complete-compliance-guide.html"
-        }
-      ]
-    },
-    {
-      "date": "2026-10-29",
-      "items": [
-        {
-          "cat": "RBI Policy",
-          "authority": "Reserve Bank of India",
-          "ref": "",
-          "headline": "Lokapavani Mahila Sahakari Bank directions extended",
-          "effective": "",
-          "what": "RBI ne Lokapavani Mahila Sahakari Bank par lagaye Directions ki period ko 3 mahine aur badha diya hai. Ab ye Directions 30 January 2027 tak lagu rahenge. Review ho sakta hai.",
-          "who": "Lokapavani Mahila Sahakari Bank ke depositors aur members.",
-          "action": "Agar aap is bank ke customer hain to apne withdrawal, deposit ya cheque clearing se judi fresh updates bank se check karen, kyunki operations par abhi restrictions rehengi.",
-          "source_name": "rbi.org.in",
-          "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=63878"
-        },
-        {
-          "cat": "RBI Policy",
-          "authority": "Reserve Bank of India",
-          "ref": "RBI/2026-27/302 DoR.AML.REC.254/14.06.001/2026-27",
-          "headline": "UNSC sanctions list updated, UAPA compliance zaroori",
-          "effective": "",
-          "what": "RBI ne banks, NBFCs aur dusre regulated entities ko bataya hai ki UNSC ki sanctions list mein kuch updates hue hain. UAPA Act ke under nayi entries update karni hongi.",
-          "who": "Sabhi commercial banks, NBFCs, small finance banks, co-operative banks, aur regulated FIs.",
-          "action": "Aapke AML/KYC software ki sanctions screening lists turant update karen. Compliance team ko latest RBI circular share karen.",
-          "source_name": "rbi.org.in",
-          "source_url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13748&Mode=0"
-        },
-        {
-          "cat": "SEBI",
-          "authority": "SEBI",
-          "ref": "",
-          "headline": "Debenture Trustee SBU compliance ab April 2027 tak",
-          "effective": "",
-          "what": "SEBI ne debenture trustees ko non-SEBI regulated activities ke liye compliance ki deadline 6 mahine aur extend kar di hai. Ab deadline April 2027 hai.",
-          "who": "Sabhi debenture trustees jo non-SEBI regulated activities mein engaged hain.",
-          "action": "Debenture trustees apne procedures aur compliance documentation ko April 2027 tak complete kar sakte hain. Updated timeline ka dhyan rakhen.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/sebi/debenture-trustee-sbu-compliance-extended-april-2027-sebi.html"
-        },
-        {
-          "cat": "RBI Policy",
-          "authority": "IFSCA",
-          "ref": "",
-          "headline": "IFSC payment operators ke liye financial soundness norms",
-          "effective": "",
-          "what": "IFSCA ne payment system operators ke liye financial soundness criteria issue kiye hain. 6 mahine mein har operator ko comply karna hoga, aur annual statutory auditor certification bhi chahiye hoga.",
-          "who": "Sab IFSC (International Financial Services Centre) payment system operators.",
-          "action": "Agar aap IFSC payment operator hain to apni financials check karen aur 6 mahine ke andar compliance aur auditor ka certificate arrange karen.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/finance/ifsca-sets-financial-soundness-criteria-payment-system-operators.html"
-        },
-        {
-          "cat": "RBI Policy",
-          "authority": "Reserve Bank of India",
-          "ref": "",
-          "headline": "RBI ne bulk deposit rate controls lagu kiye 1 Oct 2026 se",
-          "effective": "01-10-2026",
-          "what": "RBI ne bulk deposit par naye rate controls, uniform pricing aur LCR segmentation rules lagu kiye hain. Banks ko ab daily bulk deposit rates publish karne honge.",
-          "who": "Sabhi scheduled commercial banks jo bulk deposits accept karte hain.",
-          "action": "Aapka bank hai to internal compliance, rate publication aur LCR segmentation process revise karen. Customers ko naye process ke baare mein batayein.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/finance/rbi-bulk-deposit-rate-controls-from-1-october-2026-1010-am-publication-uniform-pricing-and-lcr-segmentation.html"
         }
       ]
     }
