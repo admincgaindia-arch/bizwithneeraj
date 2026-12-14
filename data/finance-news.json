@@ -1,6 +1,47 @@
 {
-  "last_updated": "2026-12-13T02:15:28.957Z",
+  "last_updated": "2026-12-14T02:15:26.427Z",
   "days": [
+    {
+      "date": "2026-12-14",
+      "items": [
+        {
+          "cat": "MSME",
+          "authority": "Ministry of MSME",
+          "ref": "",
+          "headline": "Udyam registration: Common mistakes aur faayde",
+          "effective": "",
+          "what": "Udyam registration aur MSME classification mein logon ne kaafi common errors kiye, jaise NIC code galat bharna ya PAN duplicate ho jana. Section 43B(h) ke benefit ya loan lene mein bhi dikkat aa sakti hai agar details galat hain.",
+          "who": "MSME businesses aur jo naye Udyam register kar rahe hain.",
+          "action": "Aap apne Udyam registration ki details dobara check karein. Agar galti ho gayi hai to correction karwa lein. Loan ya MSME benefit lene se pehle registration bilkul sahi hona chahiye.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/corporate-law/udyam-registration-practical-lessons-common-errors-msme-benefits-section-43b.html"
+        },
+        {
+          "cat": "Loan",
+          "authority": "IRDAI",
+          "ref": "",
+          "headline": "Sarv Suraksha premium: Refund ki process shuru",
+          "effective": "",
+          "what": "IRDAI ne HDFC ERGO ko bola hai ki Sarv Suraksha policy jo kuch HDFC Bank borrowers ko FY 2017–18 se di gai thi, unmein extra premium refund karna hoga. Review process 6 mahine mein complete karna hai.",
+          "who": "Sirf un HDFC Bank borrowers par jinhone Sarv Suraksha policy li thi.",
+          "action": "Agar aap HDFC Bank se Sarv Suraksha policy holder hain, to apna policy status check karein. Agar zyada premium liya gaya hai to refund mil sakta hai.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/corporate-law/irdai-fines-hdfc-ergo-rs-2-crore-orders-sarv-suraksha-premium-refunds.html"
+        },
+        {
+          "cat": "Loan",
+          "authority": "RBI",
+          "ref": "",
+          "headline": "RBI ne rural co-op banks ke liye naye risk limits laaye",
+          "effective": "April 2027",
+          "what": "RBI ne rural co-operative banks ke liye naye concentration risk management rules decide kiye hain. Ab in banks ko borrower, sector aur inter-bank exposure limit follow karni padegi.",
+          "who": "Sirf rural co-operative banks par lagu hota hai.",
+          "action": "Agar aap rural co-op bank mein kaam karte hain ya uske client hain, to naye rules ki list bank se lein aur exposure limits samjhein. April 2027 se purana system nahi chalega.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/rbi/rbi-rural-operative-banks-concentration-risk-management-directions-2026.html"
+        }
+      ]
+    },
     {
       "date": "2026-12-13",
       "items": [
@@ -2930,71 +2971,6 @@
           "action": "Agar aap Debenture Trustee hain, toh updated compliance deadline jaanein aur relevant conditions timely follow karein.",
           "source_name": "sebi.gov.in",
           "source_url": "https://www.sebi.gov.in/legal/circulars/oct-2026/extension-of-timeline-for-compliance-with-terms-and-conditions-by-debenture-trustees-dts-for-carrying-out-activities-outside-the-purview-of-sebi_105454.html"
-        }
-      ]
-    },
-    {
-      "date": "2026-10-30",
-      "items": [
-        {
-          "cat": "Scheme",
-          "authority": "Reserve Bank of India",
-          "ref": "F.No. 4(7)-B(W&M)/2019",
-          "headline": "SGB 2019-20 Series VI ka early redemption price aaya",
-          "effective": "2026-10-30",
-          "what": "Sovereign Gold Bond (SGB) 2019-20 Series VI ki premature redemption ki next date 30 October 2026 hai. Is date par jo log bond bechna chahen, unko ₹14,213 per unit milega, ye IBJA ke gold price average par based hai.",
-          "who": "SGB 2019-20 Series VI holders, jinhone October 2019 mein yeh bonds kharide the.",
-          "action": "Agar aap ye SGB rakhte hain aur bechna chahte hain, to maturity se pehle 30 October 2026 ko redemption apply kar sakte hain. Redemption amount check karen - ₹14,213 per unit milega.",
-          "source_name": "rbi.org.in",
-          "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=63884"
-        },
-        {
-          "cat": "RBI Policy",
-          "authority": "Axis Bank",
-          "ref": "",
-          "headline": "Axis Bank outward remittance: KYC, charges, TCS details",
-          "effective": "",
-          "what": "Axis Bank outward remittance profile mein legal entity, AD-Bank (authorised dealer) ka role, eligible remittance purposes aur KYC ki detail hai. Ismein settlement, charges, refund aur TCS ki bhi info hai.",
-          "who": "Jo businesses ya log Axis Bank se outward remittance bhejna chahte hain under Liberalised Remittance Scheme (LRS).",
-          "action": "Agar aap Axis Bank se paisa bahar bhej rahe hain, to KYC documents, charges, aur TCS detail pehle hi bank se confirm karen. Sahi purpose choose karen aur process check karen.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/finance/axis-bank-outward-remittance-ad-bank-role-lrs-kyc-charges-tcs-grievances.html"
-        },
-        {
-          "cat": "RBI Policy",
-          "authority": "South Indian Bank",
-          "ref": "",
-          "headline": "SIB Kalpakanidhi 30-month deposit: Rate, tax, exit info",
-          "effective": "",
-          "what": "South Indian Bank ki SIB Kalpakanidhi 30-month deposit scheme mein fixed interest rates hain. Rate, compounding ka tarika, premature exit, tax treatment aur DICGC coverage ki info di gayi hai.",
-          "who": "South Indian Bank ke customers jo 30 mahine ka fixed deposit lena chahte hain, especially general residents aur senior citizens.",
-          "action": "Agar aap is deposit mein invest karne ka soch rahe hain, to bank se rate, premature exit conditions aur tax impact ki detail check karen. DICGC coverage bhi samjhen.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/finance/south-indian-bank-sib-kalpakanidhi-30-month-deposit-6-80-percent-rate-compounding-exit-tax-dicgc.html"
-        },
-        {
-          "cat": "Scheme",
-          "authority": "Pension Fund Regulatory and Development Authority (PFRDA)",
-          "ref": "",
-          "headline": "StAR NPS se wider pension coverage ki urge",
-          "effective": "",
-          "what": "PFRDA ne NPS distributors ko StAR NPS platform se digital onboarding, incentives aur responsible retirement planning pe focus karne ko bola hai. Wider pension coverage lana target hai.",
-          "who": "NPS distributors aur unke clients, retirement plan karne wale log aur businesses.",
-          "action": "Agar aap NPS distribution ya onboarding karte hain, to StAR NPS digital platform ka use badhayein aur PFRDA ke naye guidelines dekhein. Incentives aur compliance dhyan se samjhen.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/corporate-law/pfrda-urges-wider-pension-coverage-star-nps-distribution.html"
-        },
-        {
-          "cat": "MSME",
-          "authority": "Not specified",
-          "ref": "",
-          "headline": "Plastic waste EPR registration guide for MSMEs",
-          "effective": "",
-          "what": "Plastic waste EPR (Extended Producer Responsibility) registration par ek guide hai. Isme eligibility, MSME par exemptions, targets, packaging categories, certificate aur returns ki detail milti hai.",
-          "who": "Plastic packaging use ya produce karne wale MSME businesses, aur packaging companies.",
-          "action": "Agar aap MSME hain to dekhiye kya EPR registration aap par laagu hoti hai ya koi exemption milti hai. Certificate lene aur annual return file karne ka process samjhen.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/corporate-law/epr-registration-plastic-waste-complete-compliance-guide.html"
         }
       ]
     }
