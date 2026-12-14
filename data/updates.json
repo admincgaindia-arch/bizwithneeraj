@@ -1,6 +1,76 @@
 {
-  "last_updated": "2026-12-13T01:30:58.009Z",
+  "last_updated": "2026-12-14T01:31:04.604Z",
   "digests": [
+    {
+      "date": "2026-12-14",
+      "summary": "Aaj ki digest mein GST, Income Tax aur kuch important GSTAT/ITAT rulings cover ki gayi hain. Sab news trade press se hain, toh official action se pehle apne advisor se consult karen.",
+      "items": [
+        {
+          "category": "GST",
+          "headline": "GSTAT appeal title update process explained",
+          "detail": "GSTAT ne appeal mein appellant/respondent ka naam update karne ka SOP diya hai. CIS, e-filing, Forms GST APL-05/07 aur digital signing ke steps cover hain.",
+          "cga_view": "Agar GSTAT pe koi appeal hai aur party ka naam update karna hai toh naye SOP follow karo. Practically, step-by-step documentation check lo.",
+          "source_type": "trade",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/goods-and-service-tax/gstat-case-title-update-step-step-procedure-taxpayers.html"
+        },
+        {
+          "category": "GST",
+          "headline": "GSTR-3B interest calculation - new GSTN facility",
+          "detail": "GSTN ne GSTR-3B interest calculation, minimum cash ledger requirement aur re-computation ka naya feature Jan 2026 se start kiya hai. Rule 88B bhi lagu.",
+          "cga_view": "GSTR-3B file karte waqt interest calculation ki automation ka dhyan rakho. Jan 2026 se, software update hona chahiye.",
+          "source_type": "trade",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/goods-and-service-tax/gst-interest-gstr-3b-gstn-functionality.html"
+        },
+        {
+          "category": "Ruling",
+          "headline": "Interest on delayed IGST export refunds: GSTAT Thane",
+          "detail": "GSTAT Thane ne bola CGST authority delayed IGST refund pe interest de sakte hain. Official notification ka intezaar hai.",
+          "cga_view": "Agar export refund delay hua tha, interest claim ka option discuss karo. Par final claim notification ke baad hi karo.",
+          "source_type": "trade",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/goods-and-service-tax/cgst-authorities-grant-interest-delayed-igst-export-refunds-gstat-gstat-thane.html"
+        },
+        {
+          "category": "Ruling",
+          "headline": "Section 263 revision invalid on examined Ind AS adjustments",
+          "detail": "ITAT Chennai ne bola, agar Ind AS adjustment pe pehle se assessment ho chuki hai toh Section 263 mein fir se revision invalid hoga.",
+          "cga_view": "Agar Ind AS adjustment pe already assessment hua hai toh re-revision notice milne par ITAT order refer karo.",
+          "source_type": "trade",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/income-tax/section-263-revision-examined-ind-adjustments-invalid-itat-chennai.html"
+        },
+        {
+          "category": "Ruling",
+          "headline": "Section 11 exemption denied for delay? ITAT Indore says no",
+          "detail": "Delayed Form 10B filing (agar Section 143(1) processing se pehle hai) se Section 11 exemption deny nahi ki ja sakti, ITAT Indore ka kehna hai.",
+          "cga_view": "Agar Form 10B late file hui thi lekin Section 143(1) ke pehle, toh exemption ka right defend karo. ITAT order ka reference aapke favour mein hai.",
+          "source_type": "trade",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/goods-and-service-tax/section-11-exemption-cannot-denied-delayed-form-10b-itat-indore.html"
+        },
+        {
+          "category": "Ruling",
+          "headline": "Homebuyer settlement doesn't stop GST profiteering check",
+          "detail": "GSTAT Delhi ne bola, builder aur homebuyer ka settlement GST anti-profiteering proceeding ko rok nahi sakta. Proceeding statutory nature ki hai.",
+          "cga_view": "Builders/professionals: Anti-profiteering compliance pe personal settlement se matter close nahi hoga. Statutory reply ready rakho.",
+          "source_type": "trade",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/goods-and-service-tax/homebuyer-settlement-cannot-terminate-statutory-gst-anti-profiteering-proceedings-gstat-delhi.html"
+        },
+        {
+          "category": "GST",
+          "headline": "Analysis of GST Circular 257/03/2026",
+          "detail": "Circular no. 257/03/2026 par legal analysis trade press mein aaya hai—registration threshold, Aadhaar auth, statutory conflicts aur possible corrections par focus.",
+          "cga_view": "Circular/notification jab tak officially clarify nahi hota, registration ya compliance steps cautiously lo. Exact requirements ke liye official communication ka intezaar karein.",
+          "source_type": "trade",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/goods-and-service-tax/good-gst-circular-deserves-precision-circular-no-257-03-2026-light-law.html"
+        }
+      ],
+      "due_dates": []
+    },
     {
       "date": "2026-12-13",
       "summary": "Aaj mainly GST aur Income Tax ke kuch important rulings aur ek naya GST-related circular discuss hua hai. Business owners ko khud se compliance steps lene pad sakte hain.",
@@ -3127,49 +3197,6 @@
           "source_type": "trade",
           "source_name": "taxguru.in",
           "source_url": "https://taxguru.in/income-tax/foreign-banks-cannot-claim-domestic-tax-rates-non-discrimination-clause-calcutta-hc.html"
-        }
-      ],
-      "due_dates": []
-    },
-    {
-      "date": "2026-10-15",
-      "summary": "Aaj ka digest court rulings aur GST compliance updates pe focused hai. Business owners GST-ITR matching, ITC documentation, aur due process pe dhyan dein.",
-      "items": [
-        {
-          "category": "Ruling",
-          "headline": "GSTR-9C aur ITR turnover mismatch, agency sales gini nahi jayengi",
-          "detail": "ITAT ne kaha, sirf GST-ITR mein turnover mismatch ki wajah se books reject nahi kiye ja sakte jab agency sales properly reconcile ho jayein aur accounts mein koi gadbad na ho.",
-          "cga_view": "Agar aapka business agency sales karta hai toh turnover calculation pe clarity rakhein; mismatches ka logical explanation paperwork mein ready rakhein.",
-          "source_type": "trade",
-          "source_name": "taxscan.in",
-          "source_url": "https://www.taxscan.in/income-tax/gstr-9c-showed-2572-cr-turnover-itr-only-664-cr-itat-says-agency-sales-cant-be-treated-as-taxpayers-turnover-deletes-addition-read-order"
-        },
-        {
-          "category": "Ruling",
-          "headline": "IGST Input Credit: Sirf Supplier Certificate nahi chalega",
-          "detail": "GSTAT Raipur ne FY 18-19 ki ek case mein kaha ki supplier ki certification aur bill ki copy ITC prove karne ke liye kaafi nahi - proper documentation zaroori hai.",
-          "cga_view": "Input credit lene se pehle, supplier se milne wale documents, invoices aur payment proof ache se sambhal ke rakhein. Sirf ek certificate pe bharosa na karein.",
-          "source_type": "trade",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/goods-and-service-tax/supplier-certificate-fails-establish-disputed-igst-credit-gstat-raipur-upholds-demand.html"
-        },
-        {
-          "category": "Ruling",
-          "headline": "Section 271C TDS penalty hataya, seller ne income disclose kar di thi",
-          "detail": "ITAT Jodhpur ne TDS penalty isliye maaf ki, kyunki property bechne wale ne income ITR mein dikhayi aur Form 26A diya gaya tha.",
-          "cga_view": "Property ki sale ya purchase mein TDS lapse ho jaye toh, Form 26A directly file karwa dein. Seller se confirmation lein ki usne income show ki hai.",
-          "source_type": "trade",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/income-tax/section-271c-tds-penalty-deleted-as-seller-disclosed-property-sale-income-itat-jodhpur.html"
-        },
-        {
-          "category": "Ruling",
-          "headline": "GST OIO aur DRC-07 mein difference: Rectification possible hai",
-          "detail": "Allahabad HC ne kaha ki agar GST Order-in-Original aur DRC-07 form mein koi discrepancy ho, toh usko Section 161 ke tahat rectification kiya ja sakta hai.",
-          "cga_view": "Agar GST order aur DRC-07 mein figures match nahi kar rahein, Section 161 ka reference de kar rectification jarur file karein.",
-          "source_type": "trade",
-          "source_name": "taxscan.in",
-          "source_url": "https://www.taxscan.in/gst/discrepancy-bw-gst-oio-and-drc-07-is-error-apparent-on-record-allahabad-hc-sets-aside-rejection-of-rectification-plea-us-161-read-order"
         }
       ],
       "due_dates": []
