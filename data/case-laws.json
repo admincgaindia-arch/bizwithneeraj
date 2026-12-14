@@ -1,6 +1,107 @@
 {
-  "last_updated": "2026-12-13T02:00:28.832Z",
+  "last_updated": "2026-12-14T02:00:22.691Z",
   "days": [
+    {
+      "date": "2026-12-14",
+      "cases": [
+        {
+          "law": "Income Tax",
+          "court": "ITAT Delhi",
+          "case_name": "Ashok Kumar Wadhwa Vs ACIT (ITAT Delhi)",
+          "appeal_number": "",
+          "judgment_date": "",
+          "assessment_year": "2016-17",
+          "section": "Section 54F",
+          "facts": "Ashok Kumar Wadhwa ne ek nayi asset mein invest kiya tha. Income tax officer ne bola ki zaruri Capital Gains Account Scheme (CGAS) mein paise deposit nahi kiye gaye isliye Section 54F ka benefit nahi mil sakta.",
+          "issue": "Kya bina CGAS mein paisa deposit kiye Section 54F ka exemption mil sakta hai?",
+          "held": "ITAT ne bola ki Section 54F ka benefit tab bhi mil sakta hai agar investment timely hua ho, chahe CGAS mein deposit na kara ho. Yahan assessee ne nayi property kharid li thi time limit ke andar.",
+          "outcome": "Assessee",
+          "takeaway": "Agar aap section 54F ka benefit lena chahte hain, to property ki registry ya kharid kiye gaye document zarur time se sambhal ke rakhein. Deposit na bhi ho to bhi benefit mil sakta hai, bas investment proof hona chahiye.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/income-tax/section-54f-exemption-allowed-non-deposit-cgas-itat-delhi.html"
+        },
+        {
+          "law": "Income Tax",
+          "court": "ITAT Mumbai",
+          "case_name": "Kantilal Chhotalal Vs CIT (ITAT Mumbai)",
+          "appeal_number": "",
+          "judgment_date": "",
+          "assessment_year": "2018-19",
+          "section": "",
+          "facts": "Kantilal ka old assessment open kiya gaya reassessment notice ke through. Sirf PCIT ki approval thi par notice 3 saal baad issue kiya. Income tax dept ne purani income dubara check karni chahi.",
+          "issue": "Kya reassessment sirf PCIT ki approval se 3 saal baad valid hai?",
+          "held": "ITAT ne keh diya ki 3 saal ke baad reassessment ke liye seedha PCIT approval kaafi nahi hai, aur yeh process galat follow hua. Is wajah se notice radd kar diya.",
+          "outcome": "Assessee",
+          "takeaway": "Agar aapko assessment ke 3 saal baad notice mile, to notice ki approval file check kara lo. Galat process ho to poora reassessment radd ho sakta hai.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/income-tax/pcit-approval-insufficient-years-itat-mumbai-quashes-reassessment.html"
+        },
+        {
+          "law": "Income Tax",
+          "court": "ITAT Mumbai",
+          "case_name": "DCIT Vs State Bank of Mysore (ITAT Mumbai)",
+          "appeal_number": "",
+          "judgment_date": "",
+          "assessment_year": "2013-14",
+          "section": "",
+          "facts": "State Bank of Mysore ne pehle bad debt ka sirf provision banaya tha, actual expense nahi likha tha. Bad mein paisa recover hua to department ne fir se tax lagana chaha.",
+          "issue": "Kya bad debt recover hone par tax lagta hai jab pehle sirf provision tha?",
+          "held": "ITAT ne bola ki jab sirf provision par deduction mila tha, to recovery par tax nahi lagega. Actual expense allowed hota to alag baat thi.",
+          "outcome": "Assessee",
+          "takeaway": "Agar aapne pehle sirf bad debt provision par deduction li thi, aur baad mein wo paisa wapas aa gaya, to uspe dobara tax nahi lagta. Ledger ki detail clear rakhni hai.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/income-tax/bad-debt-recovery-not-taxable-provision-deduction-allowed-itat-mumbai.html"
+        },
+        {
+          "law": "Income Tax",
+          "court": "ITAT Chennai",
+          "case_name": "Raman Balakrishnan Vs ITO (ITAT Chennai)",
+          "appeal_number": "",
+          "judgment_date": "",
+          "assessment_year": "2020-21",
+          "section": "",
+          "facts": "Raman Balakrishnan ne kuch investment ki thi, department ne usko unexplained money maan liya. Assessee ne bataya ki paise salary ki savings aur wife se loan leke lagaye the.",
+          "issue": "Kya salary savings aur wife ka loan investment ka source prove kar sakte hain?",
+          "held": "ITAT ne bola ki agar salary ki savings aur wife ka loan properly dikha diya gaya ho, to addition galat hai. Yahan assessee ne ye sab document se dikhaya tha.",
+          "outcome": "Assessee",
+          "takeaway": "Agar aap investment karte ho, to har source ka documentation clear rakkho - salary slips, bank statement, loan agreement etc. Jaise yahan wife ka loan dikhaya.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/income-tax/accumulated-salary-savings-wifes-loan-explain-investment-itat-chennai-deletes-addition.html"
+        },
+        {
+          "law": "Income Tax",
+          "court": "ITAT Cochin",
+          "case_name": "Verambally Thazhikuniyil Vinodan Vs JCIT (ITAT Cochin)",
+          "appeal_number": "",
+          "judgment_date": "",
+          "assessment_year": "2016-17",
+          "section": "Section 271D",
+          "facts": "Assessee pe penalty lagayi gayi thi section 271D ke tahat cash transaction ke liye. Lekin penalty process bahut der baad shuru hua.",
+          "issue": "Kya penalty section 271D me late initiate hone par valid hai?",
+          "held": "ITAT ne bola ki itni der se penalty start karna sahi nahi hai. Delay justify nahi kiya gaya isliye penalty hata di.",
+          "outcome": "Assessee",
+          "takeaway": "Agar cash transaction penalty notice bahut der se mile, to notice ki date aur delay ka reason zarur check karo. Agar delay justify nahi hua to penalty radd ho sakti hai.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/income-tax/section-271d-penalty-quashed-unreasonable-delay-initiation-itat-cochin.html"
+        },
+        {
+          "law": "Income Tax",
+          "court": "ITAT Mumbai",
+          "case_name": "ACIT Vs Wockhardt Hospitals Limited (ITAT Mumbai)",
+          "appeal_number": "",
+          "judgment_date": "",
+          "assessment_year": "2023-24",
+          "section": "",
+          "facts": "Wockhardt Hospitals ne healthcare promotion ke kai kharche claim kiye. Tax dept ne bina pakki wajah ke kuch expenses disallow kar diye, ki yeh zaruri nahi hain.",
+          "issue": "Kya promotion expenses sirf shak par disallow kiye ja sakte hain?",
+          "held": "ITAT ne bola ki sirf assumptions ya shak par expense disallow nahi kiya ja sakta. Department ko concrete proof dena hota hai.",
+          "outcome": "Assessee",
+          "takeaway": "Agar business promotion kharche claim kar rahe ho, to har expense ka bill aur usage proof sambhal lo. Dept sirf guess par add nahi kar sakta.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/income-tax/healthcare-promotion-expenses-cannot-disallowed-mere-presumptions-itat-mumbai.html"
+        }
+      ]
+    },
     {
       "date": "2026-12-13",
       "cases": [
@@ -4378,91 +4479,6 @@
           "takeaway": "Agar aap MNC mein ho aur transfer pricing dispute aaye, to department ki adjustment ko detail mein verify karo. Agar business reality ignore hui hai to order ko challenge karo.",
           "source_name": "TaxGuru",
           "source_url": "https://taxguru.in/income-tax/itat-deletes-rs-49-24-crore-transfer-pricing-adjustments-franchise-fees-intra-group-services.html"
-        }
-      ]
-    },
-    {
-      "date": "2026-10-30",
-      "cases": [
-        {
-          "law": "GST",
-          "court": "Madras High Court",
-          "case_name": "Gold Youth Movement Recreation Club Vs Assistant Commissioner (ST) (Madras High Court)",
-          "appeal_number": "",
-          "judgment_date": "",
-          "assessment_year": "",
-          "section": "Section 16(5) (ITC eligibility conditions), Section 16(4) (time limit for ITC claim)",
-          "facts": "Ye case ek club ka tha jisko department ne GST ka Input Tax Credit wapas lene ka order diya tha aur uska bank account bhi freeze kar diya tha. Department ne Section 16(4) ke under ITC reversal ka order pass kiya.",
-          "issue": "Kya ITC reversal aur bank account freeze ka order sahi tha, jab ki taxpayer ne kuch compliance ki thi.",
-          "held": "Court ne ITC reversal ka order radd kar diya aur bank account ko defreeze karne ko bola. Judge ne dekha ki Section 16(5) ke kuch requirements complete ho chuke the, isliye assesee ko relief mila.",
-          "outcome": "Assessee",
-          "takeaway": "Agar aapne apne GST ITC ke liye major documents pura kiya hai, aur department sirf time limit ke issue par action le raha hai, to court relief de sakta hai. Bank account freeze hone par High Court knock kar sakte ho.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/goods-and-service-tax/madras-hc-quashes-gst-itc-reversal-orders-bank-account-defreezing-section-16-5.html"
-        },
-        {
-          "law": "Income Tax",
-          "court": "ITAT Ahmedabad",
-          "case_name": "Galaxy Developers Vs ACIT (ITAT Ahmedabad)",
-          "appeal_number": "",
-          "judgment_date": "",
-          "assessment_year": "2017-18",
-          "section": "",
-          "facts": "Yaha ek builder ka case tha. Department ne unsold flats jo abhi bikke nahi the un par notional rent add kar diya aur land acquisition ka expense bhi kuch mana nahi tha.",
-          "issue": "Kya builder ke unsold stock par notional rent add ho sakta hai aur land acquisition ka expense allow ho sakta hai?",
-          "held": "ITAT ne notional rent ka addition hata diya aur land acquisition ka 10.31 lakh expense bhi allow kar diya, kyunki yeh AY 2017-18 tha jisme yeh rule lagu nahi tha.",
-          "outcome": "Assessee",
-          "takeaway": "Agar builder ho aur AY 2018-19 se pehle ke unsold flats hain to un par notional rent ka addition nahi hona chahiye. Land ke kharche ka sahi proof ho to wo bhi allow ho sakta hai.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/income-tax/itat-ahmedabad-deletes-notional-rent-addition-builders-unsold-stock-ay-2018-19.html"
-        },
-        {
-          "law": "GST",
-          "court": "Madhya Pradesh High Court",
-          "case_name": "Shree Kishna Chemicals Vs Union of India and Others (Madhya Pradesh High Court)",
-          "appeal_number": "",
-          "judgment_date": "",
-          "assessment_year": "",
-          "section": "Section 16(2)(c) (GST ITC: conditions for claim)",
-          "facts": "Taxpayer ko GST ITC show-cause notice mila tha. Usne High Court mein challenge kiya ki notice sahi nahi hai kyunki unhone supplier se maal kharida hai.",
-          "issue": "Kya show-cause notice ko bina authority ke samne reply kiye, court mein sidha challenge kiya ja sakta hai?",
-          "held": "Court ne bola ki notice ka answer authority ke samne do. Sidha court aane ki zarurat nahi. Section 16(2)(c) ki condition bhi yahi bolti hai ki invoice dispute authority ke samne uthao.",
-          "outcome": "",
-          "takeaway": "Agar aapko GST ITC ka show-cause notice mila hai to pehle department ke samne reply karo. Sidha High Court jane ka support nahi milega.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/goods-and-service-tax/gst-itc-show-notice-challenge-dismissed-mp-high-court.html"
-        },
-        {
-          "law": "Companies Act",
-          "court": "Supreme Court of India",
-          "case_name": "A.M. Mohan Vs State Represented by SHO and Another (Supreme Court of India)",
-          "appeal_number": "",
-          "judgment_date": "",
-          "assessment_year": "",
-          "section": "Sections 415 and 420 IPC (Cheating)",
-          "facts": "Yeh case ek land seller ke against cheating case tha. Complaint lagayi gayi ki usne buyer ko galat fahmi mein paisa kara diya tha. Par aisa koi evidence nahi mila ki land seller ne buyer ko dhokha dene ki niyat se induce kiya ho.",
-          "issue": "Kya sirf property bechne par cheating ka case banta hai jab tuk dishonest inducement na mile?",
-          "held": "Supreme Court ne FIR aur chargesheet radd kar di. Court ne bola joh bhi Section 415/420 IPC mein cheating hai usme sabse important hai 'dishonest inducement', jo is case mein nahi tha.",
-          "outcome": "Assessee",
-          "takeaway": "Agar aap property bech rahe ho aur koi criminal complaint cheating ki without aapke dishonest intention ke, to Supreme Court se relief mil sakta hai.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/corporate-law/sc-quashes-cheating-case-against-land-seller-lack-dishonest-inducement.html"
-        },
-        {
-          "law": "Income Tax",
-          "court": "ITAT Mumbai",
-          "case_name": "Mahindra Homes Private Limited Vs ITO (ITAT Mumbai)",
-          "appeal_number": "",
-          "judgment_date": "",
-          "assessment_year": "2014-15",
-          "section": "",
-          "facts": "Yeh real estate company ka case hai. Department ne CCD (compulsorily convertible debentures) par diye interest ko arms length price se zyada maana aur TP adjustment kar diya. Saath hi professional fees aur advertisement expenses bhi allow nahi kiye.",
-          "issue": "Kya CCD interest par transfer pricing adjustment justified tha?",
-          "held": "ITAT ne ₹16.45 crore ka TP adjustment hata diya aur professional fees, advertisement aur miscellaneous expenses allow kiye. Judge ne dekha ki interest market rate par tha.",
-          "outcome": "Assessee",
-          "takeaway": "Agar aap CCD issue karte ho to transfer pricing ki detailing proper rakhni chahiye. Agar interest market rate par hai to department ka TP adjustment tikau nahi rahta.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/income-tax/itat-mumbai-deletes-rs-16-45-crore-transfer-pricing-adjustment-ccd-interest.html"
         }
       ]
     }
