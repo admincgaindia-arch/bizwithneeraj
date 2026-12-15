@@ -1,6 +1,49 @@
 {
-  "last_updated": "2026-12-14T01:31:04.604Z",
+  "last_updated": "2026-12-15T01:30:59.128Z",
   "digests": [
+    {
+      "date": "2026-12-15",
+      "summary": "Aaj GST aur Income Tax ke kuch practical rulings aaye hain, mostly trade press se. Government ka koi fresh notification nahi hai, lekin latest tribunal orders aur GST compliance par updates milenge.",
+      "items": [
+        {
+          "category": "GST",
+          "headline": "Supplier GST Return Nahin Bhare To ITC Kaise Bachayein",
+          "detail": "Agar aapke supplier ne GST return nahi bhara, to aapka input tax credit (ITC) atak sakta hai. Section 16, Rules 37 aur 37A ke hisaab se aapko vendor-reconciliation aur timely follow-up pe dhyan dena zaroori hai.",
+          "cga_view": "Jo suppliers GST return time par nahi bhar rahe, unki list bana lo aur ITC block hone se bachne ke liye unse turant connect karo. Vendor compliance monitoring ab ignore mat karo.",
+          "source_type": "trade",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/goods-and-service-tax/supplier-not-file-gst-returns-protecting-input-tax-credit.html"
+        },
+        {
+          "category": "GST",
+          "headline": "GSTR-9 Table 8C, 13 Samjhein: ITC Jo Next Year Claim Hua",
+          "detail": "FY 2025-26 ki GSTR-9 mein Table 8C aur 13 important hongi, agar aapne agle saal ka ITC claim kiya hai ya RCM, ISD, blocked credits hai. Recent trade guidance samjha raha hai ki unka filling kis tarah karein.",
+          "cga_view": "Agar aapka ITC next financial year mein claim hua ya kuch RCM/ISD issues hain, GSTR-9 ke liye records ready rakhna shuru karo. Complex tables ignore mat karo - ab fresh compliance risk ho sakta hai.",
+          "source_type": "trade",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/goods-and-service-tax/table-8c-13-gstr-9-25-26-understanding-itc-claimed-subsequent-financial-year.html"
+        },
+        {
+          "category": "Ruling",
+          "headline": "ITAT Raipur: Section 115BAB Tax Benefit Par Reconsideration",
+          "detail": "ITAT Raipur ne bola ki company ke Section 115BAB (15% tax rate) ka benefit dusri baar dekha jaaye kyunki ITR ki galat interpretation thi. Final conclusion abhi aana baaki hai.",
+          "cga_view": "Agar aapki company 115BAB claim karti hai, to apne ITR filing cross-check kar lo. Koi ambiguity ho to advisor se discussion karo, scrutiny ka chance aa sakta hai.",
+          "source_type": "trade",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/income-tax/itat-raipur-orders-reconsideration-15-percent-tax-benefit-section-115bab-due-itr-misinterpretation.html"
+        },
+        {
+          "category": "Ruling",
+          "headline": "Section 12AB Rejection: Objection Khatam Ho To Registration Cancel Nahi Ho Sakta",
+          "detail": "ITAT Jaipur ne bola, agar registration rejection ka sirf ek hi objection tha, aur wo ab nahi raha, to trust ka registration cancel nahi ho sakta.",
+          "cga_view": "Agar aapka trust ka registration reject hua tha, to ab grounds dubara check karwa lo. Objections ab clear hain to reconsideration try karo.",
+          "source_type": "trade",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/income-tax/section-12ab-registration-rejection-unsustainable-sole-objection-ceases-itat-jaipur.html"
+        }
+      ],
+      "due_dates": []
+    },
     {
       "date": "2026-12-14",
       "summary": "Aaj ki digest mein GST, Income Tax aur kuch important GSTAT/ITAT rulings cover ki gayi hain. Sab news trade press se hain, toh official action se pehle apne advisor se consult karen.",
@@ -3145,58 +3188,6 @@
           "source_type": "trade",
           "source_name": "taxscan.in",
           "source_url": "https://www.taxscan.in/corporate-laws/limitation-for-appeal-against-nclat-order-us-62-begins-from-date-of-order-not-receipt-of-certified-copy-supreme-court-read-order"
-        }
-      ],
-      "due_dates": []
-    },
-    {
-      "date": "2026-10-16",
-      "summary": "Aaj mainly GST aur Income Tax par important court rulings aaye hain. Taxpayers ko apne compliance responses detail me tayyar karne chahiye, aur old notices par bhi nazar rakhni chahiye.",
-      "items": [
-        {
-          "category": "GST",
-          "headline": "Unfinalised audit report par GST notice quashed: Kerala HC",
-          "detail": "Kerala HC ne premature GST show cause notice ko khatam kiya hai, unfinalised audit report par, aur taxpayer ke objections Rule 101(4) ke tahat consider karne ko bola hai.",
-          "cga_view": "Agar aapko provisional ya incomplete audit report basis par notice mile to detailed objection file karen. Court ne yahi favor diya hai.",
-          "source_type": "trade",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/goods-and-service-tax/gst-notice-based-unfinalised-audit-report-quashed-kerala-hc.html"
-        },
-        {
-          "category": "GST",
-          "headline": "GSTR-2A mismatch se hi galat ITC nahi maan sakte: GSTAT Lucknow",
-          "detail": "GSTAT Lucknow ne bola ki sirf return mismatch (GSTR-2A) se galat ITC claim prove nahi hota. CA certificate bad mein bhi submit ho to maan sakte hain.",
-          "cga_view": "Agar apka ITC sirf 2A mismatch ki wajah se reject ho raha ho, to apne CA se verification karwa kar document submit karein. Apni purchase ki genuineness dikhana zaroori hai.",
-          "source_type": "trade",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/goods-and-service-tax/gstr-2a-mismatch-cannot-establish-wrongful-itc-availment-gstat-lucknow.html"
-        },
-        {
-          "category": "GST",
-          "headline": "50 km ke andar Part B E-Way Bill jaruri nahi: GSTAT Ghaziabad",
-          "detail": "GSTAT Ghaziabad ne penalty ko cancel kiya, kyunki initial 50 km movement ke liye Part B bharna required nahi tha - Rule 138(3) exception.",
-          "cga_view": "Agar aapka goods ka initial transport 50 km se kam hai to Part B fill na karne par penalty nahi lagni chahiye. Par next movement ke liye check karein.",
-          "source_type": "trade",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/goods-and-service-tax/bill-part-not-mandatory-initial-movement-50-km-gstat-ghaziabad.html"
-        },
-        {
-          "category": "Income Tax",
-          "headline": "Penalty for Education Cess deduction deleted: ITAT Mumbai",
-          "detail": "ITAT Mumbai ne Section 270A ki penalty hata di, kyunki education cess aur GST late fee deduction prevailing HC ruling ke basis par genuine maana gaya.",
-          "cga_view": "Agar aapne pehle education cess deduction claim kiya tha to penalty ka dar na rahein. Lekin naye return file karte samay recent CBDT clarification follow karein.",
-          "source_type": "trade",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/income-tax/penalty-education-cess-deduction-based-prevailing-hc-ruling-deleted-itat-mumbai.html"
-        },
-        {
-          "category": "Income Tax",
-          "headline": "Foreign Banks non-discrimination clause: Calcutta HC ruling",
-          "detail": "Calcutta HC ne decide kiya ki foreign banks India mein 'domestic' tax rates nahi le sakte under non-discrimination clause, par kuch deductions allow huye.",
-          "cga_view": "Foreign banks branches India mein operate kar rahe ho to alag tax rates aur restriction ka dhyan rakhein - planning accordingly karein.",
-          "source_type": "trade",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/income-tax/foreign-banks-cannot-claim-domestic-tax-rates-non-discrimination-clause-calcutta-hc.html"
         }
       ],
       "due_dates": []
