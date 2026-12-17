@@ -1,6 +1,95 @@
 {
-  "last_updated": "2026-12-16T02:15:28.291Z",
+  "last_updated": "2026-12-17T02:15:27.975Z",
   "days": [
+    {
+      "date": "2026-12-17",
+      "items": [
+        {
+          "cat": "SEBI",
+          "authority": "SEBI",
+          "ref": "",
+          "headline": "SEBI ne IPO Grey Market Premium par advisory di",
+          "effective": "",
+          "what": "SEBI ne apne regulate hone wale entities aur intermediaries ko bola hai ki IPO Grey Market Premium (GMP) ki information publish ya promote na karein. Unhone bola hai ki bina verify kiye GMP ya unse related returns share na karein.",
+          "who": "Stock brokers, investment advisors aur jo SEBI ke under aate hain.",
+          "action": "Agar aap IPO se judi GMP info share karte hain to turant rok dein. Apne compliance officer se guideline confirm karein.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/sebi/advisory-publication-dissemination-information-relating-grey-market-premium.html"
+        },
+        {
+          "cat": "RBI Policy",
+          "authority": "Reserve Bank of India",
+          "ref": "",
+          "headline": "Central Bank Tax Saver Deposit: 5 saal ki FD par guide",
+          "effective": "",
+          "what": "Central Bank of India ka Cent Tax Saving Deposit scheme cover karta hai 5 saal ka lock-in aur interest par TDS, tax deduction ki option, aur DICGC protection. Senior citizen ke liye alag rate available hai.",
+          "who": "Wo log jo Central Bank mein tax saver FD kholte hain, including senior citizens.",
+          "action": "Apne branch se puch kar scheme ki recent details aur interest rate confirm karen. FD kholte samay tax deduction aur lock-in period check karen.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/finance/central-bank-india-cent-tax-saving-deposit-5-year-rate-lock-tax-dicgc-guide.html"
+        },
+        {
+          "cat": "RBI Policy",
+          "authority": "Reserve Bank of India",
+          "ref": "",
+          "headline": "IDBI Bank Suvidha Tax Saver FD: Lock-in aur tax benefit",
+          "effective": "",
+          "what": "IDBI Bank ki Suvidha Tax Saving Fixed Deposit mein 5 saal ka lock-in hai. Is par tax deduction ka benefit mil sakta hai. Interest par TDS katega aur DICGC ka cover milega.",
+          "who": "IDBI Bank ke depositors jo tax saver FD leni chahte hain, including senior citizens.",
+          "action": "Branch ya bank website se recent rate aur deduction ki shartein jaan lein. TDS aur lock-in rules samajh ke FD karein.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/finance/idbi-bank-suvidha-tax-saving-fixed-deposit-5-year-lock-6-85-percent-rate-tax-rules.html"
+        },
+        {
+          "cat": "RBI Policy",
+          "authority": "Reserve Bank of India",
+          "ref": "",
+          "headline": "FRR Forex: Student remittance aur travel forex ka guide",
+          "effective": "",
+          "what": "FRR Forex Private Limited ka RBI AD-II license, student remittances, travel forex, KYC, charges, settlement process aur TCS ka guide diya gaya hai. Foreign remittance ke liye LRS scheme bhi cover hai.",
+          "who": "Students ya travellers jo FRR Forex ke through foreign remittance ya travel forex lena chahte hain.",
+          "action": "Remittance karte waqt KYC documents sahi rakhna hai. Charges aur TCS slab check karen. Agar sawal ho to forex agent se pooch lein.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/finance/frr-forex-student-remittance-travel-forex-ad-ii-scope-kyc-costs-settlement-tcs.html"
+        },
+        {
+          "cat": "SEBI",
+          "authority": "SEBI",
+          "ref": "",
+          "headline": "Debt listed companies ko ab sirf XBRL filing karni hogi",
+          "effective": "",
+          "what": "BSE ne bola hai ki ab debt listed entities ko SEBI LODR Regulations ke tahat certain disclosures sirf XBRL format mein file karni hongi. Agar aap PDF bhejte hain to wo non-submission maana jayega.",
+          "who": "Wo companies jinki debt securities BSE par listed hain.",
+          "action": "Ab se har regulatory filing XBRL format mein karein. Compliance team ko software ya XBRL training update karein.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/sebi/bse-mandates-xbrl-filing-regulations-13-3-50-debt-listed-entities.html"
+        },
+        {
+          "cat": "SEBI",
+          "authority": "SEBI",
+          "ref": "",
+          "headline": "AMC executive remuneration disclosure ke rules change hue",
+          "effective": "",
+          "what": "SEBI ne Asset Management Companies ke executive remuneration disclosure ko revise kiya hai. Ab consolidated report, CEO pay ratio, AAUM growth aur fund manager disclosures dene honge.",
+          "who": "Asset Management Companies (Mutual Funds) ke compliance team aur management.",
+          "action": "Reporting format ko update karein. Naye rules ke hisab se disclosures ko policy document mein daalein.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/sebi/sebi-rationalises-executive-remuneration-disclosure-requirements-asset-management-companies.html"
+        },
+        {
+          "cat": "RBI Policy",
+          "authority": "Reserve Bank of India",
+          "ref": "",
+          "headline": "RBI: FCNR(B) deposit death par lock-in se pehle settlement",
+          "effective": "",
+          "what": "RBI ne banks ko allow kiya hai ki FCNR(B) deposit holder ki death ho jaaye to wo 1 saal ke lock-in ke pehle bhi deposit settle kar sakte hain. Isse related swap cancel nahi hoga.",
+          "who": "Banks aur NRIs jinke FCNR(B) deposits hain.",
+          "action": "Agar NRI deposit holder ka death ho jaata hai to nominee/legal heir seedhe bank me claim daale. Bank ko RBI ke naye guideline ka reference de sakte hain.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/rbi/rbi-fcnr-deposit-settlement-lock-depositors-death.html"
+        }
+      ]
+    },
     {
       "date": "2026-12-16",
       "items": [
@@ -2882,71 +2971,6 @@
           "action": "FPI compliance team nayi reporting periodicity policies ko apne system me update karein.",
           "source_name": "sebi.gov.in",
           "source_url": "https://www.sebi.gov.in/legal/circulars/oct-2026/rationalisation-of-periodicity-of-kyc-review-for-fpis_105504.html"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-02",
-      "items": [
-        {
-          "cat": "Scheme",
-          "authority": "Reserve Bank of India",
-          "ref": "",
-          "headline": "Sovereign Gold Bond (SGB) ki time se pehle redemption value announce",
-          "effective": "2026-11-02",
-          "what": "SGB 2021-22 Series VII holders ke liye, 5 saal ke baad time se pehle redemption ka option hai. RBI ne bata diya hai ki 2 November 2026 ko redeem karne par per unit ₹14,167 milenge. Value gold ke 3 din ke average price par based hai.",
-          "who": "SGB 2021-22 Series VII ke investors jo November 2021 me issue hua tha.",
-          "action": "Agar early redemption ka plan hai, apne demat ya bank ke SGB service provider se 2 November 2026 se pehle process ke liye contact karo.",
-          "source_name": "rbi.org.in",
-          "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=63897"
-        },
-        {
-          "cat": "SEBI",
-          "authority": "SEBI",
-          "ref": "",
-          "headline": "BLS Polymers ne IPO ka final prospectus file kiya",
-          "effective": "",
-          "what": "BLS Polymers ka IPO close hone ke baad company ne final prospectus file kiya hai. Prospectus me issue price, total fresh issue, financials aur allotment related details milengi.",
-          "who": "IPO investors, financial advisors aur BLS Polymers ke potential shareholders.",
-          "action": "IPO details, price aur allotment process check karni ho to final prospectus ka review karo. File public domain me hai.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/finance/ipo/bls-polymers-ipo-final-prospectus-rs-150-issue-price-rs-255-crore-fresh-issue-financials-risks.html"
-        },
-        {
-          "cat": "SEBI",
-          "authority": "SEBI",
-          "ref": "",
-          "headline": "IPO ke baad company ko naye compliance karne padte hain",
-          "effective": "",
-          "what": "Ek guide aayi hai jo batata hai ki IPO ke baad listed company ko NSE/BSE filings, SEBI LODR, PIT disclosures, quarterly reporting, PAN freeze jaisi cheezein monitor karni padti hain.",
-          "who": "Nayi listed companies aur unke compliance teams.",
-          "action": "Agar IPO kara hai ya karwane wale ho, post-listing compliance guide ko padho aur team ko practical list taiyar karne ko bolo.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/sebi/bell-rings-post-listing-compliances-company-enters-stock-market.html"
-        },
-        {
-          "cat": "SEBI",
-          "authority": "SEBI",
-          "ref": "",
-          "headline": "IPO se pehle bhi kai compliance steps follow karne padte hain",
-          "effective": "",
-          "what": "Ek detailed guide aayi hai jis se IPO lane wali company ko DRHP, Board governance, SEBI LODR, PIT, SDD, aur related-party transactions ki tayari samajh aati hai.",
-          "who": "Jo bhi company IPO planning ya pre-listing phase me hai, aur unke CS, CFO, Board.",
-          "action": "IPO plan kar rahe ho to pehle se compliance checklist bana lo, guide padho aur board ko timely update rakho.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/sebi/bell-rings-pre-listing-compliances-ipos-preparing-offer-document.html"
-        },
-        {
-          "cat": "SEBI",
-          "authority": "SEBI",
-          "ref": "",
-          "headline": "Debenture Trustees ke liye SEBI ne compliance ka time badhaya",
-          "effective": "",
-          "what": "SEBI ne ab Debenture Trustees ke liye, jo SEBI ke scope ke bahar koi activity karte hain, compliance ke terms and conditions poore karne ka time aur extend kar diya hai.",
-          "who": "Jitne bhi SEBI registered Debenture Trustees hain jo SEBI ke scope ke bahar koi kaam karte hain.",
-          "action": "Agar aap Debenture Trustee ho to, compliance ki revised deadline ki detail SEBI circular me dekho aur terms jaldi complete karo.",
-          "source_name": "sebi.gov.in",
-          "source_url": "https://www.sebi.gov.in/legal/circulars/oct-2026/extension-of-timeline-for-compliance-with-terms-and-conditions-by-debenture-trustees-dts-for-carrying-out-activities-outside-the-purview-of-sebi_105454.html"
         }
       ]
     }
