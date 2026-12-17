@@ -1,6 +1,76 @@
 {
-  "last_updated": "2026-12-16T01:31:02.840Z",
+  "last_updated": "2026-12-17T01:31:00.594Z",
   "digests": [
+    {
+      "date": "2026-12-17",
+      "summary": "Aaj ke digest mein courts ke kuch important GST aur Income Tax rulings hain. Official notifications ka intezaar hai, par decisions business ko kaafi impact kar sakte hain.",
+      "items": [
+        {
+          "category": "GST",
+          "headline": "GST TCS refund par ITC dispute se mana nahi kar sakte: GSTAT",
+          "detail": "GSTAT Raipur ne bola, GST TCS ka refund sirf isliye deny nahi kiya ja sakta kyunki ITC ya tax mismatch dispute pending hai. Refund eligibility ko alag se judge karna hoga.",
+          "cga_view": "Agar aapka refund stuck hai ITC ya mismatch issues ki wajah se, toh is decision ka reference do. Lekin department se official circular ka intezaar bhi rakho.",
+          "source_type": "trade",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/goods-and-service-tax/gst-tcs-refund-cannot-denied-due-disputed-itc-tax-mismatches-gstat-raipur.html"
+        },
+        {
+          "category": "Income Tax",
+          "headline": "TPO bina benchmark ke nil ALP fix nahi kar sakta: ITAT",
+          "detail": "ITAT Mumbai ne kaha, TPO bina proper benchmarking ke arm's length price zero nahi kar sakta. Saath hi, agar TDS deduct nahi hua toh bhi depreciation claim pe rok nahi lagti.",
+          "cga_view": "Transfer pricing assessment mein agar aapka ALP arbitrarily zero decide hua hai, toh yeh ruling relevant hai. TDS nahi kata aur depreciation pe issue hai toh is order ko quote karo.",
+          "source_type": "trade",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/income-tax/tpo-cannot-fix-nil-alp-without-prescribed-benchmarking-non-deduction-tds-cannot-bar-depreciation-itat-mumbai.html"
+        },
+        {
+          "category": "Income Tax",
+          "headline": "Section 80P deduction late ITR ke baad bhi milega: ITAT",
+          "detail": "ITAT Cochin ne bola, agar ITR file karne mein delay pe condonation mil gayi, toh Section 80P deduction allowed hai. Delay se deduction pe bar nahi hai.",
+          "cga_view": "Co-op societies ya aise taxpayers jinhone late ITR file ki hai, toh deduction claim karne ka mauka ab bhi hai—lekin condonation application time pe file karo.",
+          "source_type": "trade",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/income-tax/section-80p-deduction-allowed-condonation-delay-filing-itr-itat-cochin.html"
+        },
+        {
+          "category": "Income Tax",
+          "headline": "Section 234E late fees pre-June 2015 TDS pe valid nahi: ITAT",
+          "detail": "ITAT Chennai ne decide kiya, June 2015 se pehle ke TDS period par Section 234E late fee nahi lag sakti. Yani purane TDS returns par penalty nahi lagegi.",
+          "cga_view": "Agar aapke khilaaf purane TDS late fee demands aayi hain toh yeh order dikhakar relief le sakte ho. Lekin applicable facts sambhaal ke dekhein.",
+          "source_type": "trade",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/income-tax/section-234e-late-fee-pre-june-2015-tds-period-invalid-itat-chennai.html"
+        },
+        {
+          "category": "GST",
+          "headline": "CIF ocean freight interest ka refund IGST credit par deny nahi: GSTAT",
+          "detail": "Raipur GSTAT ka kehna hai, agar main IGST credit claim ho gaya hai toh CIF ocean freight interest ka refund mana nahi kiya ja sakta.",
+          "cga_view": "Aapne ocean freight interest refund claim kiya hai aur department deny kar raha hai toh is decision ka use kar sakte hain. Official circular ka intezaar bhi karte rahen.",
+          "source_type": "trade",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/goods-and-service-tax/cif-ocean-freight-interest-refund-cannot-denied-principal-igst-credit-gstat-raipur.html"
+        },
+        {
+          "category": "GST",
+          "headline": "Delhi HC ne GST appeal allow ki limitation dispute par",
+          "detail": "Delhi High Court ne GST appeal accept ki hai jab limitation (last date) matter abhi Supreme Court ke saamne pending hai. Final clarity Supreme Court order se hi aayegi.",
+          "cga_view": "Agar aapki GST appeal limitation ki wajah se reject ho rahi hai toh is case ko refer kar sakte hain par SC ke final decision ka intezaar karein.",
+          "source_type": "trade",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/goods-and-service-tax/delhi-hc-gst-appeal-pending-limitation-dispute-sc.html"
+        },
+        {
+          "category": "GST",
+          "headline": "Gauhati HC ne expiry ke bawajood GST registration restore kiya",
+          "detail": "Gauhati High Court ne GST registration restore kiya, chahe revocation period khatam ho gaya tha. Special circumstances pe order diya.",
+          "cga_view": "Revocation ki due date miss ho gayi hai, tab bhi court approach karke registration wapas pa sakte hain. Case ke facts pe depend karega.",
+          "source_type": "trade",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/goods-and-service-tax/gauhati-hc-restores-gst-registration-expiry-revocation-limitation.html"
+        }
+      ],
+      "due_dates": []
+    },
     {
       "date": "2026-12-16",
       "summary": "Aaj ke Income Tax updates mein majorly ITAT Jaipur ke kuch important rulings aaye hain jo appeals process, registration aur set-off se jude hue hain. Compliance steps note karenge toh issues aage avoid honge.",
@@ -3163,67 +3233,6 @@
           "source_type": "trade",
           "source_name": "taxscan.in",
           "source_url": "https://www.taxscan.in/gst/gst-s-130-confiscation-proceedings-unsustainable-for-unaccounted-stock-found-during-business-premises-inspection-gstat"
-        }
-      ],
-      "due_dates": []
-    },
-    {
-      "date": "2026-10-18",
-      "summary": "Aaj High Courts ne GST ITC aur refund par taxpayer-friendly judgments diye hain. Kuch important Income Tax aur GST court cases bhi highlight kiye gaye hain.",
-      "items": [
-        {
-          "category": "GST",
-          "headline": "GST ITC Mismatch Orders Quashed for Ignoring Circulars",
-          "detail": "Madras HC ne GST ITC mismatch orders cancel kiye kyunki officers ne CBIC circulars follow nahi kiye—jaise supplier ya CA certificate mangna. Officer ko proper process follow karna zaroori hai.",
-          "cga_view": "Agar aapke against ITC mismatch order hai, official circulars ka reference dena mat bhooliye. Proper documentation ready rakhiye.",
-          "source_type": "trade",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/goods-and-service-tax/gst-itc-mismatch-orders-set-failure-follow-cbic-circulars-madras-hc.html"
-        },
-        {
-          "category": "GST",
-          "headline": "GST E-Way Bill Glitch? Big Penalty Quashed by Allahabad HC",
-          "detail": "Allahabad HC ne ₹30.63 lakh ka GST penalty hata diya jab e-way bill galti se expire ho gaya aur taxpayer ki koi galat niyat nahi thi.",
-          "cga_view": "Technical glitches hone par department ko likhit explanation ke sath approach karein. Penalty lagne par court order ka reference de sakte hain.",
-          "source_type": "trade",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/goods-and-service-tax/rs-30-63-lakh-gst-penalty-quashed-bill-expiry-due-technical-glitch-allahabad-hc.html"
-        },
-        {
-          "category": "GST",
-          "headline": "GST Refund Mil Sakta Hai, Even If Input/Output Rate Same",
-          "detail": "Punjab & Haryana HC ne decide kiya ki sirf isliye GST refund deny nahi kiya jaa sakta kyunki principal input aur output par same tax rate hai.",
-          "cga_view": "Agar aapka refund reject hua aise logic se, to court order dikhakar reconsideration ke liye application daalen.",
-          "source_type": "trade",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/goods-and-service-tax/gst-refund-cannot-denied-principal-input-output-tax-rate-hc.html"
-        },
-        {
-          "category": "GST",
-          "headline": "Double Taxed GST Turnover? Rectifiable Hai: Madras HC",
-          "detail": "Madras High Court ka maana hai ki agar alag units ke kaaran turnover pe double GST lag gaya, to usko rectify karwaya jaa sakta hai.",
-          "cga_view": "Agar aap pe similar double taxation ka case bana hai, rectification ke liye application file karein—yeh court order support karta hai.",
-          "source_type": "trade",
-          "source_name": "taxscan.in",
-          "source_url": "https://www.taxscan.in/gst/gst-turnover-taxed-twice-by-separate-units-is-rectifiable-error-us-161-madras-hc"
-        },
-        {
-          "category": "GST",
-          "headline": "GST ITC Mismatch Order Quashed for Ignoring Reconciliation",
-          "detail": "Karnataka HC ne GST order cancel kar diya kyunki officer ne taxpayer ke GSTR-2A aur GSTR-3B reconciliation properly consider nahi kiye.",
-          "cga_view": "ITC mismatch ka notice aaye, to apna reconciliation ready rakhke explain karein. Order galat lag raha ho toh court approach kiya ja sakta hai.",
-          "source_type": "trade",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/goods-and-service-tax/gst-itc-mismatch-order-quashed-ignoring-reconciliation-karnataka-hc.html"
-        },
-        {
-          "category": "Income Tax",
-          "headline": "Foreign Bank Ko Domestic Tax Rate Ka Benefit Nahi: Calcutta HC",
-          "detail": "Calcutta HC ne foreign bank ko tax rate relief aur head office interest deduction par TDS ke bina manna kar diya.",
-          "cga_view": "Foreign establishments ko apne tax structure aur TDS compliance par dobara review karna chahiye—yeh ruling adverse hai.",
-          "source_type": "trade",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/income-tax/foreign-bank-cannot-claim-domestic-company-tax-rate-calcutta-hc.html"
         }
       ],
       "due_dates": []
