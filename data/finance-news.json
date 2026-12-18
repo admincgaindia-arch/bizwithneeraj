@@ -1,6 +1,83 @@
 {
-  "last_updated": "2026-12-17T02:15:27.975Z",
+  "last_updated": "2026-12-18T02:15:30.573Z",
   "days": [
+    {
+      "date": "2026-12-18",
+      "items": [
+        {
+          "cat": "RBI Policy",
+          "authority": "IFSCA",
+          "ref": "",
+          "headline": "IFSCA ne demat account kholna aasan banane ki sochi",
+          "effective": "",
+          "what": "IFSCA ne IFSC mein demat account kholne ki prakriya simplify karne ka proposal diya hai. Saath hi low-cost Basic Services Demat Account (BSDA) facility aur automatic participant enablement ki baat kahi hai.",
+          "who": "Jo log IFSC mein demat account kholna chahte hain ya basic low-cost account chahiye.",
+          "action": "Agar demat account plan kar rahe ho to naye proposal ki updates par nazar rakho. Apne broker ya DP se pooch sakte hain kya option available hai.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/finance/ifsca-proposes-easier-demat-account-opening-cost-basic-demat-accounts.html"
+        },
+        {
+          "cat": "MSME",
+          "authority": "Reserve Bank of India",
+          "ref": "",
+          "headline": "RBI Governor ne MSME entrepreneurs se ki mulakat",
+          "effective": "",
+          "what": "RBI Governor ne Shillong mein MSME entrepreneurs aur banks ke senior officials se direct interaction kiya. Focus tha ki MSMEs ko finance aur credit delivery behtar kaise ho sakti hai.",
+          "who": "MSME entrepreneurs aur banks jo MSME sector ko serve karte hain.",
+          "action": "Agar MSME business ho to RBI ke suggestions aur initiatives par nazar rakhein. Local bank se apne finance access ke options discuss karein.",
+          "source_name": "rbi.org.in",
+          "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64214"
+        },
+        {
+          "cat": "MSME",
+          "authority": "—",
+          "ref": "",
+          "headline": "MSME 45 din ki payment rule par year-end checklist",
+          "effective": "",
+          "what": "MSME ko time par payment dena company ki zimmedari hai. Section 43B(h), interest on delay, MSME Form I aur annual disclosures jaise compliance points par zor diya gaya hai.",
+          "who": "Jo company, firm, ya buyer MSMEs se maal ya service leta hai.",
+          "action": "Financial year close se pehle apne MSME dues check karein. 45 din ke andar payments aur return filing ka status verify karein. Form aur disclosures prepare karein.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/corporate-law/msme-45-day-payment-rule-year-compliance-checklist.html"
+        },
+        {
+          "cat": "SEBI",
+          "authority": "SEBI",
+          "ref": "",
+          "headline": "SEBI EGR aur bullion framework par implementation guide",
+          "effective": "2027-01-07",
+          "what": "16 December 2026 ke SEBI circular ke tahat EGR (Electronic Gold Receipt) aur bullion-vaulting framework ko lagu karne ka guide jari kiya gaya hai. Yeh guide depositories, vault managers, ETFs, derivatives walon ke liye hai.",
+          "who": "Depositories, clearing corporations, vault managers, ETF aur derivatives entities.",
+          "action": "Agar aap bullion ya gold market mein ho to SEBI ke naye guide ki details padhein. Internal process aur compliance match karein before 7 January 2027.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/sebi/sebi-egr-bullion-vaulting-framework-implementation-guide-7-january-2027.html"
+        },
+        {
+          "cat": "SEBI",
+          "authority": "SEBI",
+          "ref": "",
+          "headline": "SEBI ne IPO Grey Market Premium par advisory di",
+          "effective": "",
+          "what": "SEBI ne advise kiya hai ki IPO Grey Market Premium (GMP) ki information regulated entities ya intermediaries na publish karein, na un platforms se judein, na unverified returns promote karein.",
+          "who": "Sabhi SEBI registered intermediaries aur market entities, jinke clients IPOs ya GMP ki khabar lete hain.",
+          "action": "Aap mutual fund, broker ya investment advisor hain to apni website ya newsletter mein GMP data share karne se bachein. Clients ko sirf official, verified information hi dein.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/sebi/advisory-publication-dissemination-information-relating-grey-market-premium.html"
+        },
+        {
+          "cat": "RBI Policy",
+          "authority": "State Bank of India",
+          "ref": "",
+          "headline": "SBI NRE term deposit rate aur rules par guide",
+          "effective": "2026-12-15",
+          "what": "SBI ne retail NRE term deposit ke rates, eligibility, tenure, premature withdrawal, tax aur DICGC rules ka guide diya hai. Term deposit karne se pehle sab check kar sakte hain.",
+          "who": "Jo NRIs India mein SBI ke through term deposit kholte hain.",
+          "action": "NRE term deposit chalu ya plan kar rahe hain to naye rate aur rules verify karein. Eligibility aur premature withdrawal ki terms padhein.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/finance/sbi-nre-term-deposit-rates-15-december-2026-tax-fema-dicgc-guide.html"
+        }
+      ]
+    },
     {
       "date": "2026-12-17",
       "items": [
@@ -2906,71 +2983,6 @@
           "action": "InvIT aur investors dono apni issue planning aur compliance SEBI ke naye guidelines ke hisaab se update karein.",
           "source_name": "taxguru.in",
           "source_url": "https://taxguru.in/sebi/sebi-issues-framework-depository-receipts-invit-units.html"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-03",
-      "items": [
-        {
-          "cat": "SEBI",
-          "authority": "SEBI",
-          "ref": "",
-          "headline": "REIT units par Depository Receipts ka naya framework",
-          "effective": "",
-          "what": "SEBI ne ek naya framework jari kiya hai jisse ab REITs units par depository receipts issue kiye ja sakte hain. Isse investors ko naye tareeke milenge REITs mein investment karne ke.",
-          "who": "REITs mein invest karne wale domestic aur foreign investors aur REIT sponsor companies ke liye kaam ki cheez hai.",
-          "action": "Agar aap REITs ya depository receipts mein interested hain to apne advisor ko nayi guidelines samjhne ke liye consult karein.",
-          "source_name": "sebi.gov.in",
-          "source_url": "https://www.sebi.gov.in/legal/circulars/nov-2026/framework-for-issuance-of-depository-receipts-on-units-of-reits-_105558.html"
-        },
-        {
-          "cat": "SEBI",
-          "authority": "SEBI",
-          "ref": "",
-          "headline": "InvITs units par Depository Receipts ka naya ruleset",
-          "effective": "",
-          "what": "SEBI ne InvITs units par depository receipts issue karne ka framework jari kiya hai. Ye rules InvIT investments ko simplify karte hain aur global investors ko bhi mauka dete hain.",
-          "who": "InvITs mein invest karne wale domestic aur international investors aur InvIT sponsor entities.",
-          "action": "InvITs promoters ya advisors apne compliance aur issuance process ko update karein nayi guideline ke hisaab se.",
-          "source_name": "sebi.gov.in",
-          "source_url": "https://www.sebi.gov.in/legal/circulars/nov-2026/framework-for-issuance-of-depository-receipts-on-units-of-invits-_105557.html"
-        },
-        {
-          "cat": "RBI Policy",
-          "authority": "DCB Bank",
-          "ref": "",
-          "headline": "DCB Bank ka 60–61 month FD offer aur slab details update hue",
-          "effective": "27 October 2026",
-          "what": "DCB Bank ne 60–61 month callable fixed deposit scheme ki rates, senior citizens slab, premature closure policy, aur DICGC cover ki terms update ki hain.",
-          "who": "DCB Bank ke deposit customers, khaaskar senior citizens jo fixed deposit plan dekh rahe hain.",
-          "action": "Agar aap DCB Bank me naya ya renew FD soch rahe hain to nayi terms aur rate slab ko bank se check karein.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/finance/dcb-bank-60-61-month-fixed-deposit-7-50-percent-rate-senior-citizen-slabs-premature-closure-tax-dicgc.html"
-        },
-        {
-          "cat": "RBI Policy",
-          "authority": "Karnataka Bank",
-          "ref": "",
-          "headline": "Karnataka Bank ne 555-day fixed deposit naya offer diya",
-          "effective": "8 June 2026",
-          "what": "Karnataka Bank ne 555 din ke special callable FD ki terms launch ki hai. Ismein premature closure, TDS, aur DICGC cover ki info hai.",
-          "who": "Karnataka Bank customers jo short to medium term FD plan kar rahe hain.",
-          "action": "Log apni FD opening se pehle nayi terms aur TDS impact bank se samajh lein, khaaskar agar premature withdrawal plan hai.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/finance/karnataka-bank-555-day-special-fixed-deposit-7-00-percent-rate-premature-closure-tax-dicgc.html"
-        },
-        {
-          "cat": "RBI Policy",
-          "authority": "SEBI",
-          "ref": "",
-          "headline": "FPIs ke KYC review ki periodicity ab bilkul simple",
-          "effective": "",
-          "what": "SEBI ne FPIs ke liye KYC periodicity process simplify kiya hai. Isse compliance ka load kam hoga.",
-          "who": "Foreign Portfolio Investors (FPIs) aur unke compliance team ke liye zaroori update hai.",
-          "action": "FPI compliance team nayi reporting periodicity policies ko apne system me update karein.",
-          "source_name": "sebi.gov.in",
-          "source_url": "https://www.sebi.gov.in/legal/circulars/oct-2026/rationalisation-of-periodicity-of-kyc-review-for-fpis_105504.html"
         }
       ]
     }
