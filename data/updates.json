@@ -1,6 +1,85 @@
 {
-  "last_updated": "2026-12-17T01:31:00.594Z",
+  "last_updated": "2026-12-18T01:31:03.216Z",
   "digests": [
+    {
+      "date": "2026-12-18",
+      "summary": "Aaj mostly GST ke legal updates aaye hain, kuch Income Tax ke bhi rulings hain. Official circulars nahi, par latest tribunal/court orders se compliance pe fark pad sakta hai.",
+      "items": [
+        {
+          "category": "GST",
+          "headline": "Transitional GST Credit, procedural lapse pe reject nahi hoga",
+          "detail": "GSTAT Hyderabad ne bola hai ki agar ST-3 return mein koi procedural galti ho gayi to bhi transitional GST credit deny nahi kiya ja sakta.",
+          "cga_view": "Agar aapke case mein credit procedural mistake ki wajah se atka hai, to is order ka reference deke fight kar sakte ho.",
+          "source_type": "trade",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/goods-and-service-tax/gst-transitional-credit-cannot-denied-procedural-lapse-st-3-return-gstat-hyderabad.html"
+        },
+        {
+          "category": "GST",
+          "headline": "Show Cause ke bahar GST demand ka jurisdiction nahi: Allahabad HC",
+          "detail": "Allahabad High Court ne bola ki jo bhi GST demand show cause notice ke scope se bahar hai, woh valid nahi hai.",
+          "cga_view": "Agar aapke against notice se zyada demand raise hui hai, to turant legal ground pe challenge karein.",
+          "source_type": "trade",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/goods-and-service-tax/gst-demand-show-notice-without-jurisdiction-allahabad-hc.html"
+        },
+        {
+          "category": "GST",
+          "headline": "GSTR-1, GSTR-3B timing difference pe duplicate demand nahi: GSTAT",
+          "detail": "GSTAT Raipur ne bola ki sirf return filing ke time difference ki wajah se duplicate GST demand nahi lag sakti.",
+          "cga_view": "Agar aapko same transaction pe do baar demand aayi hai, to yeh case point out kar sakte ho.",
+          "source_type": "trade",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/goods-and-service-tax/gstr-1-gstr-3b-timing-difference-cannot-justify-duplicate-gst-demand-gstat-raipur.html"
+        },
+        {
+          "category": "GST",
+          "headline": "Genuine ITC milega, chahe GSTR-2A mein na ho: GSTAT Prayagraj",
+          "detail": "Tribunal ne decide kiya ki agar aapka input tax credit genuine hai, to chahe woh GSTR-2A mein reflect na ho, credit milna chahiye.",
+          "cga_view": "Agar supplier ki galti se credit 2A mein nahi aaya, lekin aapne compliance poori ki hai, to appeal ka option zaroor sochein.",
+          "source_type": "trade",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/goods-and-service-tax/genuine-itc-allowed-non-reflection-gstr-2a-gstat-prayagraj.html"
+        },
+        {
+          "category": "Income Tax",
+          "headline": "Section 80P Deduction allowed, ITR delay condone ki gayi",
+          "detail": "ITAT Cochin ne kaha ki agar delay legitimate reason se hua, to Section 80P deduction claim accept kiya ja sakta hai.",
+          "cga_view": "Late ITR file kiya aur deduction miss ho gaya to condonation application ki possibility check karein.",
+          "source_type": "trade",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/income-tax/section-80p-deduction-allowed-condonation-itr-filing-delay-itat-cochin.html"
+        },
+        {
+          "category": "Income Tax",
+          "headline": "Section 40(a)(ia) commission disallowance mein double tax nahi: ITAT",
+          "detail": "ITAT Mumbai ne decide kiya ki agar commission disallow kiya gaya to usi amount par fir se tax nahi lagna chahiye.",
+          "cga_view": "Agar aapka TDS na katega toh penalty lag sakti hai, lekin double tax nahi bharna hai—case refer karein.",
+          "source_type": "trade",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/income-tax/commission-disallowance-section-40-ia-not-result-double-taxation-itat-mumbai.html"
+        },
+        {
+          "category": "GST",
+          "headline": "Electronic cash ledger ka excess GST balance refundable: Kerala HC",
+          "detail": "Kerala HC ne clear kiya ki agar electronic cash ledger mein extra balance pada hai, toh woh refund ho sakta hai, bina kisi extra TDS ke.",
+          "cga_view": "Aapka cash ledger mein extra paisa hai toh refund application file karein, unnecessary deductions ka claim karein.",
+          "source_type": "trade",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/goods-and-service-tax/excess-gst-electronic-cash-ledger-balance-refundable-without-erroneous-tds-kerala-hc.html"
+        },
+        {
+          "category": "GST",
+          "headline": "Joint GST refund claims pe limitation bar nahi: Bombay HC",
+          "detail": "Bombay High Court ne bola ki joint refund claim late hua, phir bhi limitation ka objection nahin lagega.",
+          "cga_view": "Agar joint parties ke refund claim pe time bar ka issue aaye to yeh order refer karein.",
+          "source_type": "trade",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/goods-and-service-tax/bombay-hc-permits-joint-gst-refund-claim-without-limitation-objection.html"
+        }
+      ],
+      "due_dates": []
+    },
     {
       "date": "2026-12-17",
       "summary": "Aaj ke digest mein courts ke kuch important GST aur Income Tax rulings hain. Official notifications ka intezaar hai, par decisions business ko kaafi impact kar sakte hain.",
@@ -3175,67 +3254,6 @@
           "what": "Income Tax Audit Report (Form 3CA/3CB-3CD) filing last date"
         }
       ]
-    },
-    {
-      "date": "2026-10-19",
-      "summary": "Aaj ke digest mein GST par kayi important judicial orders aur ek naye e-invoice feature ki khabar hai. Official notification ka intezaar hai, filhaal saari updates trade sources se hain.",
-      "items": [
-        {
-          "category": "GST",
-          "headline": "GSTAT ne ITC demand GSTR-2A aur 3B mismatch par set aside ki",
-          "detail": "Tribunal ne clarify kiya ki agar IGST credit ka surplus hai, toh usse CGST/SGST shortfall adjust ho sakta hai. ITC demand tabhi banti hai jab poora reconciliation ho.",
-          "cga_view": "Agar aapka ITC mismatch notice aaye, toh poora ITC calculation alag-alag heads mein check karo aur surplus ko consider karwana mat bhulo.",
-          "source_type": "trade",
-          "source_name": "taxscan.in",
-          "source_url": "https://www.taxscan.in/gst/gstat-sets-aside-1397-lakh-itc-demand-based-on-gstr-2a-gstr-3b-mismatch-permits-adjustment-of-surplus-igst-credit-read-order"
-        },
-        {
-          "category": "GST",
-          "headline": "E-invoice facility ab RCM self-invoices ke liye [testing mode]",
-          "detail": "GSTN ne e-invoice ka naya supply type start kiya hai jo reverse charge self-invoices aur import of services pe bhi apply hoga. Rollout date abhi announce nahi hui.",
-          "cga_view": "Jo log RCM ki self-invoices banate hain (₹5 crore+ turnover), woh ab e-invoice portal pe testing kar sakte hain. Official rollout ka wait karo, tab mandatory hoga.",
-          "source_type": "trade",
-          "source_name": "taxscan.in",
-          "source_url": "https://www.taxscan.in/gst/gstn-introduces-e-invoicing-facility-for-rcm-self-invoices-taxpayers-with-5-crore-turnover-covered-rollout-date-awaited"
-        },
-        {
-          "category": "Ruling",
-          "headline": "Kerala HC: Multiple years ko ek GST SCN dena invalid",
-          "detail": "Kerala High Court ne bola ki alag-alag saal ke liye ek hi show cause notice valid nahi hai. Department ko alag-alag years ka notice dena hoga.",
-          "cga_view": "Agar aapko GST notice aaya hai jo kai saal cover karta hai, toh is order ka reference de sakte ho. Composite SCN ko challenge ki possibility hai.",
-          "source_type": "trade",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/goods-and-service-tax/single-gst-show-notice-multiple-years-invalid-kerala-hc.html"
-        },
-        {
-          "category": "GST",
-          "headline": "GSTR-3B mein galti se extra IGST bhar diya, refund mil sakta hai",
-          "detail": "Tribunal ne bola ki clerical error ki wajah se exporter ko refund deny nahi kar sakte, lower authorities ko actual claim aur customs data dhyan se dekhna chahiye.",
-          "cga_view": "Agar galti se excess IGST pay ho gaya hai, toh refund ka claim proper proof ke saath dubara dalo, authorities ko data clarify karo.",
-          "source_type": "trade",
-          "source_name": "taxscan.in",
-          "source_url": "https://www.taxscan.in/gst/clerical-reporting-errors-in-gstr-3b-do-not-disentitle-exporter-from-claiming-refund-of-excess-paid-igst-gstat-read-order"
-        },
-        {
-          "category": "Ruling",
-          "headline": "GSTAT: Homebuyer ko GST refund mil sakta hai, COVID period exclude hoga",
-          "detail": "Cancelled flat booking par GST refund ke liye COVID wala time period (March 2020–Feb 2022) limitation calculation mein include nahi hoga.",
-          "cga_view": "Agar aapne COVID period mein refund file nahi kiya tha toh ab bhi try kar sakte ho provided aapka claim eligible hai.",
-          "source_type": "trade",
-          "source_name": "taxscan.in",
-          "source_url": "https://www.taxscan.in/gst/gstat-allows-homebuyers-gst-refund-claim-on-cancelled-flat-booking-applies-covid-19-limitation-exclusion-read-order"
-        },
-        {
-          "category": "GST",
-          "headline": "Unaccounted stock pe direct confiscation nahi ho sakti: GSTAT",
-          "detail": "Inspection mein agar unaccounted goods milte hain toh pehle assessment (tax calculation) under section 73/74 karni hai, direct confiscation section 130 mein nahi chalega.",
-          "cga_view": "Agar aapke premises pe inventory mismatch/raid hui ho, toh demand ka notice assessment se aaye toh hi confiscation possible hai, bina tax determination ke nahi.",
-          "source_type": "trade",
-          "source_name": "taxscan.in",
-          "source_url": "https://www.taxscan.in/gst/gst-s-130-confiscation-proceedings-unsustainable-for-unaccounted-stock-found-during-business-premises-inspection-gstat"
-        }
-      ],
-      "due_dates": []
     }
   ]
 }
