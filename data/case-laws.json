@@ -1,6 +1,107 @@
 {
-  "last_updated": "2026-12-18T02:00:30.274Z",
+  "last_updated": "2026-12-19T02:00:24.122Z",
   "days": [
+    {
+      "date": "2026-12-19",
+      "cases": [
+        {
+          "law": "Income Tax",
+          "court": "ITAT Chennai",
+          "case_name": "S. Swaminathan Vs ITO (ITAT Chennai)",
+          "appeal_number": "",
+          "judgment_date": "",
+          "assessment_year": "2014-15",
+          "section": "",
+          "facts": "Assessee ne ek agricultural land becha tha jo city se 6 km se jyada door tha. Department ne claim kiya ki yeh land capital asset hai, isliye long term capital gains (LTCG) lagenge. Co-owner ke case mein pehle yeh issue assessee ke favour mein decide ho chuka tha.",
+          "issue": "Kya city se 6 km se jyada door ke agricultural land par LTCG lag sakta hai?",
+          "held": "ITAT ne assessee ke favour mein decision diya. Pehle co-owner ki similar case mein judgement aa chuki thi, usi ko follow kiya. Department ka addition hata diya.",
+          "outcome": "Assessee",
+          "takeaway": "Agar aapki agricultural land city limits se 6 km se jyada door hai, toh uspe LTCG nahi lagega—khaas taur pe jab co-owner ke case mein decision aachuka ho.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/income-tax/ltcg-agricultural-land-6-km-deleted-owner-precedent-itat-chennai.html"
+        },
+        {
+          "law": "Income Tax",
+          "court": "ITAT Mumbai",
+          "case_name": "Transasia Bio-Medicals Limited Vs ACIT (ITAT Mumbai)",
+          "appeal_number": "",
+          "judgment_date": "",
+          "assessment_year": "2011-12",
+          "section": "",
+          "facts": "Company ne apne Associated Enterprise (AE) ko loan diya tha, jisme sirf 3% interest charge kiya gaya. Department ne zyada interest charge karne ko bola tha aur Rule 8D ke tahat disallowance ki thi.",
+          "issue": "Kya AE ko 3% interest charge karna sahi hai, aur kya Rule 8D kiya ja sakta hai?",
+          "held": "ITAT ne 3% interest ko sahi maana, aur Rule 8D se ki gayi disallowance ko hata diya.",
+          "outcome": "Assessee",
+          "takeaway": "Agar aap apne AE ko kam interest par loan dete ho aur woh reasonable hai, toh us par zyada adjustment ka scope nahi hai.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/income-tax/3-percent-interest-ae-loan-accepted-rule-8d-disallowance-deleted-itat-mumbai.html"
+        },
+        {
+          "law": "Income Tax",
+          "court": "ITAT Delhi",
+          "case_name": "Samsung India Electronics Pvt. Ltd. Vs Additional Commissioner of Income Tax (ITAT Delhi)",
+          "appeal_number": "",
+          "judgment_date": "",
+          "assessment_year": "2012-13",
+          "section": "",
+          "facts": "Samsung India par department ne AMP expenses, receivables aur fixed asset transfer pricing se related adjustments lagaye the. Ye sab transfer pricing ke mudde the company ke international transactions par.",
+          "issue": "Kya transfer pricing adjustments jo AMP, receivables aur fixed assets par lagen hain, woh sahi hain?",
+          "held": "ITAT ne saare transfer pricing adjustments ko hata diya. Department ki reasoning theek nahi thi.",
+          "outcome": "Assessee",
+          "takeaway": "Agar aap par transfer pricing ke AMP ya receivable adjustment lage hain, toh unko details se challenge kiya ja sakta hai.—hamesha department ki computation check karo.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/income-tax/itat-delhi-deletes-samsung-indias-amp-receivables-fixed-asset-transfer-pricing-adjustments.html"
+        },
+        {
+          "law": "Income Tax",
+          "court": "ITAT Delhi",
+          "case_name": "Late Mr. Davinder Kumar Vs DCIT (ITAT Delhi)",
+          "appeal_number": "",
+          "judgment_date": "",
+          "assessment_year": "2007-08",
+          "section": "Section 271(1)(c)",
+          "facts": "Department ne assessee par concealment penalty lagayi thi under Section 271(1)(c) (ye section galat income batane ya chhupane par penalty ke liye hai). Notice jo bheja gaya tha, wo vague tha—usme saaf nahi tha ki kis wajah se penalty lagi hai.",
+          "issue": "Kya vague notice par Section 271(1)(c) ki penalty tik sakti hai?",
+          "held": "ITAT ne penalty radd kar di. Court ko laga notice me sahi tarah reason nahi diya gaya tha.",
+          "outcome": "Assessee",
+          "takeaway": "Agar aapko penalty notice aaye aur usme saaf nahi likha ki galti kya thi, toh us basis par penalty court me challenge ho sakti hai.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/income-tax/section-271-1-penalty-rs-1-81-crore-quashed-vague-notice-itat-delhi.html"
+        },
+        {
+          "law": "GST",
+          "court": "Supreme Court of India",
+          "case_name": "Hari Shankar Sharma Vs Union of India (Supreme Court of India)",
+          "appeal_number": "",
+          "judgment_date": "",
+          "assessment_year": "",
+          "section": "",
+          "facts": "Assessee par fake ITC lene ka case chal raha tha. Supreme Court ne SLPs ko withdraw karne diya, yani khas decision nahi diya, case wapas le liya gaya.",
+          "issue": "Kya Supreme Court ne fake ITC ke matter par kuch judgement diya?",
+          "held": "Court ne substantive decision nahi diya. Sirf SLPs ko withdraw hone diya.",
+          "outcome": "",
+          "takeaway": "Agar aap fake ITC ke case mein Supreme Court ki koi specific direction dhoond rahe hain, toh abhi kuch nahi aaya. SLPs withdraw ho gayi, koi legal precedent nahi bana.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/goods-and-service-tax/gst-fake-itc-case-supreme-court-dismisses-slps-withdrawn.html"
+        },
+        {
+          "law": "Other",
+          "court": "Karnataka High Court",
+          "case_name": "T.N. Chikkarayappa Vs Directorate of Enforcement (Karnataka High Court)",
+          "appeal_number": "",
+          "judgment_date": "",
+          "assessment_year": "",
+          "section": "",
+          "facts": "PMLA ke under property attach hui thi. Par original (predicate) offence ka case quash ho gaya tha.",
+          "issue": "Kya jab original offence quash ho jaye, toh PMLA ki action chal sakti hai?",
+          "held": "High Court ne bola, jab base (predicate) offence quash ho gaya toh PMLA proceedings nahi chal sakti. Attachment hat gaya.",
+          "outcome": "Assessee",
+          "takeaway": "Agar aap par PMLA action hai, aur base criminal case quash ho gaya hai, toh PMLA ka case bhi challenge ho sakta hai.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/corporate-law/pmla-proceedings-cannot-survive-quashing-predicate-offence-karnataka-high-court.html"
+        }
+      ]
+    },
     {
       "date": "2026-12-18",
       "cases": [
@@ -4378,91 +4479,6 @@
           "takeaway": "Agar aap customs broker hain aur department aap par zimmedari daal raha hai, to proof ki demand karein. Sirf ilzam se zimmedari nahi aati.",
           "source_name": "TaxScan",
           "source_url": "https://www.taxscan.in/excise-customs/failure-to-establish-role-as-cb-in-alleged-over-debiting-of-sil-license-cestat-allows-appeal"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-04",
-      "cases": [
-        {
-          "law": "Income Tax",
-          "court": "ITAT Surat",
-          "case_name": "Shree Madhi Vibhag Khand Udyog Sahakari Mandli Ltd. Vs PCIT (ITAT Surat)",
-          "appeal_number": "",
-          "judgment_date": "",
-          "assessment_year": "2018-19",
-          "section": "Section 263",
-          "facts": "Yeh co-operative bank ka case tha. Department ne Section 263 ka use karke interest deduction ko lekar revision kiya tha.",
-          "issue": "Kya department Section 263 lagakar co-operative bank ke interest deduction ko wapas khol sakta hai?",
-          "held": "ITAT ne revision ko radd kar diya. Court ko laga ki department ki taraf se galat tareeke se revision li gayi thi.",
-          "outcome": "Assessee",
-          "takeaway": "Agar aap co-operative entity hain aur interest deduction sahi diya hai, to Section 263 ke through galat revision court mein tik nahi sakti.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/income-tax/section-263-revision-quashed-operative-bank-interest-deduction-itat-surat.html"
-        },
-        {
-          "law": "Income Tax",
-          "court": "ITAT Mumbai",
-          "case_name": "Vodafone Digilink Limited Vs DCIT (ITAT Mumbai)",
-          "appeal_number": "",
-          "judgment_date": "",
-          "assessment_year": "2009-10",
-          "section": "",
-          "facts": "Vodafone par ₹296.15 crore ka transfer pricing adjustment lagaya gaya tha, mainly royalty aur AMP (advertisement/marketing) expenses ko lekar.",
-          "issue": "Kya royalty aur AMP expenses par transfer pricing adjustment sahi hai?",
-          "held": "ITAT ne Vodafone ke khilaf ki gayi transfer pricing adjustment ko hata diya. Unhone dekha ki yeh expenses business ke hisaab se valid the.",
-          "outcome": "Assessee",
-          "takeaway": "Agar aap royalty ya marketing expenses par transfer pricing adjustment face kar rahe hain, to har ek expense ko business purpose aur agreement ke document se justify karna zaruri hai.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/income-tax/itat-deletes-vodafones-rs-296-15-crore-transfer-pricing-adjustments-royalty-amp.html"
-        },
-        {
-          "law": "Income Tax",
-          "court": "ITAT Mumbai",
-          "case_name": "Girdharlal Brothers Vs ACIT/JCIT/DCIT/ACIT/ITO (ITAT Mumbai)",
-          "appeal_number": "",
-          "judgment_date": "",
-          "assessment_year": "2018-19",
-          "section": "Section 50C",
-          "facts": "Girdharlal Brothers ne tenancy rights surrender kiye the. Department ne value uthane ke liye Section 50C lagaya aur ₹38.48 lakh ka addition kiya.",
-          "issue": "Kya tenancy rights ke surrender par Section 50C lagti hai?",
-          "held": "ITAT ne addition hata diya. Bola ki Section 50C sirf immovable property transfer par lagti hai, tenancy rights par nahi.",
-          "outcome": "Assessee",
-          "takeaway": "Agar aap tenancy rights surrender kar rahe hain, to Section 50C ka valuation provision aap par nahi lagega.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/income-tax/section-50c-inapplicable-surrender-tenancy-rights-itat-mumbai-deletes-rs-38-48-lakh-addition.html"
-        },
-        {
-          "law": "Income Tax",
-          "court": "ITAT Delhi",
-          "case_name": "Khathu Shyam Jangid Brahman Dharamshala Vs ITO (E) (ITAT Delhi)",
-          "appeal_number": "",
-          "judgment_date": "",
-          "assessment_year": "2016-17",
-          "section": "Section 12AA",
-          "facts": "Dharamshala ko Section 12AA ka registration appeal ke dauraan mila. Pehle ke assessment year ke liye exemption claim kiya.",
-          "issue": "Kya appeal mein registration milne par pehle ke year ka exemption mil sakta hai?",
-          "held": "ITAT ne bola ki registration milte hi pichhle saal ka bhi exemption mil jaata hai.",
-          "outcome": "Assessee",
-          "takeaway": "Trusts/NGOs ko appeal mein registration mil jaaye to pichhle years ki exemption bhee claim ki ja sakti hai.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/income-tax/section-12aa-registration-granted-appeal-earlier-year-tax-exemption-itat-delhi.html"
-        },
-        {
-          "law": "Customs / Excise",
-          "court": "CESTAT",
-          "case_name": "",
-          "appeal_number": "",
-          "judgment_date": "",
-          "assessment_year": "",
-          "section": "",
-          "facts": "Ek company par ₹3.83 crore ka CVD (Additional Duty of Customs) demand lagaya tha. Laptops free distribute kiye ja rahe the aur RSP (retail sale price) declare nahi ki thi.",
-          "issue": "Kya bina RSP declare kiye free laptops par RSP-based CVD lag sakta hai?",
-          "held": "CESTAT ne demand ko radd kar diya. Court ne bola ki jab statutory authority nahi hai, to free laptops par RSP-based CVD nahi lag sakta.",
-          "outcome": "Assessee",
-          "takeaway": "Agar aap free gifts (jaise laptops) import kar rahe hain to RSP declare na karne par RSP-based CVD nahi lagega, jab tak competent authority ka order nahi ho.",
-          "source_name": "taxscan.in",
-          "source_url": "https://www.taxscan.in/excise-customs/cestat-sets-aside-383-cr-customs-duty-demand-upholds-free-laptops-not-subject-to-rsp-based-cvd-read-order"
         }
       ]
     }
