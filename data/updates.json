@@ -1,6 +1,58 @@
 {
-  "last_updated": "2026-12-19T01:30:58.047Z",
+  "last_updated": "2026-12-20T01:31:03.575Z",
   "digests": [
+    {
+      "date": "2026-12-20",
+      "summary": "Aaj Income Tax aur GST pe kuch naye tribunal rulings aaye hain. Koi major compliance due nahi hai agle 10 din mein.",
+      "items": [
+        {
+          "category": "Ruling",
+          "headline": "Tax audit report se court decisions nahi badalte",
+          "detail": "ITAT Mumbai ne bola ki tax audit report kabhi bhi court ke decisions ko override nahi kar sakti. Judicial precedent supreme hai.",
+          "cga_view": "Agar audit report aur kisi judgment mein conflict ho, to hamesha court ka decision follow karo, audit report ko nahi.",
+          "source_type": "trade",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/income-tax/tax-audit-report-cannot-override-binding-judicial-precedents-itat-mumbai.html"
+        },
+        {
+          "category": "Ruling",
+          "headline": "Unbilled revenue addition ke liye GSTR-9/9C ki checking zaroori",
+          "detail": "ITAT Bangalore ne kaha income tax mein unbilled revenue add karne se pehle officer ko taxpayer ka GSTR-9 aur GSTR-9C verify karna chahiye.",
+          "cga_view": "Agar notice aaye to apna GSTR-9/9C ready rakho, income tax notice ke time direct explain karna asaan rahega.",
+          "source_type": "trade",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/income-tax/unbilled-revenue-addition-requires-verification-gstr-9-gstr-9c-itat-bangalore.html"
+        },
+        {
+          "category": "Ruling",
+          "headline": "GST irregularities se bogus purchase nahi maan sakte",
+          "detail": "ITAT Delhi ne decide kiya ki sirf supplier ke GST irregularities ki wajah se aapke khilaf bogus purchase ka addition nahi ho sakta.",
+          "cga_view": "Aapke supplier par koi GST issue aaye to apne records clear raho, assessment ke time support mil jayega.",
+          "source_type": "trade",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/income-tax/suppliers-gst-irregularities-cannot-justify-bogus-purchase-addition-69c-itat-delhi.html"
+        },
+        {
+          "category": "Ruling",
+          "headline": "Keyman policy proceeds post-2013 taxable hain: ITAT Mumbai",
+          "detail": "ITAT Mumbai ne clarify kiya ki assigned Keyman Insurance policy ka maturity amount, 2013 amendment ke baad taxable mana jayega.",
+          "cga_view": "Keyman policy maturity ke tax treatment pe calculation karte hue 2013 amendment dhyan mein rakho.",
+          "source_type": "trade",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/income-tax/assigned-keyman-insurance-policy-maturity-proceeds-taxable-2013-amendment-itat-mumbai.html"
+        },
+        {
+          "category": "Ruling",
+          "headline": "GSTAT: Refund ke liye new reason SCN ke bahar nahi de sakte",
+          "detail": "GSTAT Bhopal ne bola ki GST refund reject karte waqt department koi naya ground, jo show cause notice mein nahi tha, nahi laga sakta.",
+          "cga_view": "Refund case mein agar new ground se reject ho raha hai to GSTAT ka yeh ruling cite kar sakte ho.",
+          "source_type": "trade",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/goods-and-service-tax/gst-refund-cannot-denied-grounds-show-notice-gstat-bhopal.html"
+        }
+      ],
+      "due_dates": []
+    },
     {
       "date": "2026-12-19",
       "summary": "Aaj GST aur Income Tax related kuch important court/tribunal rulings aayi hain. Naye compliance rules se zyada abhi interpretations pe focus hai.",
@@ -3176,49 +3228,6 @@
           "source_type": "trade",
           "source_name": "taxguru.in",
           "source_url": "https://taxguru.in/income-tax/section-80p-deduction-cannot-denied-cpc-adjustment-belated-itr-itat-rajkot.html"
-        }
-      ],
-      "due_dates": []
-    },
-    {
-      "date": "2026-10-21",
-      "summary": "Aaj zyada updates court/tribunal rulings par hain, khaas taur par Income Tax aur GST compliance mein. Official govt release se koi fresh update nahi hai.",
-      "items": [
-        {
-          "category": "GST",
-          "headline": "E-way bill expiry due to breakdown: No penalty",
-          "detail": "Allahabad HC ne GST detention aur penalty quash ki, jab truck breakdown ki wajah se e-way bill expire hua aur tax evasion ka koi evidence nahi mila.",
-          "cga_view": "Agar genuine vehicle issue ho toh bhi documents aur breakdown ka proof ready rakho – unnecessary penalty se bach sakte ho.",
-          "source_type": "trade",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/goods-and-service-tax/allahabad-hc-quashes-gst-detention-expired-bills-caused-vehicle-breakdown.html"
-        },
-        {
-          "category": "GST",
-          "headline": "Onward sale during transit? E-way bill ab bhi zaroori",
-          "detail": "GSTAT ne clarify kiya: Transit mein goods ki onward sale ke baad bhi, sahi e-way bill bana rehna chahiye jo asli movement, origin aur destination ko dikhata ho.",
-          "cga_view": "Onward sale karte waqt e-way bill details zaroor update karo, warna hefty penalty lag sakti hai.",
-          "source_type": "trade",
-          "source_name": "taxscan.in",
-          "source_url": "https://www.taxscan.in/gst/onward-sale-during-transit-does-not-exempt-goods-from-e-way-bill-requirements-gstat-upholds-440-lakh-penalty-read-order"
-        },
-        {
-          "category": "GST",
-          "headline": "Route deviation ke liye GST penalty nahi",
-          "detail": "GSTAT ruling: Sirf route change, valid e-way bill aur proper invoice ke saath, GST penalty justify nahi karta jab tak clear intention to evade nahi dikhe.",
-          "cga_view": "Route change ki info aur valid documents rakhna zaroori hai, lekin galti se penalty se bach sakte ho.",
-          "source_type": "trade",
-          "source_name": "taxscan.in",
-          "source_url": "https://www.taxscan.in/gst/mere-route-deviation-with-valid-e-way-bill-does-not-justify-gst-penalty-us-129-gstat-read-order"
-        },
-        {
-          "category": "GST",
-          "headline": "Belated GST payment — Interest & penalty must",
-          "detail": "GSTAT: Agar GST short-paid tax ki payment notice ke 30 din ke andar nahi hoti, to interest aur penalty section 73(9) ke under mandatory hai, chahe baad mein payment kari ho.",
-          "cga_view": "Late GST payment mein penalty aur interest fix hai – timely payment par focus rakho, SCN ke 30 din ke andar hi clear karo.",
-          "source_type": "trade",
-          "source_name": "taxscan.in",
-          "source_url": "https://www.taxscan.in/gst/belated-gst-payment-does-not-absolve-taxpayer-of-interest-and-penalty-us-739-gstat-read-order"
         }
       ],
       "due_dates": []
