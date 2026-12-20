@@ -1,6 +1,71 @@
 {
-  "last_updated": "2026-12-19T02:15:30.179Z",
+  "last_updated": "2026-12-20T02:15:51.414Z",
   "days": [
+    {
+      "date": "2026-12-20",
+      "items": [
+        {
+          "cat": "MSME",
+          "authority": "Reserve Bank of India",
+          "ref": "",
+          "headline": "Special SLBC meeting Rajasthan par focus MSME aur inclusion par",
+          "effective": "19-12-2026",
+          "what": "Rajasthan ke liye special State Level Bankers’ Committee (SLBC) ki meeting hui. RBI Governor ne financial inclusion push karne ko kaha, khaas kar un logon ke liye jo abhi bank account, insurance, pension, KCC ya MSME scheme mein nahi hai.",
+          "who": "Rajasthan ke MSME, unbanked log, bank aur financial inclusion stakeholders.",
+          "action": "Agar aap Rajasthan mein MSME, farmer ya banking se jude hain to apne coverage, insurance aur MSME schemes zarur check karein. Bankers ko inclusion drive par focus karna hai.",
+          "source_name": "rbi.org.in",
+          "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64225"
+        },
+        {
+          "cat": "RBI Policy",
+          "authority": "Reserve Bank of India",
+          "ref": "",
+          "headline": "RBI ne repo rate badhaya 6% tak December 2026 MPC meet mein",
+          "effective": "",
+          "what": "RBI ne repo rate 50 basis point badhakar 6% kiya hai. GDP growth aur inflation forecast bhi revise hua hai.",
+          "who": "Sabhi borrowers, home loan, personal loan lene wale, aur banks.",
+          "action": "Agar aap loan lene ya refinance karne ka soch rahe hain, to rate ka effect zarur samjhein. EMI ya loan interest par impact ho sakta hai. Bank se latest rate puchhein.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/rbi/rbi-raises-repo-rate-6-percent-december-2026-mpc-meeting.html"
+        },
+        {
+          "cat": "RBI Policy",
+          "authority": "IFSCA",
+          "ref": "",
+          "headline": "IFSCA ne demat account opening asaan banane ki soch rakhi hai",
+          "effective": "",
+          "what": "IFSCA IFSC mein demat account kholne ka process asaan aur automatic enablement par kaam kar raha hai. Basic Service Demat Account (BSDA) bhi affordable banane par proposal hai.",
+          "who": "Jo IFSC (International Financial Services Centre) mein demat kholna chahte hain ya basic demat chahiye.",
+          "action": "IFSC mein account ya investing ka plan hai to naye rules/proposal ka wait karein. Apne service provider se BSDA options puchhein.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/finance/ifsca-proposes-easier-demat-account-opening-cost-basic-demat-accounts.html"
+        },
+        {
+          "cat": "MSME",
+          "authority": "",
+          "ref": "",
+          "headline": "MSME 45 din payment rule ka year-end compliance guide",
+          "effective": "",
+          "what": "MSME ko payment 45 din ke andar dena hota hai. Section 43B(h), interest, MSME Form I, aur accounting disclosures kya hain aur year-end compliance ki checklist batayi gayi hai.",
+          "who": "Sabhi entities jo MSME vendors ko payment karti hain, aur MSMEs jinke payment due hain.",
+          "action": "Agar aap MSME ko payment karte hain to apni dues aur compliance zarur check karein. Timely payment aur Form I ya disclosures ki checklist follow karein.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/corporate-law/msme-45-day-payment-rule-year-compliance-checklist.html"
+        },
+        {
+          "cat": "RBI Policy",
+          "authority": "",
+          "ref": "",
+          "headline": "HDFC Bank NRE FD December 2026 rates aur closure rules guide",
+          "effective": "16-12-2026",
+          "what": "Guide diya gaya hai HDFC Bank ke NRE Fixed Deposit rates, eligibility, premature closure, tax exemption aur DICGC deposit insurance rules par.",
+          "who": "NRI log jo HDFC Bank mein FD rakhna chahte hain ya already rakha hua hai unke liye.",
+          "action": "HDFC Bank NRE FD lene se pehle latest rates, tax status aur premature closure rules check karein. DICGC coverage ko bhi samjhein.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/finance/hdfc-bank-nre-fd-rates-december-2026-tax-and-rules.html"
+        }
+      ]
+    },
     {
       "date": "2026-12-19",
       "items": [
@@ -2942,71 +3007,6 @@
           "action": "AIF managers apna client onboarding aur compliance accredited investor ke naye framework ke hisaab se update karein. Qualification aur application details check karein.",
           "source_name": "taxguru.in",
           "source_url": "https://taxguru.in/sebi/sebi-aif-master-circular-updated-november-5-2026-accredited-investor-framework-compliance-rules.html"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-05",
-      "items": [
-        {
-          "cat": "SEBI",
-          "authority": "SEBI",
-          "ref": "",
-          "headline": "SEBI working group to review Innovators Growth Platform",
-          "effective": "",
-          "what": "SEBI ne ek working group banaya hai jo Innovators Growth Platform (IGP) ke rules jaise listing, capital raise, aur investor eligibility ko review karega. Yeh startups ki regulatory requirements ko asaan banane par focus hai.",
-          "who": "Jo bhi innovation-led startups IGP par list hona chahte hain ya capital raise karte hain.",
-          "action": "Agar aap startup founder hain ya IGP listing advisor hain, toh naye rules ke liye SEBI ki updates par nazar rakhein.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/sebi/sebi-constitutes-working-group-review-innovators-growth-platform-framework.html"
-        },
-        {
-          "cat": "SEBI",
-          "authority": "SEBI",
-          "ref": "",
-          "headline": "Digital KYC ab NRIs, OCIs, foreign nationals ke liye allowed",
-          "effective": "2026-12-03",
-          "what": "SEBI ne digital KYC process ko NRIs, OCIs aur un foreign nationals ke liye allow kiya hai jo FATF-compliant countries mein hain. Naye verification rules lagu honge 3 December 2026 se.",
-          "who": "Jo NRIs, OCIs, aur foreign nationals India me investment account kholna chahte hain, aur financial intermediaries jo inki onboarding karte hain.",
-          "action": "Agar aap NRI ya OCI hain toh December ke baad digital KYC ke liye apne service provider se sampark karein. Intermediaries ko naye rules ki compliance check karni hai.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/sebi/sebi-relaxes-digital-kyc-rules-nris-ocis-foreign-nationals-3-december-2026.html"
-        },
-        {
-          "cat": "Scheme",
-          "authority": "PFRDA",
-          "ref": "52/2026",
-          "headline": "NPS scheme naming aur display rules badle",
-          "effective": "2026-12-01",
-          "what": "PFRDA ne NPS scheme ke naam, risk-category disclosure aur Point of Presence (PoP) platform display ke rules update kiye hain. Circular 52/2026 ke hisaab se yeh changes 1 December 2026 se lagu honge.",
-          "who": "All NPS scheme providers aur PoP platforms jin par NPS products listed hain.",
-          "action": "NPS providers ko apne product names aur risk category display ko update karna hai. PoP platforms ko naye format mein details dikhani hongi. Compliance deadline ko miss na karein.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/corporate-law/pfrda-amends-nps-scheme-naming-pop-display-rules-compliance-1-december-2026.html"
-        },
-        {
-          "cat": "RBI Policy",
-          "authority": "IRDAI",
-          "ref": "Master Circular 2026",
-          "headline": "IRDAI ne insurer registration aur share transfer rules diye",
-          "effective": "2026-11-02",
-          "what": "IRDAI ne insurers ke registration, capital structure, share transfers aur amalgamation ke new rules ek master circular me jari kiye hain. Yeh 2 November 2026 se effective hain.",
-          "who": "Insurance companies jo naya registration, capital restructuring ya share transfer ki planning kar rahi hain.",
-          "action": "Aap insurance company operate karte hain to nayi guideline Master Circular 2026 dhang se padhkar apni compliance team ko update karein.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/corporate-law/irdai-issues-master-circular-insurer-registration-capital-structure-share-transfers-2026.html"
-        },
-        {
-          "cat": "SEBI",
-          "authority": "SEBI",
-          "ref": "",
-          "headline": "REITs aur InvITs unit par Depository Receipts ka naya framework",
-          "effective": "",
-          "what": "SEBI ne REITs (Real Estate Investment Trusts) aur InvITs (Infrastructure Investment Trusts) ki units par Depository Receipts issue karne ka naya framework laya hai. Isse international investors ko participation ka mauka milega.",
-          "who": "REITs, InvITs aur unke investors jo international market se funds raise karna chahte hain.",
-          "action": "REITs/InvITs ki management ko SEBI ka latest circular check karna chahiye agar woh apni units ke against DRs issue plan kar rahe hain.",
-          "source_name": "sebi.gov.in",
-          "source_url": "https://www.sebi.gov.in/legal/circulars/nov-2026/framework-for-issuance-of-depository-receipts-on-units-of-reits-_105558.html"
         }
       ]
     }
