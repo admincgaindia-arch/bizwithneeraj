@@ -1,6 +1,71 @@
 {
-  "last_updated": "2026-12-21T02:15:30.610Z",
+  "last_updated": "2026-12-22T02:15:28.337Z",
   "days": [
+    {
+      "date": "2026-12-22",
+      "items": [
+        {
+          "cat": "RBI Policy",
+          "authority": "Reserve Bank of India",
+          "ref": "",
+          "headline": "FSDC Sub-Committee ne macro trends aur financial stability review kiya",
+          "effective": "",
+          "what": "FSDC Sub-Committee ki meeting hui. Domestic aur global economic trends, financial stability aur KYC simplify karne par discussion hua. Financial services ko zyada logon tak pahunchane ki commitment dikhayi gayi.",
+          "who": "Banks, NBFCs aur regulators jo financial sector mein kaam karte hain.",
+          "action": "Aap apne bank ya NBFC ki taraf se KYC aur financial compliance mein naye circulars ka intezaar karein. Inter-regulatory update ho sakte hain.",
+          "source_name": "rbi.org.in",
+          "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64233"
+        },
+        {
+          "cat": "RBI Policy",
+          "authority": "Reserve Bank of India",
+          "ref": "",
+          "headline": "RBI ne repo rate 6% kiya December 2026 MPC meeting mein",
+          "effective": "",
+          "what": "RBI ne repo rate ko 6% kar diya hai. Monetary policy mein calibrated tightening rahegi. GDP aur inflation ke projections revise kiye gaye hain.",
+          "who": "Sabhi banks, borrowers, MSMEs aur log jo loan le rahe hain ya FD kar rahe hain.",
+          "action": "Aapke loan ki EMI ya FD ki interest rate check karein. Bank se naye repo rate ke hisaab se update mang lein.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/rbi/rbi-raises-repo-rate-6-percent-december-2026-mpc-meeting.html"
+        },
+        {
+          "cat": "RBI Policy",
+          "authority": "Reserve Bank of India",
+          "ref": "",
+          "headline": "HDFC Bank NRE FD: December 2026 rates aur tax rules par nayi guide",
+          "effective": "16 December 2026",
+          "what": "HDFC Bank ne NRE fixed deposit ki guide di hai, jisme nayi interest rates, premature closure, tax exemption aur DICGC insurance cover ki jaankari hai.",
+          "who": "NRI clients jo HDFC Bank mein NRE FD kholna chahte hain ya renew kar rahe hain.",
+          "action": "Apni existing ya nayi NRE FD par interest rate, tax benefits aur premature closure rules check karein. Bank se naya rate sheet lein ya website dekhein.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/finance/hdfc-bank-nre-fd-rates-december-2026-tax-and-rules.html"
+        },
+        {
+          "cat": "Loan",
+          "authority": "HDFC AMC",
+          "ref": "",
+          "headline": "HDFC AMC ka structured credit fund ₹1,800 crore se zyada hua",
+          "effective": "",
+          "what": "HDFC AMC ne apna pehla private credit fund ₹1,800 crore se zyada close kiya hai, jo ₹1,500 crore target se 20% zyada hai. Institutional investors ne bhi hissa liya hai.",
+          "who": "Businesses jo structured credit funds mein invest karne ki soch rahe hain ya private credit solutions dhoond rahe hain.",
+          "action": "Agar aap large business hai, toh structured credit ya private debt ke options ke liye HDFC AMC se details lein.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/finance/business/hdfc-amcs-structured-credit-fund-surpasses-%e2%82%b91800-crore-in-final-close.html"
+        },
+        {
+          "cat": "SEBI",
+          "authority": "SEBI",
+          "ref": "",
+          "headline": "Anjali LabTech IPO: Price band aur lot size jaari hua",
+          "effective": "",
+          "what": "Anjali LabTech ke IPO ki price band aur lot size announced hui hai. IPO financials, objects aur offer size ki official guide bhi aayi hai.",
+          "who": "Retail investors, CAs aur businesses jo IPO me invest karne ka plan kar rahe hain.",
+          "action": "Aap IPO ki RHP (Red Herring Prospectus) detail padhkar apna investment decision lein. Lot size aur price band verify kar lein.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/finance/ipo/anjali-labtech-ipo-guide-price-band-lot-size-rhp-financials-objects-risks.html"
+        }
+      ]
+    },
     {
       "date": "2026-12-21",
       "items": [
@@ -2954,71 +3019,6 @@
           "action": "Agar trading ka plan hai to registration aur KYC process check karo. Charges aur settlement rules bhi samjho.",
           "source_name": "taxguru.in",
           "source_url": "https://taxguru.in/finance/mirae-asset-sharekhan-currency-derivatives-registration-services-charges-resident-user-guide.html"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-07",
-      "items": [
-        {
-          "cat": "SEBI",
-          "authority": "SEBI",
-          "ref": "",
-          "headline": "South Eastern Coalfields IPO DRHP mein OFS, business details",
-          "effective": "",
-          "what": "South Eastern Coalfields Limited ne apna DRHP file kiya hai jisme 668.06 million-shares ka Offer For Sale (OFS) hoga. Analysis mein Coal India ki ownership aur company ke mining operations ki details di gayi hain.",
-          "who": "IPO mein interested investors aur jo mining sector companies dekh rahe hain.",
-          "action": "Agar aap IPO mein invest karne ka soch rahe hain toh DRHP padh kar company ke business aur risk samjhein.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/finance/ipo/south-eastern-coalfields-drhp-ofs-structure-financials-business-ipo-risks.html"
-        },
-        {
-          "cat": "SEBI",
-          "authority": "SEBI",
-          "ref": "",
-          "headline": "SEBI Mutual Fund Schemes mein Net Fund Settlement allow karega April 2027 se",
-          "effective": "1 April 2027",
-          "what": "SEBI ne mutual fund cash market trades ke funds ka scheme-level net settlement allow kar diya hai. Securities ki settlement abhi bhi gross hi hogi.",
-          "who": "Mutual fund houses aur unke fund managers.",
-          "action": "April 2027 se statement aur settlement process mein badlaav expect karein. Process samajhne ke liye scheme ke RTA/Fund House se detail lein.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/sebi/sebi-net-fund-settlement-mutual-fund-schemes-april-2027.html"
-        },
-        {
-          "cat": "SEBI",
-          "authority": "SEBI",
-          "ref": "",
-          "headline": "SEBI Accredited Investor Framework 2026: Manager-led verification aur record rules",
-          "effective": "",
-          "what": "SEBI ke naye accredited-investor framework mein manager-led verification allow hai, teen saal ki validity hogi aur eligibility aur records ki requirements revise ki gayi hain.",
-          "who": "Portfolio managers, wealth managers, aur accredited investor banne wale high net worth individuals.",
-          "action": "Agar aap accredited investor banna chahte hain toh latest eligibility proof aur manager-led process ki details prepare karein.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/sebi/sebi-accredited-investor-framework-2026-manager-led-verification-year-validity-record-controls.html"
-        },
-        {
-          "cat": "RBI Policy",
-          "authority": "IFSCA",
-          "ref": "",
-          "headline": "IFSC Banking Units – Licensing, capital aur internet banking rules FAQs",
-          "effective": "",
-          "what": "IFSCA FAQs mein IFSC Banking Unit banane ke licence, USD 20 million capital ki shart, liquidity aur KYC norms aur internet banking ke basic rules bataye gaye hain.",
-          "who": "Jo IFSC mein banking unit kholne ka plan bana rahe hain – special banking zones mein business wale.",
-          "action": "Capital, compliance aur licensing process ke FAQs IFSCA ki site se padhein. Saare documents aur capital ready rakhein.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/finance/ifsca-faqs-ifsc-banking-units-licensing-prudential-norms-internet-banking.html"
-        },
-        {
-          "cat": "RBI Policy",
-          "authority": "Reserve Bank of India",
-          "ref": "",
-          "headline": "Cyber Resilience aur Payment Security: Non-bank Payment System Operators ke liye nayi guidelines",
-          "effective": "",
-          "what": "RBI ne non-bank payment system operators ke liye cyber resilience aur digital payment security controls par Master Directions release ki hain.",
-          "who": "Saare non-bank payment gateways, wallets aur payment system operators.",
-          "action": "Guidelines detail mein padhein aur IT/cyber security systems nayi requirements ke hisaab se update karwaen.",
-          "source_name": "rbi.org.in",
-          "source_url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13751&Mode=0"
         }
       ]
     }
