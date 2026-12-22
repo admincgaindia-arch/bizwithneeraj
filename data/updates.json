@@ -1,6 +1,40 @@
 {
-  "last_updated": "2026-12-20T01:31:03.575Z",
+  "last_updated": "2026-12-22T01:30:58.434Z",
   "digests": [
+    {
+      "date": "2026-12-22",
+      "summary": "Aaj mostly trade press se GST aur Income Tax ki news ka update hai. Amendment Bills ke proposed changes par nazar rakhni chahiye, abhi official notification ka intezaar karein.",
+      "items": [
+        {
+          "category": "GST",
+          "headline": "CGST, IGST Amendment Bills propose GST reforms",
+          "detail": "Trade reports ke mutabik, 2026 mein CGST aur IGST Amendment Bills se compliance aasan, ITC zyada, refund tez, penalties kam, aur arrest provisions revise hone ka proposal hai. SEZ zero-rating aur e-commerce tax par bhi badlav ho sakta hai.",
+          "cga_view": "Business owners amendment bill ka official notification ka intezaar karein. Filhaal koi process change mat karein, final rules aane ka wait karein.",
+          "source_type": "trade",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/goods-and-service-tax/cgst-amendment-bill-2026-major-gst-compliance-enforcement-reforms.html"
+        },
+        {
+          "category": "Income Tax",
+          "headline": "Form 26AS mismatch pe penalty nahi: ITAT Bangalore",
+          "detail": "ITAT Bangalore ne decide kiya hai ki sirf Form 26AS mismatch ki wajah se Sec 270A ka misreporting penalty nahi lag sakti. Detailed facts judgement mein milenge.",
+          "cga_view": "Agar Form 26AS mismatch notice aaye toh dhang se reply karein, panicking ki zarurat nahi. Case ka use kar sakte hain argument ke liye.",
+          "source_type": "trade",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/income-tax/form-26as-mismatch-cannot-justify-misreporting-penalty-270a-itat-bangalore.html"
+        },
+        {
+          "category": "Income Tax",
+          "headline": "Pre-29 Mar 2022 faceless reassessment jurisdiction nahi: ITAT Kolkata",
+          "detail": "ITAT Kolkata ka kehna hai ki 29 March 2022 se pehle ki faceless reassessment proceedings bina jurisdiction ke maani jayengi. Specific facts judgement mein check karein.",
+          "cga_view": "Agar pre-29.03.2022 faceless reassessment notice mila hai, toh is ITAT order ka citation zarur check karein. Apni file advocate se revalidate karwayein.",
+          "source_type": "trade",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/income-tax/faceless-reassessment-29-03-2022-without-jurisdiction-itat-kolkata.html"
+        }
+      ],
+      "due_dates": []
+    },
     {
       "date": "2026-12-20",
       "summary": "Aaj Income Tax aur GST pe kuch naye tribunal rulings aaye hain. Koi major compliance due nahi hai agle 10 din mein.",
@@ -3197,40 +3231,6 @@
           "what": "LLP Form 8 filing due date for FY 2025-26"
         }
       ]
-    },
-    {
-      "date": "2026-10-22",
-      "summary": "Kuch naye GST ITC proposals discuss ho rahe hain aur Income Tax mein 80P deduction par 3 alag ITAT rulings aa chuki hain. Sab kuch abhi trade source ke basis par hai, official notification ka intezar hai.",
-      "items": [
-        {
-          "category": "GST",
-          "headline": "RCM self-invoice ab e-invoice system mein possible",
-          "detail": "GSTN ne reverse charge mechanism (RCM) ke liye self-invoice e-invoice system mein add kar diya hai, lekin yeh abhi sirf ek facility hai, mandatory nahi. Iska use karna hai ya nahi, yeh abhi business par chhoda gaya hai.",
-          "cga_view": "Filhal is feature ko test karke dekhein, lekin abhi apne RCM invoice compliance process ko badalna zaroori nahi hai. Official notification ka intezar karein.",
-          "source_type": "trade",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/goods-and-service-tax/reverse-charge-invoices-enter-invoice-system-capability-not-obligation.html"
-        },
-        {
-          "category": "GST",
-          "headline": "Health/life insurance ITC par GST Council ne proposal discuss kiya",
-          "detail": "Trade reports ke hisaab se, GST Council group health/life insurance ki ITC eligibility relax karne ka proposal discuss kar raha hai (Section 17(5)). Abhi official notification nahi aayi hai.",
-          "cga_view": "Agar aap employees ke liye group health/life insurance dete hain, toh possible ITC benefit ke liye latest government notification ka intezar karein. Filhal koi process ya accounting change mat karein.",
-          "source_type": "trade",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/goods-and-service-tax/57th-gst-council-health-life-insurance-itc-section-17-5-eligibility-practical-impact.html"
-        },
-        {
-          "category": "Income Tax",
-          "headline": "Section 80P deduction: CPC ko belated ITR par disallow ka adhikar nahi",
-          "detail": "Teen ITAT benches (Rajkot, Lucknow, Mumbai) ne alag-alag orders mein bola ki AY 2019-20 ya April 2021 se pehle ki belated ITRs par Section 80P ka deduction CPC adjustment se disallow nahi kiya ja sakta. Sab judgments abhi specific facts par hain.",
-          "cga_view": "Agar aap cooperative society hain aur CPC ne 80P deduction reject kiya hai belated ITR par, toh apni details legal advisor ke saath verify karein – appeal ka scope ho sakta hai. Sabhi cases specific facts dependent hain.",
-          "source_type": "trade",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/income-tax/section-80p-deduction-cannot-denied-cpc-adjustment-belated-itr-itat-rajkot.html"
-        }
-      ],
-      "due_dates": []
     }
   ]
 }
