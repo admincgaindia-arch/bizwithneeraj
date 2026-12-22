@@ -1,6 +1,59 @@
 {
-  "last_updated": "2026-12-21T02:00:24.040Z",
+  "last_updated": "2026-12-22T02:00:22.581Z",
   "days": [
+    {
+      "date": "2026-12-22",
+      "cases": [
+        {
+          "law": "Income Tax",
+          "court": "ITAT Bangalore",
+          "case_name": "Breaking Bread One Vs ACIT (ITAT Bangalore)",
+          "appeal_number": "",
+          "judgment_date": "",
+          "assessment_year": "2018-19",
+          "section": "",
+          "facts": "Yeh case ek food business ka tha, jisme CIT(A) ne department ke officer ki taraf se diya gaya remand report, jo assessee ke favour mein tha, bina kisi ulte evidence ke reject kar diya.",
+          "issue": "Kya CIT(A) bina koi naya saboot diye department ke officer ki favourable report ko ignore kar sakta hai?",
+          "held": "ITAT ne bola ki agar department ke remand report mein assessee ke paksh mein baat hai, toh CIT(A) bina new evidence ke usko nazarandaaz nahi kar sakta. Bas apne mann se reject nahi kar sakte.",
+          "outcome": "Assessee",
+          "takeaway": "Agar remand report aapke hak mein hai, toh CIT(A) usko bina kisi new evidence ke reject nahi kar sakta. Hamesha remand report ki copy sambhal ke rakho hearing tak.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/income-tax/cit-cannot-reject-favourable-remand-report-without-contrary-evidence-itat-bangalore.html"
+        },
+        {
+          "law": "Income Tax",
+          "court": "ITAT Bangalore",
+          "case_name": "Viskan Aviation Private Limited Vs DCIT (ITAT Bangalore)",
+          "appeal_number": "",
+          "judgment_date": "",
+          "assessment_year": "2017-2018",
+          "section": "",
+          "facts": "Viskan Aviation ka case PF/ESI ki late payment ko lekar tha. Department ne Section 143(1) mein disallowance kar di, pehle Checkmate Supreme Court judgment se pehle.",
+          "issue": "Kya PF/ESI ki late payment pe turant Section 143(1) mein disallowance ho sakti hai jab Supreme Court ka clear decision nahi aaya tha?",
+          "held": "ITAT ne bola ki jab tak Supreme Court ka Checkmate wala decision nahi aaya tha, tab tak yeh issue debatable tha. Isliye Section 143(1) mein disallowance sahi nahi thi.",
+          "outcome": "Assessee",
+          "takeaway": "Agar aapka case Checkmate judgement se pehle ka hai toh PF/ESI ki late payment pe turant disallowance nahi ho sakti thi. Apna assessment year check karo.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/income-tax/no-pf-esi-disallowance-143-1-debatable-issue-checkmate-ruling-itat-bangalore.html"
+        },
+        {
+          "law": "Income Tax",
+          "court": "ITAT Bangalore",
+          "case_name": "Davalasaheb Hunashimarad Vs ACIT (ITAT Bangalore)",
+          "appeal_number": "",
+          "judgment_date": "",
+          "assessment_year": "",
+          "section": "",
+          "facts": "Assessee ke against PF/ESI late payment ke liye Section 143(1) mein disallowance ho gayi thi. Baad mein Supreme Court ka Checkmate ruling aa gaya.",
+          "issue": "Kya baad mein Supreme Court judgement aane se pehle ke debatable PF/ESI cases validate ho jaate hain Section 143(1) disallowance ke liye?",
+          "held": "ITAT ne bola ki baad mein Supreme Court ka decision aane se pehle ke debatable issues Section 143(1) mein disallow karne layak nahi ban jaate. Past cases par Checkmate ka turant effect nahi lagta.",
+          "outcome": "Assessee",
+          "takeaway": "Agar aapka PF/ESI ka case pehle ka hai, toh Supreme Court ka baad wala judgement wapas pichle assessment years pe sidha apply nahi hota. Apni order ki date dekho phir decide karo.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/income-tax/subsequent-sc-ruling-cannot-validate-debatable-pf-esi-disallowance-143-1-itat-bangalore.html"
+        }
+      ]
+    },
     {
       "date": "2026-12-21",
       "cases": [
@@ -4408,107 +4461,6 @@
           "held": "High Court ne order ko radd kar diya, kyunki DIN (Document Identification Number) nahi tha. Bola, DIN ki requirement mandatory hai.",
           "outcome": "Assessee",
           "takeaway": "Har GST order par DIN honi chaiye. Agar nahi hai to turant legal action sochiye; order cancel ho sakta hai.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/goods-and-service-tax/gst-assessment-order-without-din-set-andhra-pradesh-high-court.html"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-07",
-      "cases": [
-        {
-          "law": "Income Tax",
-          "court": "ITAT Indore",
-          "case_name": "DCIT Vs Prakash Chandra (ITAT Indore)",
-          "appeal_number": "",
-          "judgment_date": "",
-          "assessment_year": "2017-18",
-          "section": "Section 68 (unexplained cash credits)",
-          "facts": "Prakash Chandra ka case tha. Business ke cash sales books mein record ho chuki thi. Department ne fir bhi 10 lakh ka gift Section 68 ke tahat dubara income maan liya.",
-          "issue": "Kya already books mein dikhaye gaye cash sales dobara Section 68 mein add ho sakte hain?",
-          "held": "ITAT ne bola, agar cash sales pehle hi books mein record hain to Section 68 se dobara tax nahi kar sakte. 10 lakh ka gift ka hisaab sahi se verify karne ke liye matter wapas Assessing Officer ko bhej diya.",
-          "outcome": "Assessee",
-          "takeaway": "Agar cash sales seedhe books mein dikhai ho to officer dobara Section 68 se tax nahi laga sakta. Par gift ya loan ke case mein proof dena zaroori hai.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/income-tax/cash-sales-recorded-books-cannot-taxed-section-68-itat-indore-remands-rs-10-lakh-gift.html"
-        },
-        {
-          "law": "Income Tax",
-          "court": "ITAT Chandigarh",
-          "case_name": "ISGEC Heavy Engineering Limited Vs ITO (ITAT Chandigarh)",
-          "appeal_number": "",
-          "judgment_date": "",
-          "assessment_year": "2014-15",
-          "section": "Section 271(1)(c) (penalty for concealment) aur Section 14A (expenditure on exempt income)",
-          "facts": "ISGEC Heavy Engineering Limited par Section 14A ki estimation basis par expenditure disallow hone par penalty lagayi gayi thi. Company ne argue ki penalty nahi banti.",
-          "issue": "Estimated Section 14A disallowance pe penalty lagana sahi hai ya nahi?",
-          "held": "ITAT ne kaha ke jab disallowance sirf estimate pe ho, to Section 271(1)(c) ki penalty nahi lagayi ja sakti. Penalty ko hata diya.",
-          "outcome": "Assessee",
-          "takeaway": "Agar aapka Section 14A ka disallowance sirf estimate pe hai, to us basis pe penalty nahi lagni chahiye. Department agar lagata hai to appeal kijiye.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/income-tax/penalty-section-271-1-deleted-estimated-section-14a-disallowance-itat-chandigarh.html"
-        },
-        {
-          "law": "Income Tax",
-          "court": "ITAT Ahmedabad",
-          "case_name": "DCIT Vs Zen Matrix Private Limited (ITAT Ahmedabad)",
-          "appeal_number": "",
-          "judgment_date": "",
-          "assessment_year": "2016-17",
-          "section": "",
-          "facts": "Zen Matrix Pvt Ltd ka case tha. Department ne fixed assets pe deemed rent maana aur stock-in-trade pe bhi addition kari.",
-          "issue": "Kya fixed assets pe deemed rent lagana theek hai aur stock-in-trade ka addition valid hai?",
-          "held": "ITAT ne bola, fixed assets pe deemed rent lag sakta hai. Lekin, stock-in-trade pe addition galat tha, wo hata di gayi.",
-          "outcome": "Assessee, Mixed",
-          "takeaway": "Fixed assets agar vacant hai to deemed rent add ho sakta hai, lekin stock-in-trade pe addition ke liye sahi basis dikhana padega.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/income-tax/itat-ahmedabad-upholds-deemed-rent-fixed-assets-deletes-stock-trade-addition.html"
-        },
-        {
-          "law": "Income Tax",
-          "court": "ITAT Agra",
-          "case_name": "Pooja Agarwal Vs ITO (ITAT Agra)",
-          "appeal_number": "",
-          "judgment_date": "",
-          "assessment_year": "2018-19",
-          "section": "Section 69A (unexplained money)",
-          "facts": "Pooja Agarwal ka case tha. Uske khilaf Rs. 3.70 crore ki addition section 69A ke tahat ki gayi thi cash handling ke basis par.",
-          "issue": "Kya cash handler ke khilaf section 69A ki addition sahi thi?",
-          "held": "ITAT ne addition hata di. Lagta hai court ko justification theek nahi laga.",
-          "outcome": "Assessee",
-          "takeaway": "Cash ke source ka proof sahi hai to section 69A ki addition delete ho sakti hai. Jab bhi cash transaction ho, sari entry aur receipts sambhal kar rakho.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/income-tax/agra-itat-deletes-rs-3-70-crore-section-69a-addition-cash-handler.html"
-        },
-        {
-          "law": "Income Tax",
-          "court": "ITAT Pune",
-          "case_name": "Rajlaxmi Petrochem Pvt. Ltd. Vs ITO (ITAT Pune)",
-          "appeal_number": "",
-          "judgment_date": "",
-          "assessment_year": "2011-12",
-          "section": "",
-          "facts": "Rajlaxmi Petrochem Pvt. Ltd. ka case hai. Department ne pehle reassessment kiya, fir Section 263 ke tahat order revise kiya. Par jo pehle reopening ke reasons the, wo fail ho gaye.",
-          "issue": "Agar asli reopening ke reasons fail ho jayein to reassessment aur revision survive karte hain ya nahi?",
-          "held": "ITAT ne reassessment aur Section 263 dono orders ko radd kar diya kyunki original reopening ground hi fail ho gaya tha.",
-          "outcome": "Assessee",
-          "takeaway": "Agar aapki reassessment sirf galat ya fail reason par hai to usko challenge karo. Department har case mein dobaara revision nahi kar sakta.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/income-tax/itat-pune-quashes-reassessment-section-263-revision-original-reopening-grounds-fail.html"
-        },
-        {
-          "law": "GST",
-          "court": "Andhra Pradesh High Court",
-          "case_name": "Venkateswara Agencies Vs Assistant Commissioner (ST) & Others (Andhra Pradesh High Court)",
-          "appeal_number": "",
-          "judgment_date": "",
-          "assessment_year": "",
-          "section": "",
-          "facts": "Venkateswara Agencies ka GST assessment order tha. Uspe DIN (Document Identification Number) nahi tha. Department ne order pass kar diya bina DIN ke.",
-          "issue": "Kya bina DIN ke GST assessment order valid hai?",
-          "held": "High Court ne GST order bina DIN ke radd kar diya. DIN ka hona mandatory hai.",
-          "outcome": "Assessee",
-          "takeaway": "Agar aapke GST order pe DIN nahi hai to turant usko challenge karo. DIN compulsory hai, bina uske order nahi chal sakta.",
           "source_name": "taxguru.in",
           "source_url": "https://taxguru.in/goods-and-service-tax/gst-assessment-order-without-din-set-andhra-pradesh-high-court.html"
         }
