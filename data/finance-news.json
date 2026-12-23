@@ -1,6 +1,59 @@
 {
-  "last_updated": "2026-12-22T02:15:28.337Z",
+  "last_updated": "2026-12-23T02:15:28.725Z",
   "days": [
+    {
+      "date": "2026-12-23",
+      "items": [
+        {
+          "cat": "RBI Policy",
+          "authority": "Reserve Bank of India",
+          "ref": "RBI/DOR/2026-27/349 DOR.GOV.REC.No.293/18.10.006/2026-27",
+          "headline": "RBI strengthens rules for Asset Reconstruction Companies",
+          "effective": "",
+          "what": "RBI ne Asset Reconstruction Companies ke liye compliance aur internal audit function par naye directions diye hain. Inse ARC ki sarkari nigraani aur governance framework aur majboot banegi.",
+          "who": "Sabhi Asset Reconstruction Companies (ARCs) par lagu hoga.",
+          "action": "Agar aap ARC mein kaam karte hain ya uske client hain, to naye internal audit aur compliance rule samajh lein. Company ki policy update cheen. Koi compliance officer se bhi pooch lein.",
+          "source_name": "rbi.org.in",
+          "source_url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13805&Mode=0"
+        },
+        {
+          "cat": "RBI Policy",
+          "authority": "Reserve Bank of India",
+          "ref": "",
+          "headline": "NBFCs ke liye naya compliance, risk aur audit framework",
+          "effective": "01-04-2027",
+          "what": "RBI ne NBFCs ki governance ke norms badle hain. Ab compliance, risk management, aur internal audit par nayi requirements hongi. Nai guidelines control function heads ki appointment par bhi hain.",
+          "who": "Ye sabhi Non-Banking Financial Companies (NBFCs) par lagu hoga.",
+          "action": "NBFCs apne internal compliance, risk aur audit processes revise karen. Naye appointment aur guidelines ki details padhein. Compliance officer se pooch lein.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/rbi/rbi-nbfc-governance-amendment-directions-2026-revised-risk-compliance-internal-audit-framework.html"
+        },
+        {
+          "cat": "RBI Policy",
+          "authority": "Reserve Bank of India",
+          "ref": "",
+          "headline": "Credit Information Companies ke liye naye compliance aur audit rules",
+          "effective": "01-07-2027",
+          "what": "RBI ne Credit Information Companies ke liye independent compliance aur risk-based internal audit ka naya framework lagu kiya hai.",
+          "who": "Sabhi Credit Information Companies par yeh rules lagu honge.",
+          "action": "Credit Information Companies compliance function aur internal audit system ko nayi guidelines ke mutabik set karein. Implementation ki tayyari abhi se shuru karein.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/rbi/rbi-strengthens-compliance-internal-audit-framework-credit-information-companies.html"
+        },
+        {
+          "cat": "RBI Policy",
+          "authority": "Reserve Bank of India",
+          "ref": "",
+          "headline": "RBI ne repo rate badhakar 6% kiya",
+          "effective": "",
+          "what": "RBI ne repo rate 50 basis point badhakar 6% kar diya hai. Isse loan ki cost aur EMIs dono par asar padega.",
+          "who": "Sabhi banks, NBFCs aur loan lene wale vyakti ya businesses par asar hoga.",
+          "action": "Agar aapka floating rate loan hai to bank se nayi EMI pooch lein. Loan planning fir se karein kyunki rate badh gaye hain.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/rbi/rbi-raises-repo-rate-6-percent-december-2026-mpc-meeting.html"
+        }
+      ]
+    },
     {
       "date": "2026-12-22",
       "items": [
@@ -2930,95 +2983,6 @@
           "action": "Agar aap listed company mein stakeholder hain ya IPO ki planning kar rahe hain to nayi MPS requirements check karein. Compliance timeline check zaroor karein.",
           "source_name": "taxguru.in",
           "source_url": "https://taxguru.in/sebi/revised-minimum-public-shareholding-requirements-securities-contracts-regulation-amendment-rules-2026.html"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-08",
-      "items": [
-        {
-          "cat": "RBI Policy",
-          "authority": "Punjab National Bank",
-          "ref": "",
-          "headline": "PNB foreign outward remittance: KYC, charges, TCS guide",
-          "effective": "",
-          "what": "Punjab National Bank ke outward remittance service mein KYC, limit, exchange rate cost, GST, TCS aur complain process cover hua hai. Saara detail review hua hai ki LRS ke under paisa bahar bhejne par kya-kya dhyaan dena hai.",
-          "who": "India ke resident individuals jo PNB se foreign remittance bhejna chahte hain, khas taur par LRS ke under.",
-          "action": "Agar PNB ke through paise bahar bhejne ka plan hai to apna KYC status, limit aur charges detail check karo. TCS aur complaint process bhi samjho.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/finance/punjab-national-bank-foreign-outward-remittance-pnb-lrs-kyc-charges-tcs-grievances.html"
-        },
-        {
-          "cat": "RBI Policy",
-          "authority": "YES Bank",
-          "ref": "",
-          "headline": "YES Bank callable FD: New rates effective from 2 June 2026",
-          "effective": "2 June 2026",
-          "what": "YES Bank ne resident callable fixed deposit rates update kiye hain, jo 2 June 2026 se lagu hain. Ismein premature closure, TDS aur DICGC safety cover details bhi included hain.",
-          "who": "Individual depositors jinka FD amount ₹3 crore se kam hai YES Bank mein.",
-          "action": "Agar YES Bank mein naya FD khol rahe ho ya renew kar rahe ho, to new rates aur premature closure rules dekh lo. Tax aur insurance coverage bhi verify karo.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/finance/bank-resident-callable-fixed-deposit-rates-2-june-2026-premature-closure-tax-dicgc.html"
-        },
-        {
-          "cat": "SEBI",
-          "authority": "SEBI",
-          "ref": "",
-          "headline": "Hunger Pangs Limited ne DRHP file kiya, IPO taiyari start",
-          "effective": "",
-          "what": "Hunger Pangs Limited ne apna Draft Red Herring Prospectus (DRHP) 21 October 2026 ko file kiya hai. Ismein company ka financial check aur risk disclosure hua hai, lekin IPO ke terms abhi final nahi hain.",
-          "who": "Wo investisseurs ya businesses jo Hunger Pangs Limited IPO mein interest rakhte hain.",
-          "action": "Agar IPO mein invest karne ka plan hai, to DRHP ache se padh kar financials aur risks samjho. Issue terms aane ka intezaar karo, filhaal koi decision na lo.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/finance/ipo/hunger-pangs-limited-drhp-filing-status-financial-checks-ipo-risks.html"
-        },
-        {
-          "cat": "RBI Policy",
-          "authority": "RBL Bank",
-          "ref": "",
-          "headline": "RBL Bank callable FD: 1 October 2026 se naye rates lagu",
-          "effective": "1 October 2026",
-          "what": "RBL Bank ne callable FD 18 se 60 mahine tak ke liye naye rates announce kiye hain. Alag age group ke liye alag rates hain. Saath mein premature closure aur DICGC coverage details di gayi hain.",
-          "who": "RBL Bank ke depositors jo 18 mahine se 60 mahine ki callable FD rakhte hain ya open karna chahte hain.",
-          "action": "Agar RBL Bank mein FD lena hai ya renew karna hai to naye rates aur closure terms dekh lo. Senior citizens apna rate cross-check karein.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/finance/rbl-bank-18-month-60-month-callable-fixed-deposit-rates-premature-closure-tax-dicgc.html"
-        },
-        {
-          "cat": "SEBI",
-          "authority": "SEBI",
-          "ref": "",
-          "headline": "SEBI accredited investor rules: manager verification, 3 saal validity",
-          "effective": "",
-          "what": "SEBI ne naye accredited investor rules notify kiye hain jisme verification ab manager-led ho sakti hai. Accreditation 3 saal tak valid rahegi. Eligibility aur record keeping rules update huye hain.",
-          "who": "Jo log ya entities accredited investor status pane ya renew karna chahte hain, fund managers aur wealth managers.",
-          "action": "Eligible investors ko apne manager se verification process puchhna chahiye. Naye documents aur validity samjho, records properly rakhna.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/sebi/sebi-accredited-investor-framework-2026-manager-led-verification-year-validity-record-controls.html"
-        },
-        {
-          "cat": "RBI Policy",
-          "authority": "Reserve Bank of India",
-          "ref": "RBI/DPSS/2026-27/475 CO.DPSS.CSD.No.S825/01-01-078/2026-2027",
-          "headline": "RBI Master Directions: PSOs ke liye cyber aur payment security",
-          "effective": "",
-          "what": "RBI ne non-bank Payment System Operators ke liye cyber resilience aur digital payment security ki Master Directions notify ki hain. Saare existing aur naye security rules ko consolidate kiya gaya hai.",
-          "who": "Non-bank payment system operators jinhe RBI ne authorize kiya hai, jaise fintech, payment gateways, wallets.",
-          "action": "PSO apni IT aur payment security policy Master Directions ke according update karein. Management ko naye compliance points par kaam karna hai.",
-          "source_name": "rbi.org.in",
-          "source_url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13751&Mode=0"
-        },
-        {
-          "cat": "RBI Policy",
-          "authority": "Sharekhan Limited",
-          "ref": "",
-          "headline": "Sharekhan currency derivatives: Registration, charges, eligibility guide",
-          "effective": "",
-          "what": "Sharekhan ka currency derivatives service ka profile diya gaya hai. Registration, eligibility, KYC, charges aur settlement ke process cover hain. Resident users ke liye guide bhi di hai.",
-          "who": "Individuals ya businesses jo Sharekhan par currency derivatives trade karna chahte hain.",
-          "action": "Agar trading ka plan hai to registration aur KYC process check karo. Charges aur settlement rules bhi samjho.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/finance/mirae-asset-sharekhan-currency-derivatives-registration-services-charges-resident-user-guide.html"
         }
       ]
     }
