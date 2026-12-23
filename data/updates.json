@@ -1,6 +1,49 @@
 {
-  "last_updated": "2026-12-22T01:30:58.434Z",
+  "last_updated": "2026-12-23T01:30:59.014Z",
   "digests": [
+    {
+      "date": "2026-12-23",
+      "summary": "Aaj mostly ITAT ki rulings update hui hain, GST par bhi ek latest trade update hai. Official notification ka wait abhi bhi chal raha hai.",
+      "items": [
+        {
+          "category": "Income Tax",
+          "headline": "Tax Audit Report: Details Must Be True & Correct",
+          "detail": "ITAT Allahabad ne bola hai tax audit report mein particulars 'true and correct' certify karne chahiye, 'true and fair' bolna kaafi nahi hai. Auditors aur companies dono ke liye strictness badh gayi hai.",
+          "cga_view": "Is saal audit report banate waqt auditor se 'correct' wording ensure karwa lo, warna assessment time par dikkat ho sakti hai.",
+          "source_type": "trade",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/income-tax/tax-audit-report-certify-particulars-true-correct-not-true-fair-itat-allahabad.html"
+        },
+        {
+          "category": "GST",
+          "headline": "GST Credit on Buildings: Safari Retreats & 2025 Amendment",
+          "detail": "GST ITC on buildings par abhi kaafi confusion hai, kyunki Finance Act 2025 ne section 17(5)(d) retrospectively badla hai. Safari Retreats aur kuch naye GSTAT orders bhi issue hua hai, but abhi sirf trade reports aayi hain.",
+          "cga_view": "Agar aap building related GST credit claim kar rahe ho to apne consultant se latest position cross-check karo, kyunki abhi official clarification expected hai.",
+          "source_type": "trade",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/goods-and-service-tax/gst-credit-buildings-safari-retreats-finance-act-2025.html"
+        },
+        {
+          "category": "Income Tax",
+          "headline": "Old ITRs Filed Nahi Toh 69A Addition Impossible: ITAT",
+          "detail": "ITAT Ahmedabad ne bola hai ki sirf purane saalon ka ITR na file karne ki wajah se 69A addition (unexplained money) nahi kiya ja sakta. Har case facts pe depend karega.",
+          "cga_view": "Agar aapke upar 69A ke case ban rahe hain toh aap purane ITRs na hone ka ground use kar sakte ho, lekin proper documentation zaruri hai.",
+          "source_type": "trade",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/income-tax/non-filing-earlier-years-itr-cannot-justify-section-69a-addition-itat-ahmedabad.html"
+        },
+        {
+          "category": "Income Tax",
+          "headline": "Employee Ko TDS Credit Milega Chahe Employer Ne Default Kiya Ho",
+          "detail": "ITAT Delhi ne bola hai ki agar employer ne TDS deduct karke deposit nahi kiya, phir bhi employee ko credit milni chahiye.",
+          "cga_view": "Aap apne TDS credit claim ko confidently file karo, employer ne deposit kiya ya nahi, apna paperwork sahi rakho.",
+          "source_type": "trade",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/income-tax/employee-entitled-tds-credit-employers-default-itat-delhi.html"
+        }
+      ],
+      "due_dates": []
+    },
     {
       "date": "2026-12-22",
       "summary": "Aaj mostly trade press se GST aur Income Tax ki news ka update hai. Amendment Bills ke proposed changes par nazar rakhni chahiye, abhi official notification ka intezaar karein.",
@@ -3183,54 +3226,6 @@
         }
       ],
       "due_dates": []
-    },
-    {
-      "date": "2026-10-23",
-      "summary": "Aaj ki digest mein GST refunds aur exemption pe sarkari clarification, Income Tax penalty pe Delhi HC ka order aur LLP compliance ki due date hai. Abhi action lene wale points niche diye gaye hain.",
-      "items": [
-        {
-          "category": "GST",
-          "headline": "GST Refunds: Sarkari Clarifications After 57th Council Meet",
-          "detail": "Finance Ministry ne GST refund process pe major reforms bataye hain jaise fast acknowledgment, 90% automatic provisional refund, late payment pe interest, minimum Rs.1,000 refund limit aur naya ITC refund system. Yeh 57th GST Council ke baad announce hua hai.",
-          "cga_view": "Apne pending GST refund claims ka status check karo aur naye process ke hisaab se update raho. Interest ka benefit lene ke liye timely application file karo.",
-          "source_type": "trade",
-          "source_name": "taxscan.in",
-          "source_url": "https://www.taxscan.in/gst/important-gst-refund-clarifications-by-finance-ministry-following-57th-gst-council-meeting"
-        },
-        {
-          "category": "GST",
-          "headline": "Coffee Curing GST Exemption Only Cultivators Ko Milegi: FinMin",
-          "detail": "Finance Ministry ne clarify kiya hai ki coffee curing pe proposed GST exemption sirf cultivators ko milegi, roasting ya aur processing covered nahi hain.",
-          "cga_view": "Agar aap coffee curing service provider ho, to exemption sirf cultivator-related services pe lagegi, roasting ke bill alag maintain karo.",
-          "source_type": "trade",
-          "source_name": "taxscan.in",
-          "source_url": "https://www.taxscan.in/gst/gst-on-coffee-curing-finmin-clarifies-proposed-exemption-covers-services-to-cultivators-not-roasting"
-        },
-        {
-          "category": "Ruling",
-          "headline": "Section 270A IT Penalty Pending ITAT Appeal Par Nahi Lagegi: Delhi HC",
-          "detail": "Delhi High Court ne bola, jab tak ITAT me assessment appeal pending hai tab tak Section 270A ki penalty nahi lagayi jaa sakti. Section 275(1)(a) cite hua hai.",
-          "cga_view": "Agar aapki quantum appeal ITAT me hai aur penalty notice mila hai to AO ko Section 275 cite karke penalty ko abeyance me daalne ke liye likho.",
-          "source_type": "trade",
-          "source_name": "taxscan.in",
-          "source_url": "https://www.taxscan.in/income-tax/section-270a-income-tax-penalty-cannot-be-passed-while-quantum-appeal-is-pending-before-itat-delhi-hc-read-order"
-        },
-        {
-          "category": "MCA / ROC",
-          "headline": "LLP Form 8 Filing ki Due Date 30 Oct 2026 Hai",
-          "detail": "LLP Form 8 ki last date 30 October 2026 hai for FY 2025-26. Time pe na file ki to late fees aur penalty lag sakti hai. Requirements aur procedure MCA portal pe hai.",
-          "cga_view": "Aapke LLP ka Form 8 abhi tak file nahi hua hai to turant prepare karwa lo, warna heavy late fees lagegi.",
-          "source_type": "trade",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/corporate-law/llp-form-8-filing-due-date-30-october-2026-requirements-procedure-penalties.html"
-        }
-      ],
-      "due_dates": [
-        {
-          "date": "2026-10-30",
-          "what": "LLP Form 8 filing due date for FY 2025-26"
-        }
-      ]
     }
   ]
 }
