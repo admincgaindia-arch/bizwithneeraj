@@ -1,6 +1,91 @@
 {
-  "last_updated": "2026-12-23T02:00:22.544Z",
+  "last_updated": "2026-12-24T02:00:20.773Z",
   "days": [
+    {
+      "date": "2026-12-24",
+      "cases": [
+        {
+          "law": "Income Tax",
+          "court": "ITAT Pune",
+          "case_name": "Krushi Sarthi Shikshan Prasarak Mandal Vs CIT (Exemptions) (ITAT Pune)",
+          "appeal_number": "",
+          "judgment_date": "",
+          "assessment_year": "",
+          "section": "Section 12AB",
+          "facts": "Ek trust ne Section 12AB ki registration ke liye galat application code se apply kiya tha. Department ne galat code dekh kar registration reject kar di.",
+          "issue": "Kya sirf galat application code ki wajah se Section 12AB registration reject ho sakti hai?",
+          "held": "ITAT ne decide kiya ki sirf code galat hone se registration reject nahi ho sakti. Ye technical galti thi, isliye matter ko wapas bhej diya.",
+          "outcome": "Assessee",
+          "takeaway": "Agar trust ya society ne galti se application code galat daal diya, to turant sahi karwa lein. Sirf is wajah se registration reject nahi honi chahiye.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/income-tax/section-12ab-registration-rejection-for-wrong-application-code-set-aside-itat-pune.html"
+        },
+        {
+          "law": "Income Tax",
+          "court": "ITAT Chennai",
+          "case_name": "JCIT (OSD) Vs Motherland Textile India Private Limited (ITAT Chennai)",
+          "appeal_number": "",
+          "judgment_date": "",
+          "assessment_year": "2019-20",
+          "section": "",
+          "facts": "Motherland Textile India ka case tha. CIT(A) ne kuch mudde department ko wapas bhej diye the. Department ne phir se ITAT mein appeal ki thi, par tax effect kam tha.",
+          "issue": "Kya low tax effect ki wajah se department ki appeal sunni chahiye thi?",
+          "held": "ITAT ne kaha jab tax effect kam hai to CBDT ke guidelines follow karte hue appeal nahi sunenge. Isliye revenue ki appeal dismiss kar di.",
+          "outcome": "Assessee",
+          "takeaway": "Agar department low tax effect ke case mein appeal kare, to CBDT ki threshold yaad rakhna. Appeal reject ho sakti hai.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/income-tax/revenue-appeal-against-cita-remand-dismissed-for-low-tax-effect-itat-chennai.html"
+        },
+        {
+          "law": "Income Tax",
+          "court": "ITAT Delhi",
+          "case_name": "Avaada Clean Project Private Limited Vs DCIT (ITAT Delhi)",
+          "appeal_number": "",
+          "judgment_date": "",
+          "assessment_year": "2021-22",
+          "section": "Section 40(a)(ia)",
+          "facts": "Company ne kuch expenses pehle disallow kiye the kyunki TDS nahi kata tha. Baad mein vo reversal kar diya.",
+          "issue": "Kya pehle se disallowed expense ko dubaara tax kiya ja sakta hai jab uska reversal ho?",
+          "held": "ITAT ne bola ki jab pehle hi expense disallow hua hai aur reversal ho gaya to dobara tax nahi lagaya ja sakta.",
+          "outcome": "Assessee",
+          "takeaway": "Jo bhi expense Section 40(a)(ia) (TDS related disallowance) mein pehle hi tax ho chuka hai, use wapas reversal pe dobara tax mat maan lo.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/income-tax/reversal-expenses-disallowed-40-ia-cannot-taxed-itat-delhi.html"
+        },
+        {
+          "law": "Other",
+          "court": "GSTAT Prayagraj",
+          "case_name": "Rajesh Kumar Vs Lallooji & Sons (GSTAT Prayagraj)",
+          "appeal_number": "",
+          "judgment_date": "",
+          "assessment_year": "",
+          "section": "",
+          "facts": "Rajesh Kumar ko Rs.26.19 crore ka GST demand diya gaya tha Kumbh ke sanitation service par. Department ne bada demand order pass kiya tha.",
+          "issue": "Kya sanitation service par itna bada GST demand sahi tha?",
+          "held": "GSTAT ne poora GST demand radd kar diya. Reason ye tha ki service ki actual nature ko dhyaan se nahi dekha gaya.",
+          "outcome": "Assessee",
+          "takeaway": "Sanitation ya similar public services pe agar aapko heavy GST demand aaye, to uski nature aur real transaction pe pura focus karein. Sahi details rakhein.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/goods-and-service-tax/gst-demand-of-rs-26-19-crore-on-kumbh-sanitation-services-quashed-gstat-prayagraj.html"
+        },
+        {
+          "law": "Other",
+          "court": "GSTAT Dehradun",
+          "case_name": "Krishnakant Pandey Vs Kuldeep Butola (GSTAT Dehradun)",
+          "appeal_number": "",
+          "judgment_date": "",
+          "assessment_year": "",
+          "section": "",
+          "facts": "Assessee ko ek advance ruling GST mein mil gayi thi. CBIC ne baad mein circular nikala jo advance ruling se alag tha.",
+          "issue": "Kya baad ki CBIC circular se advance ruling khatam ho jaati hai?",
+          "held": "GSTAT ne kaha ki advance ruling binding hai; baad ka CBIC circular usko overrule nahi kar sakta.",
+          "outcome": "Assessee",
+          "takeaway": "Agar GST mein advance ruling mil chuki hai, to CBIC ki naye circulars ko turant implement mat karo. Pehle check karo ki kya purani ruling pe abhi bhi binding hai.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/goods-and-service-tax/binding-gst-advance-ruling-cannot-overridden-subsequent-cbic-circular-gstat-dehradun.html"
+        }
+      ]
+    },
     {
       "date": "2026-12-23",
       "cases": [
@@ -4394,91 +4479,6 @@
           "takeaway": "Educational trust agar eligible criteria pura karta ho to section 10(23C)(iiiab) ka benefit mil sakta hai, chahe department object kare.",
           "source_name": "taxguru.in",
           "source_url": "https://taxguru.in/income-tax/supreme-court-upholds-section-10-23c-iiiab-relief-deccan-education-society.html"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-09",
-      "cases": [
-        {
-          "law": "Income Tax",
-          "court": "Supreme Court of India",
-          "case_name": "CIT Vs Deccan Education Society (Supreme Court of India)",
-          "appeal_number": "",
-          "judgment_date": "",
-          "assessment_year": "",
-          "section": "Section 10(23C)(iiiab) – ye Government funded educational institutions ke income ko tax free karta hai.",
-          "facts": "Deccan Education Society ek educational trust hai. Inhone apne educational activities par income tax exemption mangi. Dept ne is par objection kiya tha.",
-          "issue": "Kya Deccan Education Society ko Section 10(23C)(iiiab) waali tax chhoot mil sakti hai?",
-          "held": "Supreme Court ne kaha – agar ek society government grant se chalti hai, to uski educational income par tax nahi lagega, Section 10(23C)(iiiab) ke hesaab se.",
-          "outcome": "Assessee",
-          "takeaway": "Agar school ya college fully government grant par chalta hai, to income tax exemption mil sakti hai. Apne saare government grant papers ready rakho aur sahi section likho.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/income-tax/supreme-court-upholds-section-10-23c-iiiab-relief-deccan-education-society.html"
-        },
-        {
-          "law": "Income Tax",
-          "court": "ITAT Chennai",
-          "case_name": "SPI Technologies India Pvt. Ltd. Vs DCIT (ITAT Chennai)",
-          "appeal_number": "",
-          "judgment_date": "",
-          "assessment_year": "2012-13",
-          "section": "",
-          "facts": "SPI Technologies ek export company hai. US mein sales ke liye ₹8.81 crore ka commission diya. Dept ne bola ki bina TDS kaat ke payment hua hai, isliye expense disallow kar diya.",
-          "issue": "Kya foreign commission par bina TDS kaate expense allowed hai?",
-          "held": "ITAT ne kaha – ye commission business ke bahar, foreign agent ko diya gaya hai, aur TDS ki requirement nahi thi. Dept ka disallowance hata diya.",
-          "outcome": "Assessee",
-          "takeaway": "Agar aap foreign agent ko India ke bahar commission dete ho, toh har case mein TDS zaruri nahi. Agreement aur work location ka dhyan rakho.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/income-tax/rs-8-81-crore-sales-commission-allowed-without-tds-itat-deletes-disallowance.html"
-        },
-        {
-          "law": "Income Tax",
-          "court": "ITAT Jodhpur",
-          "case_name": "Kushal Jain Vs DCIT (ITAT Jodhpur)",
-          "appeal_number": "",
-          "judgment_date": "",
-          "assessment_year": "2018-19",
-          "section": "",
-          "facts": "Kushal Jain ki salary par dept ne ₹25,000 ka ekstra taxable income add kiya. Par employer ne pehle hi settlement kar di thi.",
-          "issue": "Kya income pehle hi employer settlement mein cover ho to dobara tax ho sakti hai?",
-          "held": "ITAT ne yeh addition hata di. Bola, jab employer ne already settlement de diya hai to dobara tax nahi lag sakta.",
-          "outcome": "Assessee",
-          "takeaway": "Agar employer settlement ya payment letter hai, woh audit ya assessment ke time dikha do. Duplicate addition nahi hone dena.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/income-tax/rs-25-000-addition-deleted-income-covered-employers-settlement-itat-jodhpur.html"
-        },
-        {
-          "law": "Income Tax",
-          "court": "ITAT Raipur",
-          "case_name": "Leela Devi Jain Vs ITO (ITAT Raipur)",
-          "appeal_number": "",
-          "judgment_date": "",
-          "assessment_year": "2015-16",
-          "section": "Section 151 – income tax reassessment start karne ki approver authority.",
-          "facts": "Leela Devi Jain ka case dubara khola (reassessment). Lekin approval galat authority se li gayi thi jo section 151 mein allowed nahi hai.",
-          "issue": "Kya reassessment approval sahi officer ne nahi diya to puri karwahi valid hai ya nahi?",
-          "held": "ITAT ne reassessment wapas kar di. Bola, galat authority ki approval pe action nahi chal sakta.",
-          "outcome": "Assessee",
-          "takeaway": "Aapko reassessment notice mile toh approval officer ka naam zarur check karo. Galat officer hai toh challenge kar do.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/income-tax/reassessment-quashed-section-151-approval-wrong-authority-itat-raipur.html"
-        },
-        {
-          "law": "Companies Act",
-          "court": "Supreme Court of India",
-          "case_name": "Income Tax Gazetted Officers Association (ITGOA) & Ors. Vs Union of India & Ors. (Supreme Court of India)",
-          "appeal_number": "",
-          "judgment_date": "",
-          "assessment_year": "",
-          "section": "",
-          "facts": "Income Tax Gazetted Officers Association ne apne salary aur policy ki problems government ke samne uthani chahi. Department ya sarkar sun nahi rahi thi.",
-          "issue": "Kya Association ko 8th Pay Commission ke saamne apni baat rakhne ka haq hai?",
-          "held": "Supreme Court ne bola ki Association apni complaint 8th Pay Commission ke saamne le ja sakti hai. Court ne yeh permission de di.",
-          "outcome": "",
-          "takeaway": "Agar aap kisi staff body, association ya union mein ho, toh government forums mein directly representation ki permission mil sakti hai, Supreme Court ki guidelines ke hesaab se.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/corporate-law/supreme-court-itgoa-pursue-grievance-8th-pay-commission.html"
         }
       ]
     }
