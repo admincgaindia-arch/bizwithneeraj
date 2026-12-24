@@ -1,6 +1,71 @@
 {
-  "last_updated": "2026-12-23T02:15:28.725Z",
+  "last_updated": "2026-12-24T02:15:27.871Z",
   "days": [
+    {
+      "date": "2026-12-24",
+      "items": [
+        {
+          "cat": "RBI Policy",
+          "authority": "Reserve Bank of India",
+          "ref": "DOR.GOV.REC.No.293/18.10.006/2026-27",
+          "headline": "RBI ne ARCs ke liye Compliance aur Audit Rules tight kiye",
+          "effective": "",
+          "what": "RBI ne Asset Reconstruction Companies (ARCs) ke liye compliance function aur internal audit ke naye niyam diye hain. Yeh governance ko majboot karne ke liye hai, taki ARCs ki working aur transparency sudhre.",
+          "who": "India ki sabhi Asset Reconstruction Companies (ARCs) par lagu hai.",
+          "action": "ARC management ko ab naye compliance aur internal audit rules ko samajhna aur lagu karna hoga. Apne audit aur compliance team se details check karen.",
+          "source_name": "rbi.org.in",
+          "source_url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13805&Mode=0"
+        },
+        {
+          "cat": "RBI Policy",
+          "authority": "Reserve Bank of India",
+          "ref": "",
+          "headline": "NBFC ke liye naye Risk, Compliance aur Audit rules, April 2027 se",
+          "effective": "April 1, 2027",
+          "what": "RBI ne NBFCs ke risk management, compliance, internal audit aur control function heads ki appointment ke norms ko revise kiya hai. Naye rules governance ko majboot karenge.",
+          "who": "Sabhi NBFCs (Non-Banking Financial Companies) ko ye norms follow karne honge.",
+          "action": "NBFCs ke compliance aur audit team ko naye niyam samajhkar April 2027 tak tayyari shuru karni hogi. Board ko naye governance framework ki update den.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/rbi/rbi-nbfc-governance-amendment-directions-2026-revised-risk-compliance-internal-audit-framework.html"
+        },
+        {
+          "cat": "Loan",
+          "authority": "Reserve Bank of India",
+          "ref": "",
+          "headline": "Credit Information Companies ke liye naya Compliance & Audit framework",
+          "effective": "July 1, 2027",
+          "what": "RBI ne Credit Information Companies ke liye independent compliance aur risk-based internal audit jaruri kiya hai. Governance framework ko sudharne ke liye yeh step liya gaya hai.",
+          "who": "Sari Credit Information Companies par yeh lagu hoga.",
+          "action": "Credit Information Companies ko apne compliance aur audit process July 2027 tak update kar lene honge. Compliance team se implementation plan banwayen.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/rbi/rbi-strengthens-compliance-internal-audit-framework-credit-information-companies.html"
+        },
+        {
+          "cat": "Loan",
+          "authority": "-",
+          "ref": "",
+          "headline": "Gold loan lena hai? Interest tax mein kaise gatega aur loan kitna milega",
+          "effective": "",
+          "what": "Aap gold loan par liye gaye interest ko tabhi tax deduct kar sakte hain jab loan ka use business ya ghar kharidne mein ho. Loan amount gold ki purity, weight, market price aur LTV (yaani total value ka kitna percent loan mil sakta hai) par depend karta hai.",
+          "who": "Jo bhi vyakti ya business gold loan lene ka soch raha hai.",
+          "action": "Agar gold loan ka paisa business ya ghar ke liye use kar rahe hain to interest ki deduction ka claim tax return mein karein. Loan lene se pehle gold ki purity aur bank ka LTV check karen.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/finance/gold-loan-interest-tax-deductible-loan-amount-calculated.html"
+        },
+        {
+          "cat": "Loan",
+          "authority": "-",
+          "ref": "",
+          "headline": "Loan Against Property EMI calculator se apni monthly payment compare karo",
+          "effective": "",
+          "what": "Loan against property lene se pehle EMI calculator se compare karo ki alag-alag tenure aur interest rate par kitna instalment banega. Isse aap apne budget ke liye sahi loan chun sakte hain.",
+          "who": "Sabhi log jo loan against property lene ka plan kar rahe hain.",
+          "action": "Loan lene se pehle online EMI calculator ka use karein. Interest rate, tenure aur monthly payment ka comparison banayen. Apne documents aur eligibility check karen.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/finance/loan-against-property-emi-calculator-smart-ways-monthly-instalment.html"
+        }
+      ]
+    },
     {
       "date": "2026-12-23",
       "items": [
@@ -2930,59 +2995,6 @@
           "action": "Agar IPO mein invest ka plan hai, to DRHP ka details study kar lein. Company ke financials aur risk factors dhyan se padhein.",
           "source_name": "taxguru.in",
           "source_url": "https://taxguru.in/finance/ipo/sitaram-denims-india-drhp-offer-structure-financials-objects-risks.html"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-09",
-      "items": [
-        {
-          "cat": "RBI Policy",
-          "authority": "Reserve Bank of India",
-          "ref": "",
-          "headline": "PNB foreign outward remittance ki services detail mein aayi.",
-          "effective": "",
-          "what": "Punjab National Bank ne resident outward-remittance service ki details di hai. Isme purpose, KYC ki zaroorat, limit, exchange rate ka cost, settlement process, GST aur TCS ka zikr hai.",
-          "who": "Woh individual ya business jo PNB se foreign outward remittance bhejna chahte hain.",
-          "action": "Agar aapko foreign remittance bhejna hai to PNB ki KYC requirements, charges, GST aur TCS check karein. Apne remittance purpose aur limit samajh lein.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/finance/punjab-national-bank-foreign-outward-remittance-pnb-lrs-kyc-charges-tcs-grievances.html"
-        },
-        {
-          "cat": "Loan",
-          "authority": "Reserve Bank of India",
-          "ref": "",
-          "headline": "RBI ne draft Priority Sector Lending Directions par comment maange.",
-          "effective": "",
-          "what": "RBI ne paanch alag-alag bank categories ke liye draft Priority Sector Lending Directions jari kiye hain. Ispar comments 26 November 2026 tak mangi gayi hain. Matlab, har bank ko kuch khas sector (kisan, MSME, etc.) ko loan dena compulsory hota hai, uski guideline hai.",
-          "who": "Saare banks aur stakeholders jinke liye priority sector lending applicable hai.",
-          "action": "Agar aap banking ya finance sector se hain to draft directions padhkar RBI ko apni suggestion ya comment bhej sakte hain.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/rbi/rbi-draft-priority-sector-lending-directions-2026-bank-categories.html"
-        },
-        {
-          "cat": "RBI Policy",
-          "authority": "Reserve Bank of India",
-          "ref": "RBI/DPSS/2026-27/475 CO.DPSS.CSD.No.S825/01-01-078/2026-2027",
-          "headline": "Non-bank Payment System Operators ke liye cyber security rules consolidate hue.",
-          "effective": "2024-07-30",
-          "what": "RBI ne saare purane digital payment security rules ko consolidate karke ek Master Directions jari kiye hain. Yeh non-bank payment system operators ke liye cyber security aur payment safety pe focus karta hai.",
-          "who": "Non-bank Payment System Operators, jaise wallet providers aur payment gateway companies.",
-          "action": "Aap agar PSO ya fintech operate karte hain to RBI ki nayi Master Directions ko padhkar compliance process ko update karein.",
-          "source_name": "rbi.org.in",
-          "source_url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13751&Mode=0"
-        },
-        {
-          "cat": "SEBI",
-          "authority": "SEBI",
-          "ref": "",
-          "headline": "Public shareholding wale rules 2026 ke liye revise hue.",
-          "effective": "",
-          "what": "Minimum public offer, IPO threshold aur 25% public shareholding ki timelines 2026 mein revise ki gayi hain. Kuch exemptions bhi hain, jaise IFSC ke cases mein.",
-          "who": "India ki listed companies, IPO lane wale promoters aur IFSC mein operate karne wale businesses.",
-          "action": "Agar aap listed company mein stakeholder hain ya IPO ki planning kar rahe hain to nayi MPS requirements check karein. Compliance timeline check zaroor karein.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/sebi/revised-minimum-public-shareholding-requirements-securities-contracts-regulation-amendment-rules-2026.html"
         }
       ]
     }
