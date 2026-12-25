@@ -1,6 +1,71 @@
 {
-  "last_updated": "2026-12-24T02:15:27.871Z",
+  "last_updated": "2026-12-25T02:15:27.715Z",
   "days": [
+    {
+      "date": "2026-12-25",
+      "items": [
+        {
+          "cat": "RBI Policy",
+          "authority": "Canara Bank",
+          "ref": "",
+          "headline": "Canara Bank NRE FD: New rates and closure rules",
+          "effective": "9 December 2026, 23 December 2026",
+          "what": "Canara Bank ne apne NRE term deposit ke rates update kiye hain. Callable aur non-callable deposits, premature closure, FEMA rules aur DICGC cover ki detail di gayi hai. NRE deposits par tax exemption bhi hai.",
+          "who": "NRI customers jo Canara Bank me NRE fixed deposit karte hain.",
+          "action": "Agar aap NRE FD open ya renew kar rahe hain, naye rates aur closure rules ko check karo. FEMA residency status bhi confirm kar lo ki aap eligible ho ya nahi.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/finance/canara-bank-nre-term-deposit-rates-9-23-december-2026-tax-fema-early-closure.html"
+        },
+        {
+          "cat": "SEBI",
+          "authority": "DSP Mutual Fund",
+          "ref": "",
+          "headline": "DSP Aggressive Hybrid Fund: Naya naam aur rules",
+          "effective": "",
+          "what": "DSP Equity & Bond Fund ka ab naya naam DSP Aggressive Hybrid Fund hai. Isme equity aur debt dono mein paisa lagta hai. Exit load aur Indian tax rules bhi bataye gaye hain.",
+          "who": "Retail investors jo mutual funds mein invest karte hain ya DSP ke is scheme me paisa lagaya hai.",
+          "action": "Aap agar DSP Equity & Bond Fund holder ho to scheme ka naya naam aur allocation samajh lo. Naye exit load aur tax rules dekh lo apne advisor se discuss karo.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/finance/mutual-funds/dsp-aggressive-hybrid-fund-equity-debt-allocation-exit-load-indian-tax.html"
+        },
+        {
+          "cat": "RBI Policy",
+          "authority": "Punjab National Bank",
+          "ref": "",
+          "headline": "PNB NRE Fixed Deposit: Naya 680 din ka vikalp",
+          "effective": "18 December 2026",
+          "what": "Punjab National Bank ne NRE Fixed Deposit ke liye naya tenure aur rates start kiye hain. Ek saal ka interest floor, early closure aur FEMA eligibility rules bhi highlight hue hain.",
+          "who": "NRI customers jo PNB me NRE FD dalna chahte hain.",
+          "action": "NRE FD lene se pehle naye tenure, closure rules aur apni FEMA eligibility pakka karo. Rates compare karo aur branch se details confirm karo.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/finance/punjab-national-bank-nre-fixed-deposit-680-day-tenure-good-fit.html"
+        },
+        {
+          "cat": "RBI Policy",
+          "authority": "Reserve Bank of India",
+          "ref": "",
+          "headline": "NBFC Governance ke naye norms: risk aur audit",
+          "effective": "1 April 2027",
+          "what": "RBI ne NBFCs ke liye risk management, compliance, internal audit aur key control functions pe naye governance norms announce kiye hain. Inka implementation April 2027 se hoga.",
+          "who": "Sabhi Non-Banking Finance Companies (NBFCs) par lagu hoga jo RBI ke regulation me hain.",
+          "action": "NBFC compliance teams ko naye rules detail me padkar implementation planning start karni chahiye. Internal audit aur risk policy update karo.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/rbi/rbi-nbfc-governance-amendment-directions-2026-revised-risk-compliance-internal-audit-framework.html"
+        },
+        {
+          "cat": "Loan",
+          "authority": "Reserve Bank of India",
+          "ref": "",
+          "headline": "Credit Info Companies: Compliance aur Audit ka naya daayra",
+          "effective": "1 July 2027",
+          "what": "RBI ne Credit Information Companies ke liye independent compliance function aur risk-based internal audit ki requirement mandatory ki hai.",
+          "who": "Ye Credit Information Companies par apply karta hai. Ye wo institutions hain jo aapka credit score aur data manage karte hain.",
+          "action": "CICs ko apni compliance team aur audit systems review karne hain. Board level par nayi requirements discuss karo.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/rbi/rbi-strengthens-compliance-internal-audit-framework-credit-information-companies.html"
+        }
+      ]
+    },
     {
       "date": "2026-12-24",
       "items": [
@@ -2930,71 +2995,6 @@
           "action": "YES Bank FD lene se pehle naye rates aur premature closure ki rules bank se check karein. Tax implication ke liye advisor se discuss karein.",
           "source_name": "taxguru.in",
           "source_url": "https://taxguru.in/finance/bank-resident-callable-fixed-deposit-rates-2-june-2026-premature-closure-tax-dicgc.html"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-10",
-      "items": [
-        {
-          "cat": "RBI Policy",
-          "authority": "IDFC FIRST Bank",
-          "ref": "",
-          "headline": "IDFC FIRST Bank ne callable FD ki naye rates launch kiye",
-          "effective": "4 November 2026",
-          "what": "IDFC FIRST Bank ne resident callable fixed deposit ke liye naye interest rates announce kiye hain. FD ki maximum limit ₹3 crore ke neeche hai. Payout, premature closure, TDS (Income-tax Act 2025) aur DICGC cover bhi available hai.",
-          "who": "Jo log IDFC FIRST Bank mein callable FD kholna chahte hain, khaas kar ₹3 crore ke neeche deposit walon ke liye.",
-          "action": "Aap agar naya FD kholne ka soch rahe hain, to latest rate sheet check karein. Premature closure aur TDS rules bhi samajh lein. Bank se details lein.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/finance/idfc-bank-resident-callable-fixed-deposit-rates-4-november-2026-tax-dicgc.html"
-        },
-        {
-          "cat": "SEBI",
-          "authority": "SEBI",
-          "ref": "",
-          "headline": "SEBI ne Minimum Public Shareholding (MPS) mein badlav kiye",
-          "effective": "",
-          "what": "2026 ke liye revised rules aaye hain. Ab IPO karne wali companies ke liye nayi public offer limits aur minimum public shareholding (MPS) ke timeframes set kiye gaye hain. Kuch companies ko IFSC mein exemption bhi milegi. SVR shares ke liye bhi nayi guidelines hain.",
-          "who": "IPO lane wali companies aur listed companies ko especially dhyan dena hai.",
-          "action": "Jo companies IPO plan kar rahi hain, unhe nayi MPS requirements check karni chahiye. Compliance ke liye apne compliance officer/CS se consult karein.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/sebi/revised-minimum-public-shareholding-requirements-securities-contracts-regulation-amendment-rules-2026.html"
-        },
-        {
-          "cat": "RBI Policy",
-          "authority": "YES Bank",
-          "ref": "",
-          "headline": "YES Bank ne resident callable FD ki naye rates lagu kiye",
-          "effective": "2 June 2026",
-          "what": "YES Bank ne callable fixed deposit mein naye interest rates effective kiye hain for deposits below ₹3 crore. Payout, premature closure options, TDS aur DICGC controls bhi cover kiye gaye hain.",
-          "who": "YES Bank ke deposit holders jo callable FD le rahe hain, khaaskar ₹3 crore se kam wale.",
-          "action": "Agar FD renew ya naya kholna hai, to naye rates dekh lein. Premature closure aur tax implication ko samajh lein. Details bank se confirm karein.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/finance/bank-resident-callable-fixed-deposit-rates-2-june-2026-premature-closure-tax-dicgc.html"
-        },
-        {
-          "cat": "RBI Policy",
-          "authority": "Punjab National Bank",
-          "ref": "",
-          "headline": "PNB ne outward remittance ki service details share ki",
-          "effective": "",
-          "what": "Punjab National Bank ne apni resident outward-remittance (LRS) service ki puri process, KYC, charges, GST, TCS, aur grievance mechanism cover kiya hai. Isme exchange rate, transaction limits aur settlement ka process samjhaya gaya hai.",
-          "who": "Individuals ya businesses jo PNB se bahar paisa bhejna chahte hain LRS ke through.",
-          "action": "Remittance bhejne se pehle, PNB branch se KYC, charges aur limit details lein. GST aur TCS ki implications bhi check karein.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/finance/punjab-national-bank-foreign-outward-remittance-pnb-lrs-kyc-charges-tcs-grievances.html"
-        },
-        {
-          "cat": "SEBI",
-          "authority": "SEBI",
-          "ref": "",
-          "headline": "Sitaram Denims ne apna IPO ka DRHP file kiya",
-          "effective": "",
-          "what": "Sitaram Denims India Limited ne 3 November 2026 ko apna DRHP file kiya hai. Isme company ke fund use, financials aur IPO offer ki structure ka details diya gaya hai.",
-          "who": "Investors jo upcoming Sitaram Denims ke IPO mein interested hain.",
-          "action": "Agar IPO mein invest ka plan hai, to DRHP ka details study kar lein. Company ke financials aur risk factors dhyan se padhein.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/finance/ipo/sitaram-denims-india-drhp-offer-structure-financials-objects-risks.html"
         }
       ]
     }
