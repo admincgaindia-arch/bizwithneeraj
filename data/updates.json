@@ -1,6 +1,49 @@
 {
-  "last_updated": "2026-12-24T01:30:57.464Z",
+  "last_updated": "2026-12-25T01:30:58.538Z",
   "digests": [
+    {
+      "date": "2026-12-25",
+      "summary": "Aaj ke digest mein GST aur Income Tax se related latest court decisions cover kiye gaye hain. Mainly late fee, TDS obligations aur transfer pricing par focus hai.",
+      "items": [
+        {
+          "category": "GST",
+          "headline": "GSTR-9 Late Fee: Alag CGST-SGST Nahi Lag Sakta",
+          "detail": "Madras High Court ke according, GSTR-9 ke liye CGST aur SGST ka late fee alag-alag nahi lagana chahiye. Ek hi amount lagu hoga.",
+          "cga_view": "Agar aapko dono head mein late fee charge hua hai, toh rectification request file karein. Is prakar ke cases jaldi address karna sahi rahega.",
+          "source_type": "trade",
+          "source_name": "TaxGuru",
+          "source_url": "https://taxguru.in/goods-and-service-tax/gstr-9-late-fee-cannot-levied-separately-cgst-sgst-madras-hc.html"
+        },
+        {
+          "category": "Income Tax",
+          "headline": "234A/234B Interest: TDS Hone Par Delete Ho Sakta Hai",
+          "detail": "ITAT Dehradun ne bola hai ki agar return filing pe already TDS ho gaya hai, toh section 234A aur 234B ka interest utne extent tak delete kiya ja sakta hai.",
+          "cga_view": "Return file karte waqt, apne interest calculation par dhyan dein - TDS consider ho raha hai ya nahi. Extra interest lage toh rectify karwa lein.",
+          "source_type": "trade",
+          "source_name": "TaxGuru",
+          "source_url": "https://taxguru.in/income-tax/interest-sections-234a-234b-deleted-extent-tds-itat-dehradun.html"
+        },
+        {
+          "category": "TDS",
+          "headline": "Software Support Charges Par Non-Resident Ko TDS Nahi",
+          "detail": "ITAT Chennai ke hisaab se, jab software support charges non-resident ko pay ho rahe hain, toh TDS deduct nahi karna hai.",
+          "cga_view": "Agar aap software support ke payment non-resident ko bhej rahe hain, TDS deduction check kar lein - unnecessary TDS avoid ho sakta hai.",
+          "source_type": "trade",
+          "source_name": "TaxGuru",
+          "source_url": "https://taxguru.in/income-tax/no-tds-software-support-charges-paid-non-residents-itat-chennai.html"
+        },
+        {
+          "category": "TDS",
+          "headline": "Year-End Provision Par TDS: Identifiable Payee Ho To Zaruri Hai",
+          "detail": "ITAT Bangalore ne bola hai, identifiable payee ho toh year-end provisions par bhi TDS lagta hai. TAN ka objection yahan reject hua hai.",
+          "cga_view": "March closing par agar payee identifiable hai toh provision booking ke saath TDS jaroor kat lein, warna demand aa sakti hai.",
+          "source_type": "trade",
+          "source_name": "TaxGuru",
+          "source_url": "https://taxguru.in/income-tax/tds-applies-year-provisions-identifiable-payees-tan-objection-rejected-itat-bangalore.html"
+        }
+      ],
+      "due_dates": []
+    },
     {
       "date": "2026-12-24",
       "summary": "Aaj ke digest mein GST aur Income Tax ki kuch important tribunal aur High Court rulings cover ki gayi hain. MCA se related ROC penalty case bhi hai.",
@@ -3183,49 +3226,6 @@
           "what": "Form 3CEB (Transfer Pricing Report) ki due date AY 2026-27 ke liye"
         }
       ]
-    },
-    {
-      "date": "2026-10-25",
-      "summary": "Aaj ke major updates GST aur Income Tax par courts ke latest judgments aur kuch reforms pe focus hain. Business owners ko compliance aur documents proper rakhne pe dhyan dena chahiye.",
-      "items": [
-        {
-          "category": "GST",
-          "headline": "Defective GST hearing: Fresh adjudication needed",
-          "detail": "GSTAT Raipur ne ₹1.09 lakh e-way bill penalty ke case mein kaha ki defective hearing aur bina wajah order banane par matter wapas adjudication ke liye jayega. Notice abhi valid hai aur liability pending hai.",
-          "cga_view": "Agar aapka order bina personal hearing ya proper reason ke pass hua hai to fresh hearing ka chance mil sakta hai. Apne papers ready rakho.",
-          "source_type": "trade",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/goods-and-service-tax/defective-hearing-unreasoned-penalty-order-require-fresh-adjudication-gstat-raipur.html"
-        },
-        {
-          "category": "GST",
-          "headline": "E-way bill expiry par tax evasion nahi to penalty nahi",
-          "detail": "Jharkhand HC ne GST demand aur penalty quash kar di jab e-way bill Diwali ke din expire ho gaya tha aur koi tax evasion ka irada nahi tha.",
-          "cga_view": "Agar aap par sirf expired e-way bill ki wajah se penalty lagi hai aur koi tax evasion nahi hai to court relief mil sakti hai. Proper explanation/proof submit karo.",
-          "source_type": "trade",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/goods-and-service-tax/bill-expiry-without-tax-evasion-cannot-justify-gst-penalty-jharkhand-hc.html"
-        },
-        {
-          "category": "GST",
-          "headline": "GST registration rejection: Wrong portal verification par Court ka stay",
-          "detail": "Calcutta HC ne GST registration rejection ko quash kiya jab verification galat municipal portal par hua, jabki business registration sahi tha.",
-          "cga_view": "Agar GST registration galat verification ki wajah se refuse ho toh Court se relief ka option hai. Sab records aur registrations sahi rakhna zaroori hai.",
-          "source_type": "trade",
-          "source_name": "taxscan.in",
-          "source_url": "https://www.taxscan.in/gst/calcutta-hc-quashes-rejection-of-gst-registration-as-verification-done-on-wrong-municipal-portal-despite-valid-business-registration-records-read-order"
-        },
-        {
-          "category": "Income Tax",
-          "headline": "No penalty u/s 271 if extra income disclosed, no evasion",
-          "detail": "Gujarat HC ne yeh kaha ki agar aap additional income voluntarily disclose karte ho aur tax evasion nahi karta toh penalty section 271(1)(c) nahi lagegi.",
-          "cga_view": "Agar aap voluntary disclosure kar rahe ho aur koi evasion ka element nahi hai toh penalty nahi lagni chahiye. Disclosure documentation sambhal ke rakho.",
-          "source_type": "trade",
-          "source_name": "taxscan.in",
-          "source_url": "https://www.taxscan.in/income-tax/penalty-us-271-of-income-tax-act-not-leviable-when-disclosure-of-additional-income-results-in-no-tax-evasion-gujarat-hc-quashes-itat-order-read-order"
-        }
-      ],
-      "due_dates": []
     }
   ]
 }
