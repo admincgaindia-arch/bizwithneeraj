@@ -1,6 +1,59 @@
 {
-  "last_updated": "2026-12-25T02:15:27.715Z",
+  "last_updated": "2026-12-26T02:15:28.086Z",
   "days": [
+    {
+      "date": "2026-12-26",
+      "items": [
+        {
+          "cat": "RBI Policy",
+          "authority": "Reserve Bank of India",
+          "ref": "",
+          "headline": "Digital wallet ya virtual coins business ke liye RBI PPI licence ki jarurat kab",
+          "effective": "",
+          "what": "Agar aapka business digital wallet, virtual coin, digital credits ya token issue karta hai to RBI ke PPI (Prepaid Payment Instruments) rules ko samjho. Kuch closed wallet system ko chhoot hai, lekin jahan paisa reload ho ya use kiya ja sakta ho, wahan RBI se licence lena zaroori hai.",
+          "who": "Wo businesses jo apne customer ko digital wallet, virtual coin, credit ya token issue karte hain.",
+          "action": "Agar aap tumhare customers ko wallet ya token de rahe ho, to dekho kya RBI PPI licence chahiye. Compliance team se check karwao ki product rules ke andar hai ya nahi.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/rbi/digital-wallets-virtual-coins-business-rbi-ppi-licence.html"
+        },
+        {
+          "cat": "SEBI",
+          "authority": "SEBI",
+          "ref": "",
+          "headline": "SEBI ne SME IPO rules mein 2026 ke liye naye badlav kiye",
+          "effective": "",
+          "what": "SEBI ne 2026 mein SME IPOs ke rules badle hain. Ismein ab application size, profitability, market capitalisation, underwriting, promoter lock-in aur investor protection se judi changes aayi hain.",
+          "who": "Wo MSMEs aur companies jo SME segment mein IPO lana chahte hain ya interested investors.",
+          "action": "Agar aap SME IPO plan kar rahe hain ya already involved ho, naye SEBI rules ki details padho aur apne advisors se check karo ki aap compliant ho ki nahi.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/finance/ipo/sebis-sme-ipo-rules-2026-key-implications.html"
+        },
+        {
+          "cat": "RBI Policy",
+          "authority": "IFSCA",
+          "ref": "",
+          "headline": "ISIN lene ki IFSC deadline March 2027 tak badhayi gayi",
+          "effective": "",
+          "what": "IFSCA ne IFSC mein recognised depositories se ISIN (International Securities Identification Number) lene ki deadline March 31, 2027 tak extend kar di hai. Compliance reporting ki last date ab 30 April 2027 hai.",
+          "who": "Wo companies aur financial entities jo IFSC depositories se ISIN lena chahte hain.",
+          "action": "Jo bhi entity IFSC mein security issue kar rahi hai, wo ab nayi deadline tak apna ISIN le sakti hai. Compliance calendar update kar lo.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/finance/extension-timeline-obtaining-isins-recognised-depository-ifsc.html"
+        },
+        {
+          "cat": "SEBI",
+          "authority": "SEBI",
+          "ref": "",
+          "headline": "SEBI Board ne SME IPO aur AIF reforms approve kiye",
+          "effective": "22 December 2026",
+          "what": "SEBI Board ke 22 December 2026 ke meeting mein SME IPO eligibility, issue proceeds monitoring, AIF consent norms, FPI disclosures aur MII governance par naye rules approve hue hain.",
+          "who": "SME IPO laane wali companies, Alternative Investment Funds, Foreign Portfolio Investors aur Market Infrastructure Institutions.",
+          "action": "Agar aap in segments mein ho to SEBI ke naye reforms ki summary team ke saath discuss karo. Jo bhi relevant compliance hai wo note karo.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/sebi/sebi-board-approves-major-sme-ipo-aif-fpi-reforms.html"
+        }
+      ]
+    },
     {
       "date": "2026-12-25",
       "items": [
@@ -2942,59 +2995,6 @@
           "action": "DRHP padh kar IPO ki details jaanein. Investment ya advisory plan ho to up-to-date information use karein.",
           "source_name": "taxguru.in",
           "source_url": "https://taxguru.in/finance/ipo/sitaram-denims-india-drhp-offer-structure-financials-objects-risks.html"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-11",
-      "items": [
-        {
-          "cat": "RBI Policy",
-          "authority": "IDFC FIRST Bank",
-          "ref": "",
-          "headline": "IDFC FIRST Bank ne nayi callable FD rates lagu ki hain",
-          "effective": "4 November 2026",
-          "what": "IDFC FIRST Bank ke callable fixed deposit rates ab update ho gaye hain, ₹3 crore se kam rakam par lagu hain. Isme payout, jaldi todne par paisa lene ka option, Income-tax Act ke hisaab se TDS aur DICGC coverage ka bhi zikar hai.",
-          "who": "Individual ya business jo IDFC FIRST Bank me callable fixed deposits karte hain, ₹3 crore se kam amount ke liye.",
-          "action": "Agar aap IDFC FIRST Bank me FD rakh rahe hain ya plan kar rahe hain, to naye rates aur premature closure ki terms check karen. Apne tax advisor ya bank se details confirm karen.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/finance/idfc-bank-resident-callable-fixed-deposit-rates-4-november-2026-tax-dicgc.html"
-        },
-        {
-          "cat": "SEBI",
-          "authority": "SEBI",
-          "ref": "",
-          "headline": "Public shareholding ke naye minimum rules aaye",
-          "effective": "",
-          "what": "2026 ke liye minimum public offer ki requirements revise hui hain. IPO ke threshold, 25% minimum public shareholding ki time limit aur kuch specific reliefs jaise IFSC companies ke liye changes samjhaaye gaye hain.",
-          "who": "Listed companies ya IPO plan kar rahe promoters aur compliance professionals.",
-          "action": "Jo bhi company IPO ya listing plan kar rahi hai, naye MPS aur IPO ke limit waale rules ko detail mein samjhe. Company secretary ya compliance advisor se discuss karein.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/sebi/revised-minimum-public-shareholding-requirements-securities-contracts-regulation-amendment-rules-2026.html"
-        },
-        {
-          "cat": "RBI Policy",
-          "authority": "Punjab National Bank",
-          "ref": "",
-          "headline": "PNB ne outward remittance ki service details share ki",
-          "effective": "",
-          "what": "Punjab National Bank ne apni resident outward remittance service ki details di hai. Isme KYC, limit, exchange rate cost, GST, TCS aur settlement process shamil hai.",
-          "who": "Individuals ya businesses jo PNB se foreign outward remittance bhejna chahte hain.",
-          "action": "PNB se remittance plan kar rahe hain to KYC, charges aur TCS ki poori jaankari PNB branch ya relationship manager se lein. Saare documents ready rakhein.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/finance/punjab-national-bank-foreign-outward-remittance-pnb-lrs-kyc-charges-tcs-grievances.html"
-        },
-        {
-          "cat": "RBI Policy",
-          "authority": "YES Bank",
-          "ref": "",
-          "headline": "YES Bank ke callable FD rates 2 June 2026 se lagu",
-          "effective": "2 June 2026",
-          "what": "YES Bank ne resident callable fixed deposits ke naye rates announce kiye hain, jo ₹3 crore se kam deposits par lagu hain. Premature closure ki suvidha, TDS aur DICGC cover bhi hai.",
-          "who": "Individuals ya businesses jo YES Bank me callable FD rakhna chahte hain, ₹3 crore se kam amount ke liye.",
-          "action": "YES Bank FD lene se pehle naye rates aur premature closure ki rules bank se check karein. Tax implication ke liye advisor se discuss karein.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/finance/bank-resident-callable-fixed-deposit-rates-2-june-2026-premature-closure-tax-dicgc.html"
         }
       ]
     }
