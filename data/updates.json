@@ -1,6 +1,40 @@
 {
-  "last_updated": "2026-12-25T01:30:58.538Z",
+  "last_updated": "2026-12-26T01:30:57.834Z",
   "digests": [
+    {
+      "date": "2026-12-26",
+      "summary": "Aaj ke digest mein GST ke kuch important court orders aur compliance updates hai. Sab items trade press se hain, official notification ka intezaar karein.",
+      "items": [
+        {
+          "category": "Ruling",
+          "headline": "Excess ITC reclaim: Procedural error pe GST demand nahi",
+          "detail": "Delhi High Court ne bola hai ki agar aapne sirf procedural galti se excess ITC reclaim kiya, toh us base par direct GST demand nahi ban sakti. Detail mein court ruling dekhen.",
+          "cga_view": "Agar apke khilaaf sirf procedure ki galti ki wajah se demand aayi hai toh legal advice lein – yeh ruling aapke favour mein ho sakti hai.",
+          "source_type": "trade",
+          "source_name": "TaxGuru",
+          "source_url": "https://taxguru.in/goods-and-service-tax/procedural-error-reclaiming-excess-itc-cannot-justify-gst-demand-delhi-hc.html"
+        },
+        {
+          "category": "GST",
+          "headline": "Rule 37A: ITC reclaim se pehle supplier default check karein",
+          "detail": "FY 2025–26 ke liye Rule 37A kaam karega – aap ITC reclaim tabhi karein jab supplier ne GSTR-3B file kar diya ho. Double credit na ho, isliye purana aur naya claim cross check karein.",
+          "cga_view": "Apne suppliers ki filing zarur confirm karein aur ITC reclaim ka record sahi rakhein, nahi to future mein demand aa sakti hai.",
+          "source_type": "trade",
+          "source_name": "TaxGuru",
+          "source_url": "https://taxguru.in/goods-and-service-tax/gst-rule-37a-30-november-reconcile-supplier-defaults-reclaiming-itc.html"
+        },
+        {
+          "category": "Ruling",
+          "headline": "GSTR-1 rectification request: Rajasthan HC ne 15 din ki deadline di",
+          "detail": "Rajasthan High Court ne GST department ko bola hai ki GSTR-1 rectification request 15 din ke andar consider karein. Taxpayer ko time par response milna zaruri hai.",
+          "cga_view": "Agar aapne GSTR-1 rectification request dali hai toh department follow up karein aur court order ka hawala den sakte hain.",
+          "source_type": "trade",
+          "source_name": "TaxGuru",
+          "source_url": "https://taxguru.in/goods-and-service-tax/rajasthan-hc-directs-consideration-gstr-1-rectification-request-15-days.html"
+        }
+      ],
+      "due_dates": []
+    },
     {
       "date": "2026-12-25",
       "summary": "Aaj ke digest mein GST aur Income Tax se related latest court decisions cover kiye gaye hain. Mainly late fee, TDS obligations aur transfer pricing par focus hai.",
@@ -3169,63 +3203,6 @@
         }
       ],
       "due_dates": []
-    },
-    {
-      "date": "2026-10-26",
-      "summary": "Aaj GST aur Income Tax se judi 5 kaafi important legal rulings aur compliance updates aaye hain. Official notification aaj nahi mila, sab news trade sources se hai - toh final compliance ya action verification jaroor kar lena.",
-      "items": [
-        {
-          "category": "Ruling",
-          "headline": "Allahabad HC ne GST Rule 96(10) pe action rok diya",
-          "detail": "Allahabad High Court ne woh GST proceedings set aside ki, jo omitted Rule 96(10) par base thi, kyunki saving clause nahi tha. Supreme Court ke Goodluck India judgment ke baad yeh action liya gaya.",
-          "cga_view": "Agar aapke khilaaf bhi similar GST demand ya proceedings hai Rule 96(10) basis par, toh apne consultant se High Court decision ka benefit lene ke liye turant soch-vichaar karein.",
-          "source_type": "trade",
-          "source_name": "TaxGuru",
-          "source_url": "https://taxguru.in/goods-and-service-tax/gst-proceedings-omitted-rule-96-10-cannot-continue-without-saving-clause-allahabad-hc.html"
-        },
-        {
-          "category": "Ruling",
-          "headline": "Section 148 notice bina sign hua toh reassessment invalid: ITAT Hyd.",
-          "detail": "ITAT Hyderabad ne assessment year 2015-16 ka reassessment cancel kiya kyunki Section 148 notice par na manual na digital sign the AO ke. Notice valid nahin maana.",
-          "cga_view": "Aapke case mein bhi unsigned ya defective reassessment notice mila ho toh appeal/dispute process shuru karein - jurisdictional defect pe kaafi strong case hoga.",
-          "source_type": "trade",
-          "source_name": "TaxGuru",
-          "source_url": "https://taxguru.in/income-tax/unsigned-section-148-notice-invalidates-reassessment-lack-jurisdiction-itat-hyderabad.html"
-        },
-        {
-          "category": "Ruling",
-          "headline": "GSTAT Raipur: E-way bill penalty dubara sunwai hogi",
-          "detail": "GSTAT Raipur ne defective hearing aur bina detail explanation wale penalty order ko fresh adjudication ke liye bhej diya. Yani, penalty notice abhi bhi survive karta hai.",
-          "cga_view": "Agar kisi penalty order mein proper hearing/proper reason nahi diya gaya hai, toh aapko appeal ka mauka mil sakta hai. Dubara sunwai ki demand karein.",
-          "source_type": "trade",
-          "source_name": "TaxGuru",
-          "source_url": "https://taxguru.in/goods-and-service-tax/defective-hearing-unreasoned-penalty-order-require-fresh-adjudication-gstat-raipur.html"
-        },
-        {
-          "category": "Ruling",
-          "headline": "Allahabad HC ne GST fraud case mein lawyer ko bail di",
-          "detail": "Allahabad High Court ne ek GST lawyer ko bail di fake ITC case mein, unki zimmedari documents process karne tak seemit paayi gayi.",
-          "cga_view": "Agar aap indirect way mein kisi GST dispute mein fas gaye ho toh apni real role aur zimmedari clear karna crucial hai. Direct involvement prove na ho toh bail mil sakti hai.",
-          "source_type": "trade",
-          "source_name": "TaxGuru",
-          "source_url": "https://taxguru.in/goods-and-service-tax/allahabad-hc-grants-bail-gst-lawyer-accused-crores-worth-fake-itc-fraud.html"
-        },
-        {
-          "category": "Ruling",
-          "headline": "Bombay HC: CGST officer ki gawahi construction invoice case mein",
-          "detail": "Bombay HC (Goa bench) ne ek construction invoice dispute mein CGST officer ko court bulane ki permission di, jab RTI se response nahi mila. College principal ko nahi bulaya gaya.",
-          "cga_view": "Agar GST case mein record evidence mil nahi raha toh officer ko summon karna ek legal option ho sakta hai, lekin justification strong hona chahiye.",
-          "source_type": "trade",
-          "source_name": "TaxGuru",
-          "source_url": "https://taxguru.in/corporate-law/cgst-officers-evidence-relevant-disputed-construction-invoices-bombay-hc-goa.html"
-        }
-      ],
-      "due_dates": [
-        {
-          "date": "2026-10-31",
-          "what": "Form 3CEB (Transfer Pricing Report) ki due date AY 2026-27 ke liye"
-        }
-      ]
     }
   ]
 }
