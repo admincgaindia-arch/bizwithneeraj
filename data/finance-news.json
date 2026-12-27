@@ -1,6 +1,59 @@
 {
-  "last_updated": "2026-12-26T02:15:28.086Z",
+  "last_updated": "2026-12-27T02:15:26.793Z",
   "days": [
+    {
+      "date": "2026-12-27",
+      "items": [
+        {
+          "cat": "Loan",
+          "authority": "Reserve Bank of India",
+          "ref": "",
+          "headline": "Digital wallets ya coins business ko kab RBI PPI licence chahiye?",
+          "effective": "",
+          "what": "RBI ke PPI (Prepaid Payment Instrument) rules digital wallets, virtual coins, digital credits aur tokens jari karne wale businesses par lagu hote hain. Kuch closed-system wallets par exemption hai. Licence ki requirement jaanna zaruri hai.",
+          "who": "Woh businesses jo digital wallet, virtual coin ya token jari karte hain.",
+          "action": "Agar aap virtual coin ya digital wallet jari karte hain to RBI PPI licence ki zarurat samajh lein. Apne compliance team ya CA se consult karein.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/rbi/digital-wallets-virtual-coins-business-rbi-ppi-licence.html"
+        },
+        {
+          "cat": "SEBI",
+          "authority": "SEBI",
+          "ref": "",
+          "headline": "SEBI ke naye SME IPO rules 2026: kya badla hai?",
+          "effective": "",
+          "what": "SEBI ne SME IPO (Small and Medium Enterprises Initial Public Offer) ke liye application size, profitability, market capitalisation, underwriting, promoter lock-in aur investor protection ke naye norms jari kiye hain.",
+          "who": "Jo MSME companies IPO lane ki soch rahi hain ya investors jo SME IPOs mein paise lagana chahte hain.",
+          "action": "SME IPO laane waale promoters aur consultants naye SEBI norms dhyan se padhein. Investors bhi naye rules dekh kar decision lein.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/finance/ipo/sebis-sme-ipo-rules-2026-key-implications.html"
+        },
+        {
+          "cat": "RBI Policy",
+          "authority": "International Financial Services Centres Authority (IFSCA)",
+          "ref": "",
+          "headline": "ISIN lene ki IFSC companies ke liye deadline badhi",
+          "effective": "",
+          "what": "IFSCA ne IFSC mein listed entities ke liye recognised depository se ISIN (International Securities Identification Number) lene ki deadline 31 March 2027 tak badha di hai. Compliance reporting ki deadline 30 April 2027 tak hai.",
+          "who": "IFSC mein listed companies aur unke compliance team.",
+          "action": "Agar aapki company IFSC mein listed hai to naye deadline ke hisaab se ISIN apply karein aur compliance reporting ki planning karein.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/finance/extension-timeline-obtaining-isins-recognised-depository-ifsc.html"
+        },
+        {
+          "cat": "SEBI",
+          "authority": "SEBI",
+          "ref": "",
+          "headline": "SEBI ne SME IPO, AIF, FPI reforms approve kiye",
+          "effective": "",
+          "what": "SEBI Board ne SME IPO eligibility, issue proceeds monitoring, Alternative Investment Fund (AIF) ke consent rules, Foreign Portfolio Investor (FPI) ke disclosure norms aur MII (Market Infrastructure Institutions) ki governance ke reforms approve kiye hain.",
+          "who": "SME IPO applicants, AIFs, FPIs, aur market infrastructure institutions.",
+          "action": "Iss sector ke professionals apne compliance process update karein. Naye norms aur board decisions ka detail study karein.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/sebi/sebi-board-approves-major-sme-ipo-aif-fpi-reforms.html"
+        }
+      ]
+    },
     {
       "date": "2026-12-26",
       "items": [
@@ -2954,47 +3007,6 @@
           "action": "OFS terms aur company financials achhe se review karo. Investment advisor se plan discuss karo.",
           "source_name": "taxguru.in",
           "source_url": "https://taxguru.in/finance/ipo/snva-traveltech-udrhp-ofs-financials-risks.html"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-12",
-      "items": [
-        {
-          "cat": "RBI Policy",
-          "authority": "Reserve Bank of India",
-          "ref": "RBI/DPSS/2026-27/476 CO.DPSS.POLC.No.S843/02-27-019/2026-2027",
-          "headline": "Naye Domestic Money Transfer rules RBI ne jari kiye",
-          "effective": "2026-11-11",
-          "what": "RBI ne Domestic Money Transfer ke sabhi rules ko ek jagah sammanvit kar diya hai. Ab naye Directions, 2026 lagu ho gaye hain. Ye instructions pehle ke alag-alag guidance ko replace karenge.",
-          "who": "Sabhi Scheduled Commercial Banks, Regional Rural Banks, Urban Co-operative Banks, State/District Central Co-operative Banks, Payment System Operators aur participants (Banks & Non-banks) par lagu.",
-          "action": "Agar aap payment ya bank service ke professional hain to in naye rules ko detail mein padh lein. Operative process update karen. Compliance team se consult karen.",
-          "source_name": "rbi.org.in",
-          "source_url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13752&Mode=0"
-        },
-        {
-          "cat": "SEBI",
-          "authority": "SEBI",
-          "ref": "",
-          "headline": "Public shareholding rules mein badlav, nayi limits aayi",
-          "effective": "",
-          "what": "SEBI ne minimum public shareholding rules update kiye hain. Ab IPO aur listed companies ke liye offer size aur 25% shareholding ki timeline ko revise kiya gaya hai. SVR shares aur IFSC ke liye bhi kuch exemptions di gayi hain.",
-          "who": "Jo companies IPO la rahi hain ya listed ho chuki hain, ya jinki shareholding large hai.",
-          "action": "Listing/IPO plan ho to nayi minimum public shareholding ki requirements check karein. Compliance ya secretarial team se nayi timeline aur exemptions par detail discuss karein.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/sebi/revised-minimum-public-shareholding-requirements-securities-contracts-regulation-amendment-rules-2026.html"
-        },
-        {
-          "cat": "SEBI",
-          "authority": "SEBI",
-          "ref": "",
-          "headline": "Sitaram Denims ka IPO DRHP file hua",
-          "effective": "",
-          "what": "Sitaram Denims India Limited ne apna DRHP 3 November 2026 ko file kar diya hai. Iss DRHP mein company ke offer structure, fresh issue ke object, aur financials mention hain.",
-          "who": "IPO mein invest ya deal karne wale investors, professionals, aur advisors.",
-          "action": "DRHP padh kar IPO ki details jaanein. Investment ya advisory plan ho to up-to-date information use karein.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/finance/ipo/sitaram-denims-india-drhp-offer-structure-financials-objects-risks.html"
         }
       ]
     }
