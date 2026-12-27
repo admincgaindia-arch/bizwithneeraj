@@ -1,6 +1,40 @@
 {
-  "last_updated": "2026-12-26T01:30:57.834Z",
+  "last_updated": "2026-12-27T01:30:57.862Z",
   "digests": [
+    {
+      "date": "2026-12-27",
+      "summary": "Aaj ke digest mein ITAT ke kuch important Income Tax rulings cover kiye hain. Business aur compliance ke perspective se kaafi useful insights hai, especially agar international ya software-related payments involved hain.",
+      "items": [
+        {
+          "category": "Ruling",
+          "headline": "Section 153C Satisfaction After 01.04.2021 Invalid: ITAT Delhi",
+          "detail": "ITAT Delhi ne decide kiya ki agar Section 153C ki satisfaction 1 April 2021 ke baad record hui hai toh proceedings invalid mani jayengi. Yeh judgement assessment ke legality pe effect dal sakta hai.",
+          "cga_view": "Agar aapka case 153C mein hai ya hua hai, apne consultant se is ground par validity check karwa lo.",
+          "source_type": "trade",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/income-tax/section-153c-proceedings-invalid-satisfaction-recorded-01-04-2021-itat-delhi.html"
+        },
+        {
+          "category": "Ruling",
+          "headline": "Software Support Charges Not Liable for TDS: ITAT Chennai",
+          "detail": "ITAT Chennai ne kaha ki software support payments pe Section 40(a)(i) ke hisaab se TDS liability nahi banti, toh disallowance bhi nahi hoga.",
+          "cga_view": "Agar aap software support ya AMC ke payments kar rahe ho, toh apna contract recheck karo aur unnecessary TDS avoid kar sakte ho.",
+          "source_type": "trade",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/income-tax/no-section-40-disallowance-software-support-charges-not-liable-tds-itat-chennai.html"
+        },
+        {
+          "category": "Ruling",
+          "headline": "Belated Form 67 - Foreign Tax Credit Not Denied: ITAT Delhi",
+          "detail": "ITAT Delhi ne bola ki agar aapne Form 67 kis reason se delay kar diya, is wajah se aapka Foreign Tax Credit deny nahi kiya ja sakta.",
+          "cga_view": "Agar form late file hua hai, toh abhi bhi credit claim reject ho toh appeal consider karo. Is judgement ko cite karo.",
+          "source_type": "trade",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/income-tax/foreign-tax-credit-cannot-denied-belated-filing-form-67-itat-delhi.html"
+        }
+      ],
+      "due_dates": []
+    },
     {
       "date": "2026-12-26",
       "summary": "Aaj ke digest mein GST ke kuch important court orders aur compliance updates hai. Sab items trade press se hain, official notification ka intezaar karein.",
@@ -3130,76 +3164,6 @@
           "source_type": "trade",
           "source_name": "taxguru.in",
           "source_url": "https://taxguru.in/service-tax/service-tax-refund-cancelled-construction-bookings-cannot-denied-cestat-delhi.html"
-        }
-      ],
-      "due_dates": []
-    },
-    {
-      "date": "2026-10-27",
-      "summary": "Aaj majority updates GST aur Income Tax se related court rulings hain. Sab items trade press se hain, koi nayi official govt release nahi aayi lag rahi.",
-      "items": [
-        {
-          "category": "GST",
-          "headline": "Personal hearing mandatory in GST assessment: Madras HC",
-          "detail": "Madras HC ne GST assessment order ko set aside kiya, kyunki personal hearing nahi hui thi. Court ne fresh proceedings aur objections ka mauka diya hai.",
-          "cga_view": "Agar aapke khilaaf bina personal hearing ke GST order aata hai to turant appeal karein. Law aapke favor mein hai.",
-          "source_type": "trade",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/goods-and-service-tax/gst-assessment-order-without-personal-hearing-set-madras-high-court.html"
-        },
-        {
-          "category": "Income Tax",
-          "headline": "GST credit irrecoverable after project can be expense: ITAT",
-          "detail": "ITAT Ahmedabad ne GST credit jo project completion ke baad recover nahi ho paya, use business expenditure maana hai. Kisi bhi double deduction claim ka verification bhi hoga.",
-          "cga_view": "Agar aapka GST credit irrecoverable hai, to records sambhal ke rakhein aur deduction ka claim return mein sahi tarah dikhayein.",
-          "source_type": "trade",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/income-tax/gst-credit-irrecoverable-project-completion-deductible-business-cost-itat-ahmedabad.html"
-        },
-        {
-          "category": "Income Tax",
-          "headline": "Section 14A amendment only prospectively valid: Gauhati HC",
-          "detail": "Gauhati High Court ne decide kiya ki 2022 ka Section 14A amendment sirf aage ke assessments par lagega, pichle cases pe nahi. Kuch ITAT orders ko set aside bhi kiya gaya hai.",
-          "cga_view": "Agar aapka case Section 14A amendment se affected hai, to judge ke order ka reference use karein previous years ke appeals/disputes mein.",
-          "source_type": "trade",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/income-tax/section-14a-amendment-finance-act-2022-prospective-gauhati-high-court.html"
-        },
-        {
-          "category": "GST",
-          "headline": "200% GST penalty on e-way bill typo quashed: Madras HC",
-          "detail": "Madras HC ne simple typographical mistake par lagayi 200% GST penalty ko set aside kar diya hai. Refund ka order bhi diya gaya hai.",
-          "cga_view": "E-way bill mein choti galti par agar penalty lage to high court ke is order ka reference use karein.",
-          "source_type": "trade",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/goods-and-service-tax/bill-typographical-error-cannot-justify-200-percent-gst-penalty-madras-hc.html"
-        },
-        {
-          "category": "GST",
-          "headline": "Multiple e-way bills for one invoice: Madras HC remand",
-          "detail": "Madras HC ne 1 invoice ke liye 11 e-way bills ke mamle mein ₹3.99 crore ki GST demand ko fresh evidence ke liye wapas adjudication bheja hai.",
-          "cga_view": "Agar aapka e-way bill discrepancy case mein demand raise ho to, court ka yeh ruling strong point ho sakta hai fresh hearing mein.",
-          "source_type": "trade",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/goods-and-service-tax/rs-3-99-crore-gst-demand-multiple-bills-invoice-remanded-madras-hc.html"
-        },
-        {
-          "category": "GST",
-          "headline": "Revival of cancelled GST registration possible: J&K&L HC",
-          "detail": "Jammu & Kashmir & Ladakh HC ne dealer ko time-barred appeal ke bawajood cancelled GST registration revive karne ki ijazat di hai.",
-          "cga_view": "Agar GST registration cancel ho gaya hai aur appeal late ho gayi hai, tab bhi revival ki legal possibility hai. Professional help se draft karein.",
-          "source_type": "trade",
-          "source_name": "taxscan.in",
-          "source_url": "https://www.taxscan.in/gst/jkl-hc-allows-dealer-to-seek-revival-of-cancelled-gst-registration-even-after-filing-time-barred-appeal-read-order"
-        },
-        {
-          "category": "GST",
-          "headline": "GST appeal delay condoned for genuine hardships: Allahabad HC",
-          "detail": "Allahabad HC ne husband ki illness and death ki wajah se late hui GST appeal ko accept kar liya, Rs. 20,000 cost ke sath, aur reject order hata diya hai.",
-          "cga_view": "Agar aapki appeal genuine hardship ke wajah se delay ho gayi ho toh court ki observation ka use karein.",
-          "source_type": "trade",
-          "source_name": "taxscan.in",
-          "source_url": "https://www.taxscan.in/gst/husbands-critical-illness-and-death-delayed-gst-appeal-filing-allahabad-hc-condones-delay-imposes-rs-20k-costs-read-order"
         }
       ],
       "due_dates": []
