@@ -1,6 +1,59 @@
 {
-  "last_updated": "2026-12-27T02:15:26.793Z",
+  "last_updated": "2026-12-28T02:15:28.513Z",
   "days": [
+    {
+      "date": "2026-12-28",
+      "items": [
+        {
+          "cat": "Scheme",
+          "authority": "Reserve Bank of India",
+          "ref": "",
+          "headline": "Digital wallet chalana hai? RBI PPI licence kab zaroori hai",
+          "effective": "",
+          "what": "RBI ke PPI (Prepaid Payment Instruments) rules ko samjhao gaya hai. Closed-system digital wallet par kya exemption hai aur kab aapko RBI se licence lena hoga, iski jaankari di gayi hai.",
+          "who": "Wo businesses jo digital wallet, virtual coins ya tokens issue karte hain.",
+          "action": "Agar aap digital wallet ya virtual coin business soch rahe hain, pehle RBI ka PPI regulation padhein aur dekhein licence ki jarurat hai ya nahi. Documentation tayar rakhein.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/rbi/digital-wallets-virtual-coins-business-rbi-ppi-licence.html"
+        },
+        {
+          "cat": "SEBI",
+          "authority": "SEBI",
+          "ref": "",
+          "headline": "SEBI ke naye SME IPO rules 2026: Kaun kaun se badlav aaye",
+          "effective": "",
+          "what": "SEBI ne SME IPO ke liye naye rules laye hain. Isme application size, profitability, market cap, underwriting, promoter lock-in aur investor protection par naya focus hai.",
+          "who": "Un listed SMEs jo IPO laane ka soch rahe hain.",
+          "action": "Agar IPO plan kar rahe ho to naye SEBI SME IPO rules ka analysis karo. Apne professional se nayi conditions check karwao.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/finance/ipo/sebis-sme-ipo-rules-2026-key-implications.html"
+        },
+        {
+          "cat": "RBI Policy",
+          "authority": "IFSCA",
+          "ref": "",
+          "headline": "IFSC mein ISIN lene ki deadline ab March 2027 tak badi",
+          "effective": "",
+          "what": "IFSCA ne recognised IFSC depository se ISINs lene ki deadline March 31, 2027 tak badha di hai aur reporting ki last date April 30, 2027 kar di hai.",
+          "who": "Jo entities IFSC mein security issue kar rahe hain ya ISIN lena hai.",
+          "action": "ISIN ke liye process March 2027 tak pura kar lo. Compliance reporting ke liye April 2027 ka reminder set kar lo.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/finance/extension-timeline-obtaining-isins-recognised-depository-ifsc.html"
+        },
+        {
+          "cat": "SEBI",
+          "authority": "SEBI",
+          "ref": "",
+          "headline": "SEBI ne SME IPO eligibility, AIF consent, FPI disclosure par reforms kiye",
+          "effective": "",
+          "what": "SEBI Board ne 22 December 2026 ko SME IPO eligibility, issue proceeds monitoring, AIF consent, FPI disclosures aur MII governance par naye reforms approve kiye hain.",
+          "who": "Listed companies, AIFs, FPIs aur market infra institutions par asar padega.",
+          "action": "Apni compliance file ab nayi SEBI reforms ke hisaab se update kar lo. Listing ya fundraising plan kar rahe ho to nayi conditions dekh lo.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/sebi/sebi-board-approves-major-sme-ipo-aif-fpi-reforms.html"
+        }
+      ]
+    },
     {
       "date": "2026-12-27",
       "items": [
@@ -2918,95 +2971,6 @@
           "action": "Naye FD lene se pehle payout choice, premature withdrawal and TDS ki sari shartein samajh lein aur bank se document check karein.",
           "source_name": "taxguru.in",
           "source_url": "https://taxguru.in/finance/ujjivan-small-finance-bank-regular-callable-fd-rates-premature-withdrawal-tax-dicgc.html"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-13",
-      "items": [
-        {
-          "cat": "SEBI",
-          "authority": "SEBI",
-          "ref": "",
-          "headline": "Antala Industries SME IPO listing 11 November 2026",
-          "effective": "11 November 2026",
-          "what": "Antala Industries ka SME IPO 11 November 2026 ko list hua. Issue ke terms, liquidity risks, offer document check aur investor safeguards ki detail di gayi hai.",
-          "who": "Jo investors Antala Industries SME IPO lene ki soch rahe hain ya le chuke hain.",
-          "action": "Listing status, offer document, aur risk points check karo. Invest karne se pehle apne advisor se detail pucho.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/finance/ipo/antala-industries-sme-ipo-11-november-2026-listing-watch-risk-review.html"
-        },
-        {
-          "cat": "SEBI",
-          "authority": "SEBI",
-          "ref": "",
-          "headline": "UTI Nifty 50 Index Fund – tracking error aur costs par guide",
-          "effective": "",
-          "what": "UTI Nifty 50 Index Fund ki working, index replication, SIP ke risks, tracking error aur tax check samjhaye gaye hain. Direct aur regular plan cost ka bhi comparison diya gaya hai.",
-          "who": "Jo log UTI Nifty 50 Index Fund mein invest karte hain ya karna chahte hain.",
-          "action": "Fund ke document achhe se padh lo. Tracking error aur cost structure compare karo. Tax impact samjho aur SIP plan choose karo.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/finance/mutual-funds/uti-nifty-50-index-fund-tracking-difference-costs-investor-checklist.html"
-        },
-        {
-          "cat": "RBI Policy",
-          "authority": "Reserve Bank of India",
-          "ref": "RBI/DPSS/2026-27/476 CO.DPSS.POLC.No.S843/02-27-019/2026-2027",
-          "headline": "RBI ne Domestic Money Transfer Directions 2026 jari kiye",
-          "effective": "11 November 2026",
-          "what": "RBI ne Domestic Money Transfer (DMT) ke liye naye Directions 2026 issue kiye hain. Ye sabhi banks aur authorised payment participants par lagu honge. Purpose hai ki alag-alag guidelines ko harmonise kiya ja sake.",
-          "who": "Sab scheduled commercial banks, co-operative banks, regional rural banks, payment system operators aur related participants.",
-          "action": "Banks aur payment providers apne DMT processes ko new guidelines ke hisab se update karein. Compliance team se circular ki details samjhein.",
-          "source_name": "rbi.org.in",
-          "source_url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13752&Mode=0"
-        },
-        {
-          "cat": "RBI Policy",
-          "authority": "Reserve Bank of India",
-          "ref": "",
-          "headline": "AU Small Finance Bank callable FD: 1 September 2026 se naye rates",
-          "effective": "1 September 2026",
-          "what": "AU Small Finance Bank ne callable fixed deposit ke liye naye rates effective 1 September 2026 declare kiye hain. Senior citizen rates, premature closure penalty, TDS aur DICGC cover ki jaankari di gayi hai.",
-          "who": "AU Small Finance Bank ke FD investors ya jo naya FD karwana chahte hain.",
-          "action": "FD details, premature penalty aur DICGC cover confirm karo. Naye rates dekh kar FD renew ya invest karne ka decision lo.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/finance/au-small-finance-bank-callable-fixed-deposit-september-2026-rates-premature-closure-tax-dicgc.html"
-        },
-        {
-          "cat": "RBI Policy",
-          "authority": "Reserve Bank of India",
-          "ref": "",
-          "headline": "SBI Retail Fixed Deposits: Withdrawal, insurance aur tax guide",
-          "effective": "",
-          "what": "SBI ke retail fixed deposits par premature withdrawal ki penalty, DICGC insurance cover aur interest taxation ka breakdown diya hai. Liquidity planning tips bhi hai.",
-          "who": "SBI FD holders aur naya FD plan karne wale log.",
-          "action": "FD karte waqt insurance cover aur premature withdrawal rules samjho. Kaise interest pe TDS lagega, usko bhi check karo.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/finance/sbi-retail-fixed-deposits-premature-withdrawal-deposit-insurance-tax.html"
-        },
-        {
-          "cat": "RBI Policy",
-          "authority": "Reserve Bank of India",
-          "ref": "",
-          "headline": "Ujjivan Small Finance Bank callable FD: features aur tax guide",
-          "effective": "",
-          "what": "Ujjivan SFB ka resident callable fixed deposit guide diya gaya hai. Isme official rates, payout choice, premature closure aur 2026 TDS, DICGC coverage ki baat hai.",
-          "who": "Ujjivan SFB ke FD investors ya potential investors.",
-          "action": "Pehle FD product feature, payout option aur closure penalty check karo. Tax aur DICGC cover details bank se verify karo.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/finance/ujjivan-small-finance-bank-regular-callable-fd-rates-premature-withdrawal-tax-dicgc.html"
-        },
-        {
-          "cat": "SEBI",
-          "authority": "SEBI",
-          "ref": "",
-          "headline": "SNVA Traveltech ka November 2026 OFS issue details",
-          "effective": "November 2026",
-          "what": "SNVA Traveltech ka UDRHP-I, November 2026 mein open hui hai. 127.525 million share ka Offer For Sale (OFS) hai. Travomint business aur company financials ke analysis diye gaye hain.",
-          "who": "Jo SNVA Traveltech OFS mein participate karna chahte hain ya company ko track karte hain.",
-          "action": "OFS terms aur company financials achhe se review karo. Investment advisor se plan discuss karo.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/finance/ipo/snva-traveltech-udrhp-ofs-financials-risks.html"
         }
       ]
     }
