@@ -1,6 +1,107 @@
 {
-  "last_updated": "2026-12-27T02:00:23.831Z",
+  "last_updated": "2026-12-28T02:00:22.284Z",
   "days": [
+    {
+      "date": "2026-12-28",
+      "cases": [
+        {
+          "law": "Income Tax",
+          "court": "ITAT Chennai",
+          "case_name": "Orchid Construction Vs ITO (ITAT Chennai)",
+          "appeal_number": "",
+          "judgment_date": "",
+          "assessment_year": "2016-17",
+          "section": "",
+          "facts": "Orchid Construction ne apne stock-in-trade becha. Department ne is sale ko capital gains maana aur Rs. 99 lakh ka addition kar diya.",
+          "issue": "Kya stock-in-trade bechne se aayi income capital gains treat ho sakti hai?",
+          "held": "Court ne kaha, stock-in-trade bechne se aayi income business income hai, capital gain nahi. Rs. 99 lakh ka addition hata diya.",
+          "outcome": "Assessee",
+          "takeaway": "Agar aapka asset business ke liye rakha gaya stock-in-trade hai, to bechne par hamesha business income hi hoga, chahe uski value kitni bhi ho.",
+          "source_name": "TaxGuru",
+          "source_url": "https://taxguru.in/income-tax/sale-stock-trade-not-capital-gains-itat-chennai-deletes-rs-99-lakh-addition.html"
+        },
+        {
+          "law": "Income Tax",
+          "court": "ITAT Kolkata",
+          "case_name": "Sai Sulphonates Pvt. Ltd. Vs DCIT (ITAT Kolkata)",
+          "appeal_number": "",
+          "judgment_date": "",
+          "assessment_year": "2017-18",
+          "section": "",
+          "facts": "Department ne company ke yahan search kiya. Koi bhi naya incriminating material nahi mila. Phir bhi reassessment khol diya.",
+          "issue": "Kya reassessment search ke bina nayi evidence ke khol sakte hain?",
+          "held": "Court ne kaha, bina incriminating material mile reassessment kholna galat hai. Pura notice radd kar diya.",
+          "outcome": "Assessee",
+          "takeaway": "Agar search ke time nayi chori ya galat document nahi milta, to department baad mein siya pareshan nahi kar sakta. Notice seedha radd ho sakta hai.",
+          "source_name": "TaxGuru",
+          "source_url": "https://taxguru.in/income-tax/search-based-reassessment-without-incriminating-material-liable-quashed-itat-kolkata.html"
+        },
+        {
+          "law": "Income Tax",
+          "court": "ITAT Surat",
+          "case_name": "ACIT Vs Surat Life Care Pvt. Ltd. (ITAT Surat)",
+          "appeal_number": "",
+          "judgment_date": "",
+          "assessment_year": "2013-14",
+          "section": "",
+          "facts": "Hospital run karta business. Uski receipts department ne alag treat ki. Hospital ne revised return file karke section 35AD ka deduction claim kiya tha.",
+          "issue": "Kya hospital receipts business income hai aur revised return se 35AD ka deduction mil sakta hai?",
+          "held": "Court ne bola, hospital ki saari receipts business income hi hain. Revised return se section 35AD ka deduction lena bhi sahi hai.",
+          "outcome": "Assessee",
+          "takeaway": "Agar aap hospital chala rahe hain to receipts business income hongi. Revised return file karke bhi section 35AD ka deduction mil sakta hai, timely file karna zaroori hai.",
+          "source_name": "TaxGuru",
+          "source_url": "https://taxguru.in/income-tax/hospital-receipts-taxable-business-income-section-35ad-deduction-allowed-revised-return-itat-surat.html"
+        },
+        {
+          "law": "Income Tax",
+          "court": "ITAT Kolkata",
+          "case_name": "Mamta Choraria Vs ITO (ITAT Kolkata)",
+          "appeal_number": "",
+          "judgment_date": "",
+          "assessment_year": "2014-15",
+          "section": "",
+          "facts": "Mamta Choraria ko Section 148 ka notice diya gaya tha, date 31 March thi par issue 1 April ko hua. Department ne limitation period ki rok laga di thi.",
+          "issue": "Kya Section 148 ka notice agar 1 April ko issue ho aur 31 March ko date ho to valid hai?",
+          "held": "Court ne bola notice 1 April ko issue hua hai, isliye time-barred hai. Ye notice valid nahi hai.",
+          "outcome": "Assessee",
+          "takeaway": "Jaise hi reassessment notice milta hai, uski issue ki exact date check karo. Agar assessment year ka limitation cross ho gaya to notice radd ho sakta hai.",
+          "source_name": "TaxGuru",
+          "source_url": "https://taxguru.in/income-tax/section-148-notice-dated-31-march-issued-1-april-held-time-barred-itat-kolkata.html"
+        },
+        {
+          "law": "Income Tax",
+          "court": "ITAT Chennai",
+          "case_name": "Mailam Subramaniya Swamy Educational Trust Vs DCIT (ITAT Chennai)",
+          "appeal_number": "",
+          "judgment_date": "",
+          "assessment_year": "2018-19",
+          "section": "",
+          "facts": "Trust ko apne trustee ko Rs. 86.40 lakh remuneration diya. AO ne full enquiry ki, phir bhi Commissioner ne Section 263 me revision ki notice diya.",
+          "issue": "Kya trust ka Rs. 86.40 lakh remuneration revision notice ke laayak hai jab AO already enquiry kar chuka hai?",
+          "held": "Court ne bola, jab AO ne pehle se enquiry kar li hai to revision notice dena galat hai. Section 263 ka action radd kar diya.",
+          "outcome": "Assessee",
+          "takeaway": "Agar AO ne detail enquiry karke order pass kiya hai to Commissioner wapas se same point pe revision nahi kar sakta, chahe amount bada ho ya chhota.",
+          "source_name": "TaxGuru",
+          "source_url": "https://taxguru.in/income-tax/section-263-revision-rs-86-40-lakh-trustee-remuneration-quashed-ao-enquiry-itat-chennai.html"
+        },
+        {
+          "law": "Income Tax",
+          "court": "ITAT Chennai",
+          "case_name": "Natarajan Sangeetha Vs ITO (ITAT Chennai)",
+          "appeal_number": "",
+          "judgment_date": "",
+          "assessment_year": "2015-16",
+          "section": "",
+          "facts": "Reassessment notice issue kiya gaya jo limitation period ke baad tha. Department ne time extend karne ki koshish ki.",
+          "issue": "Limitation ke baad notice issue karna kya valid hai?",
+          "held": "Court ne kaha, six-year ke limitation period ke baad notice issue nahi ho sakta. Ye notice radd ho gaya.",
+          "outcome": "Assessee",
+          "takeaway": "Reassessment ka notice sirf limitation period ke andar hi diya ja sakta hai. Date ginti se pehle hi advice le lo.",
+          "source_name": "TaxGuru",
+          "source_url": "https://taxguru.in/income-tax/itat-chennai-quashes-reassessment-notice-issued-year-limitation-ay-2015-16.html"
+        }
+      ]
+    },
     {
       "date": "2026-12-27",
       "cases": [
@@ -4394,91 +4495,6 @@
           "takeaway": "IBC notice bhejte waqt address details sahi hon, phir bhi agar notice pohanch jaaye, to technical error se matter nahi ruke. Delivery prove ho to relief milega.",
           "source_name": "taxguru.in",
           "source_url": "https://taxguru.in/corporate-law/wrong-pin-code-cannot-defeat-delivered-ibc-demand-notice-nclat-remands-quess-corp-appeal.html"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-13",
-      "cases": [
-        {
-          "law": "Income Tax",
-          "court": "ITAT Delhi",
-          "case_name": "ITO Vs Deep Raheja (ITAT Delhi)",
-          "appeal_number": "",
-          "judgment_date": "",
-          "assessment_year": "2022-23",
-          "section": "",
-          "facts": "Deep Raheja ke yahan income tax department ne search ke baad scrutiny assessment kiya. Assessment Rs 3.05 crore par kiya gaya tha. Department ne search ke aadhaar par additional demand nikaali thi.",
-          "issue": "Kya search ke aadhaar par ki gayi assessment sahi thi?",
-          "held": "ITAT ne yeh assessment radd kar diya. Court ne kaha search ki jo basic requirements thi, wo poori nahi hui thi.",
-          "outcome": "Assessee",
-          "takeaway": "Agar department aapke khilaaf search assessment rakhe, to check karo ki sab requirements poori ki gayi ya nahi. Galat tareeke se hui assessment ko ITAT radd kar sakta hai.",
-          "source_name": "TaxGuru",
-          "source_url": "https://taxguru.in/income-tax/delhi-itat-quashes-rs-3-05-crore-search-based-scrutiny-assessment.html"
-        },
-        {
-          "law": "Income Tax",
-          "court": "ITAT Delhi",
-          "case_name": "Angpal Vs ITO (ITAT Delhi)",
-          "appeal_number": "",
-          "judgment_date": "",
-          "assessment_year": "2019-20",
-          "section": "",
-          "facts": "Angpal ka accountant resign kar gaya tha, isliye filing mein delay ho gaya. Income tax department ne Rs 1.5 lakh ka penalty lagaya tha kyunki return ya statement late file hua tha.",
-          "issue": "Kya accountant ke resign karne ki wajah se delay justifiable hai?",
-          "held": "ITAT ne penalty hata di. Bola ki accountant ke chhorne ki wajah se genuine problem thi, isliye late ho gaya.",
-          "outcome": "Assessee",
-          "takeaway": "Agar statement file karne mein delay ho to proof rakho ki kyon delay hua. Genuine reason jaise employee resign ka record kaam aa sakta hai.",
-          "source_name": "TaxGuru",
-          "source_url": "https://taxguru.in/income-tax/accountant-resignation-justifies-delay-itat-deletes-rs-1-5-lakh-penalty.html"
-        },
-        {
-          "law": "Income Tax",
-          "court": "ITAT Delhi",
-          "case_name": "DCIT Vs Chrysalis Trading Pvt. Ltd. (ITAT Delhi)",
-          "appeal_number": "",
-          "judgment_date": "",
-          "assessment_year": "2019-20",
-          "section": "Section 153C",
-          "facts": "DCIT ne company ke upar section 153C lagaya tha, jo dusre ke documents milne par lagta hai. Satisfaction note defective tha.",
-          "issue": "Kya defective satisfaction note se assessment valid hai?",
-          "held": "ITAT ne section 153C ki assessment radd kar di kyunki satisfaction note theek se nahi likha gaya tha.",
-          "outcome": "Assessee",
-          "takeaway": "Agar aapke case mein section 153C lag raha hai, to satisfaction note dhyan se check karo. Galat ya adhura note ho to assessment radd ho sakta hai.",
-          "source_name": "TaxGuru",
-          "source_url": "https://taxguru.in/income-tax/section-153c-assessment-quashed-defective-satisfaction-note-delhi-itat.html"
-        },
-        {
-          "law": "Income Tax",
-          "court": "ITAT Delhi",
-          "case_name": "Hamdard Laboratories India Vs DCIT. (ITAT Delhi)",
-          "appeal_number": "",
-          "judgment_date": "",
-          "assessment_year": "2018-19",
-          "section": "",
-          "facts": "Hamdard Laboratories India ne apni books mein depreciation claim kiya tha. Department ne Rs 4.72 lakh ka depreciation disallow kar diya tha.",
-          "issue": "Kya depreciation disallowance justified tha?",
-          "held": "ITAT ne yeh disallowance hata diya. Bola ki depreciation claim genuine tha.",
-          "outcome": "Assessee",
-          "takeaway": "Depreciation claim ke liye books ki entries aur asset ka use dikhana zaroori hai. Agar sab kuch proper hai to disallowance cancel ho sakta hai.",
-          "source_name": "TaxGuru",
-          "source_url": "https://taxguru.in/income-tax/depreciation-disallowance-rs-4-72-lakh-deleted-delhi-itat.html"
-        },
-        {
-          "law": "GST",
-          "court": "GSTAT",
-          "case_name": "",
-          "appeal_number": "",
-          "judgment_date": "",
-          "assessment_year": "",
-          "section": "Section 54",
-          "facts": "Union Bank ne excess GST refund claim kiya tha. Department ne limitation ka calculation dispute kiya. Mudda tha ki limitation period har mahine alag se count hoga ya ek hi saal mein.",
-          "issue": "GST refund ki limitation ka calculation har mahine alag hoga ya total period ke hisaab se?",
-          "held": "GSTAT ne bola GST refund ka limitation period har mahine ki GSTR-3B filing se alag-alag count hoga, ek saal ekathe nahi.",
-          "outcome": "Mixed",
-          "takeaway": "Agar aap har mahine GST refund claim karte ho, to limitation ka dhyaan rakhna hai. Har mahine ki GSTR-3B filing ke hisaab se alag-alag time limit count hogi.",
-          "source_name": "TaxScan",
-          "source_url": "https://www.taxscan.in/gst/partial-relief-for-union-bank-gstat-rules-gst-refund-limitation-must-be-computed-month-wise-from-filing-of-gstr-3b"
         }
       ]
     }
