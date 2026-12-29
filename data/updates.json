@@ -1,6 +1,40 @@
 {
-  "last_updated": "2026-12-28T01:30:59.674Z",
+  "last_updated": "2026-12-29T01:30:59.280Z",
   "digests": [
+    {
+      "date": "2026-12-29",
+      "summary": "Aaj GST aur Companies Act se judi kuch zaroori updates hain. Official notification nahi mila, par compliance aur recent changes trade reports mein aaye hain.",
+      "items": [
+        {
+          "category": "GST",
+          "headline": "GSTR-2A/2B mismatch par appeal kaise karein",
+          "detail": "Trade press ke hisaab se, agar aapke ITC claim aur GSTR-2A/2B mein mismatch aa raha hai, to CBIC ke Circulars 183 aur 193 ka reference le sakte hain, supplier se confirmation lein aur appeal mein Section 75 ke safeguards laga sakte hain.",
+          "cga_view": "Agar notice aayi ho to supplier data properly collect karein, proper documentation ready rakhein aur appeal file karne se pehle expert se consult karein.",
+          "source_type": "trade",
+          "source_name": "TaxGuru",
+          "source_url": "https://taxguru.in/goods-and-service-tax/defending-gstr-2a-gstr-2b-itc-mismatches-gst-appeals-notices.html"
+        },
+        {
+          "category": "MCA / ROC",
+          "headline": "Company/LLP incorporation SPICe+ aur FiLLiP se ab tez",
+          "detail": "MCA ne trade press ke mutabik company aur LLP ka incorporation time ab sirf 1–2 din kar diya hai - SPICe+, AGILE-PRO-S aur FiLLiP forms ke through.",
+          "cga_view": "Nayi company ya LLP banane ka plan hai to documents jaldi ready rakhkar online forms file karein, process ab fast ho gaya hai.",
+          "source_type": "trade",
+          "source_name": "TaxGuru",
+          "source_url": "https://taxguru.in/company-law/mca-simplifies-company-llp-incorporation-spice-fillip.html"
+        },
+        {
+          "category": "MCA / ROC",
+          "headline": "Consolidated financials: Applicability aur exemption details",
+          "detail": "Trade press ke hisaab se Companies Act Section 129(3), Rule 6, aur accounting standards ke base par consolidated financials kaun banayega, kaun exempt hai yeh decide hota hai. Foreign subsidiary bhi include hota hai.",
+          "cga_view": "Aapki company ki structure check karein, agar multiple entities hain to CFS banane ki requirement par CA se proper advice lein.",
+          "source_type": "trade",
+          "source_name": "TaxGuru",
+          "source_url": "https://taxguru.in/company-law/consolidated-financial-statements-companies-act-2013-applicability-exemptions-accounting-standards.html"
+        }
+      ],
+      "due_dates": []
+    },
     {
       "date": "2026-12-28",
       "summary": "Aaj key GST aur Income Tax tribunal rulings business owners ke liye important ho sakte hain. Compliance decisions lete waqt in points ka khayal rakhein.",
@@ -3076,85 +3110,6 @@
           "source_type": "trade",
           "source_name": "taxguru.in",
           "source_url": "https://taxguru.in/goods-and-service-tax/gst-itc-show-notice-challenge-dismissed-mp-high-court.html"
-        }
-      ],
-      "due_dates": []
-    },
-    {
-      "date": "2026-10-29",
-      "summary": "Aaj GST mein kaafi saare naye notifications aur kuch important court rulings aaye hain. Sabse pehle 1 November 2026 se GST rates aur liability changes dhyan se check karo.",
-      "items": [
-        {
-          "category": "GST",
-          "headline": "E-invoice portal maintenance 31 Oct–1 Nov 2026",
-          "detail": "GSTN e-invoice services 31 October, 9 AM se 1 November, 1 PM tak unavailable rahengi. Is dauraan data fetch, GSTR-1 aur JSON download affected rahenge.",
-          "cga_view": "Agar e-invoice banane hain to maintenance window se pehle ya baad mein kaam karo. Iss interruption ko plan karo.",
-          "source_type": "trade",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/goods-and-service-tax/invoice-services-maintenance-31-oct-1-nov-2026-gstn.html"
-        },
-        {
-          "category": "GST",
-          "headline": "Toll-Operate-Transfer: Escrow debits par GST bataaya",
-          "detail": "CBIC ne clarify kiya hai ki Toll-Operate-Transfer mein road maintenance ki payments, jab escrow se debit hoti hain, tab GST applicable hai. Effective 1 November 2026.",
-          "cga_view": "Aise concession agreement walon ko ab escrow account se payment nikalne pe GST ka dhyan rakhna padega. Accounting ko adjust karo.",
-          "source_type": "trade",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/goods-and-service-tax/cgst-toll-operate-transfer-road-maintenance-linked-escrow-debits-notification-no-10-2026-central-tax-rate.html"
-        },
-        {
-          "category": "GST",
-          "headline": "E-commerce delivery: GST liability badla, 1 November se",
-          "detail": "CBIC Notification 09/2026 ke hisaab se e-commerce operators ki delivery service par GST liability change ho rahi hai. Yeh 1 November 2026 se lagu hai.",
-          "cga_view": "Sab e-commerce platforms delivery services ki GST liability check karein. Agreements aur billing revise kardein.",
-          "source_type": "trade",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/goods-and-service-tax/gst-notification-no-09-2026-revises-commerce-operator-liability-delivery-services-1-november-2026.html"
-        },
-        {
-          "category": "GST",
-          "headline": "UTGST Entry 15 ka rate 6% se 9% hua",
-          "detail": "UTGST Notification 08/2026 ke mutabik Entry 15 ka GST rate 6% se badhkar 9% ho jayega. Yeh 1 November 2026 se effective hai.",
-          "cga_view": "Is particular entry ke taxable supplies wale log 1 November se naye rate par invoice aur tax payment karein.",
-          "source_type": "trade",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/goods-and-service-tax/utgst-notification-no-08-2026-raises-rate-6-percent-9-percent-entry-15-1-november-2026.html"
-        },
-        {
-          "category": "GST",
-          "headline": "IGST Entry 17 ka rate ab 18%",
-          "detail": "Notification No. 08/2026-IGST (Rate) ke hisaab se Entry 17 ka rate 12% se badhkar 18% ho gaya hai. Effective date 1 November 2026 hai.",
-          "cga_view": "Jinke business mein Entry 17 ki supply hai, woh naye IGST rate ko apne ERP aur compliance mein update karein.",
-          "source_type": "trade",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/goods-and-service-tax/igst-notification-no-08-2026-raises-entry-17-rate-12-percent-18-percent-1-november-2026.html"
-        },
-        {
-          "category": "GST",
-          "headline": "IGST service exemptions revise huye 1 Nov se",
-          "detail": "IGST Notification 07/2026 ke tahat kuch services—shipping, helicopters, warehousing, toll rights, coffee curing—par exemption me badlav kiye gaye hain. Effective 1 Nov 2026.",
-          "cga_view": "Practically, affected service providers exemption status dobara check karein, billing structure update karein.",
-          "source_type": "trade",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/goods-and-service-tax/igst-service-exemptions-revised-notification-no-07-2026-integrated-tax-rate.html"
-        },
-        {
-          "category": "TDS",
-          "headline": "SIM card discount, roaming charges par TDS nahi: ITAT Delhi",
-          "detail": "ITAT Delhi ne decide kiya ki SIM card discounts par Section 194H se TDS nahi katega, aur roaming charges par bhi TDS applicable nahi hai.",
-          "cga_view": "Telecom aur similar businesses ab SIM discount/roaming payments par TDS ka unnecessary deduction avoid kar sakte hain.",
-          "source_type": "trade",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/income-tax/no-tds-sim-card-discounts-roaming-charges-itat-delhi.html"
-        },
-        {
-          "category": "Income Tax",
-          "headline": "Tax audit penalty charity hospital par nahi: ITAT Amritsar",
-          "detail": "ITAT Amritsar ke decision ke mutabik Section 11-exempt charitable hospital receipts par Section 44AB tax audit penalty nahi lagegi.",
-          "cga_view": "Charitable hospitals aur trusts apni audit reporting mein yeh precedent use kar sakte hain agar same position hai.",
-          "source_type": "trade",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/income-tax/section-11-exempt-hospital-receipts-not-subject-tax-audit-penalty-itat-amritsar.html"
         }
       ],
       "due_dates": []
