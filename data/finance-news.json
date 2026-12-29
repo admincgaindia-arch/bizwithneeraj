@@ -1,6 +1,71 @@
 {
-  "last_updated": "2026-12-28T02:15:28.513Z",
+  "last_updated": "2026-12-29T02:15:29.339Z",
   "days": [
+    {
+      "date": "2026-12-29",
+      "items": [
+        {
+          "cat": "RBI Policy",
+          "authority": "Reserve Bank of India",
+          "ref": "",
+          "headline": "NBFC Governance Directions 2026: naye compliance rules",
+          "effective": "",
+          "what": "RBI ne NBFCs ke liye 2026 ka governance framework announce kiya hai. Isme layer-wise requirements, CCO, HIA, CRO appointments aur risk-based internal audit aur compliance ki baat hai.",
+          "who": "Sab NBFCs jo RBI ke regulation mein aati hain, un par lagu.",
+          "action": "Aap NBFC mein kaam karte hain to CCO, HIA, CRO ki appointments aur risk-based audit wale requirements check karein. Compliance team se naye framework ki poori list mangwa kar review karein.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/rbi/rbis-nbfc-governance-framework-2026-cco-hia-cro-compliance-requirements.html"
+        },
+        {
+          "cat": "RBI Policy",
+          "authority": "IRDAI",
+          "ref": "",
+          "headline": "Bima-ASBA guidelines: UPI, premium block, naye limits",
+          "effective": "",
+          "what": "IRDAI ne Bima-ASBA ke guidelines consolidate kiye hain. Isme life aur health insurance ke liye UPI mandate, premium block karne ki process aur revised 14 aur 30 din ki limits include hain.",
+          "who": "Insurance companies aur agents jo Bima-ASBA mode se life/health insurance bechte hain.",
+          "action": "Insurance business wale Bima-ASBA guidelines ka update padhein. Naye UPI mandate aur premium block ki process apne team ko batayein.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/corporate-law/irdai-consolidated-bima-asba-circular-updated-23rd-december-2026.html"
+        },
+        {
+          "cat": "Other",
+          "authority": "CRCS Sahara Refund Portal",
+          "ref": "",
+          "headline": "Sahara Refund Portal: Latest payout status update",
+          "effective": "",
+          "what": "Sahara Refund Portal ne 16 December 2026 tak 49.38 lakh depositors ko 10,658.98 crore rupaye refund kiye hain. Refund aur resubmission portals available hain.",
+          "who": "Jitne bhi Sahara depositors portal pe claim daal chuke hain un par ye lagu hai.",
+          "action": "Agar aap ya client Sahara depositor hai to portal par apna refund status check karein. Koi resubmission option hai to wahan details verify karein.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/corporate-law/sahara-refund-portal-rs-10-658-98-crore-refunded-49-38-lakh-depositors.html"
+        },
+        {
+          "cat": "SEBI",
+          "authority": "SEBI",
+          "ref": "",
+          "headline": "APPL Containers IPO: proceeds aur cash flow details",
+          "effective": "",
+          "what": "APPL Containers ka IPO close ho gaya hai aur shares list ho chuke hain. Offer price ₹819 tha. Fresh issue, OFS split, kapde ki working-capital use aur customer risks ki details di gayi hain.",
+          "who": "Jo investors ya stakeholders IPO mein ya company ke cash flow analysis mein interested hain.",
+          "action": "Agar IPO allotment ya investment ki hai to fresh issue aur cash flow details review karein. Company disclosures padhein aur risk point dekhein.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/finance/ipo/appl-containers-ipo-listing-received-proceeds-cash-flows-show.html"
+        },
+        {
+          "cat": "SEBI",
+          "authority": "Franklin India Mutual Fund",
+          "ref": "",
+          "headline": "Franklin India Hybrid Fund: Assets, cost aur load ka review",
+          "effective": "",
+          "what": "Franklin India Aggressive Hybrid Fund ki equity-bond mix, expense details, redemption load aur tax aspects bataye gaye hain. October data share hua hai.",
+          "who": "Mutual fund investors aur advisors jin ke clients is scheme me invested hain.",
+          "action": "Fund ke portfolio, expense aur redemption load ke updated details review karein. Tax implication bhi dekh lein, especially agar exit ka plan hai.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/finance/mutual-funds/franklin-india-aggressive-hybrid-fund-equity-exposure-bond-mix-exit-costs.html"
+        }
+      ]
+    },
     {
       "date": "2026-12-28",
       "items": [
@@ -2906,71 +2971,6 @@
           "action": "Agar aap Union Bank se forex transfer ya remit kar rahe ho to documentation aur cost structure ki details bank se verify karo. KYC aur TCS ka bhi dhyan rakho.",
           "source_name": "taxguru.in",
           "source_url": "https://taxguru.in/finance/union-bank-india-forex-remittance-ad-branch-scope-lrs-kyc-costs-tcs.html"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-14",
-      "items": [
-        {
-          "cat": "SEBI",
-          "authority": "HDFC Mutual Fund",
-          "ref": "",
-          "headline": "HDFC Mutual Fund ne Hybrid Long-Short Fund NFO launch kiya",
-          "effective": "",
-          "what": "HDFC Mutual Fund ne H-SIF Hybrid Long-Short Fund ka NFO launch kiya hai. Minimum ₹10 lakh invest karne ki zaroorat hai. NFO 13 November se 27 November 2026 tak open hai.",
-          "who": "Un logon ke liye jo mutual funds mein ₹10 lakh ya usse zyada invest kar sakte hain.",
-          "action": "Agar aapko long-short hybrid mutual fund pasand hai to apne mutual fund distributor ya advisor se details lekar application form bhar sakte hain.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/finance/business/hdfc-mutual-fund-launches-h-sif-platform-debuts-hybrid-long-short-fund.html"
-        },
-        {
-          "cat": "RBI Policy",
-          "authority": "Reserve Bank of India",
-          "ref": "RBI/DPSS/2026-27/476 CO.DPSS.POLC.No.S843/02-27-019/2026-2027",
-          "headline": "RBI ne Domestic Money Transfer Directions, 2026 jari kiye",
-          "effective": "11 November 2026",
-          "what": "RBI ne Domestic Money Transfer (DMT) Directions, 2026 launch kiye hain. Ab sabhi existing DMT instructions ek jagah par consolidate ho gaye hain.",
-          "who": "Sabhi scheduled commercial banks, co-operative banks, payment system operators aur unke participants par lagu hai.",
-          "action": "Banks aur payment system operators apni DMT policies ko naye RBI directions ke hisab se update karein. Regulatory compliance check karen.",
-          "source_name": "rbi.org.in",
-          "source_url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13752&Mode=0"
-        },
-        {
-          "cat": "MSME",
-          "authority": "Ministry of MSME",
-          "ref": "",
-          "headline": "MSME 45-day payment rule: Supplier ke rights aur recovery guide",
-          "effective": "",
-          "what": "MSME supplier ko 45 din ke andar payment milni chahiye, warna overdue interest lag sakta hai. Recovery steps aur MSME-1 filing ki jaankari di gayi hai.",
-          "who": "Woh MSME suppliers jinke payment 45 din se jyada delay ho gaye hain.",
-          "action": "Agar aap MSME supplier hain to apne buyer se timely payment ki demand karein. Overdue hai to MSME-1 file karein aur interest ki calculation check karein.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/finance/business/msme-45-day-payment-rule-suppliers-guide-recovering-overdue-dues.html"
-        },
-        {
-          "cat": "RBI Policy",
-          "authority": "Jana Small Finance Bank",
-          "ref": "",
-          "headline": "Jana SFB Resident Callable FD: Saari details ek jagah",
-          "effective": "6 August 2026",
-          "what": "Jana Small Finance Bank ke resident callable fixed deposit ki details jari ki gayi hain. Ismein rates, senior rates, premature withdrawal, TDS, DICGC cover sab kuch aata hai.",
-          "who": "Customers jo Jana SFB mein callable FD kholna chahte hain.",
-          "action": "Agar aap FD kholna chahte hain to bank se updated rate chart aur FD rules mangwa kar compare karein.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/finance/jana-small-finance-bank-resident-callable-fd-rates-premature-withdrawal-tax-dicgc.html"
-        },
-        {
-          "cat": "RBI Policy",
-          "authority": "Ujjivan Small Finance Bank",
-          "ref": "",
-          "headline": "Ujjivan SFB Regular Callable FD ki puri jankari",
-          "effective": "",
-          "what": "Ujjivan Small Finance Bank ne apne callable FD ke rates, early closure rules, payout options aur DICGC cover ki detail di hai.",
-          "who": "Ujjivan SFB ke customers ya naye FD lene wale log.",
-          "action": "Naye FD lene se pehle payout choice, premature withdrawal and TDS ki sari shartein samajh lein aur bank se document check karein.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/finance/ujjivan-small-finance-bank-regular-callable-fd-rates-premature-withdrawal-tax-dicgc.html"
         }
       ]
     }
