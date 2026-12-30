@@ -1,6 +1,71 @@
 {
-  "last_updated": "2026-12-29T02:15:29.339Z",
+  "last_updated": "2026-12-30T02:15:28.697Z",
   "days": [
+    {
+      "date": "2026-12-30",
+      "items": [
+        {
+          "cat": "RBI Policy",
+          "authority": "Reserve Bank of India",
+          "ref": "RBI/DOR/2026-27/359 DOR.RAUG.AUT.REC.No.302/24.01.056/2026-27",
+          "headline": "Rural Co-op Banks ki digital banking guideline update hui",
+          "effective": "December 29, 2026",
+          "what": "RBI ne rural co-operative banks ke liye digital banking channels ki purani guidelines ko update karke ek nayi direction jari ki hai. Ismein digital services ka use aur securely operate karne ke latest rule shamil hain.",
+          "who": "Saare rural co-operative banks jo digital banking services provide karte hain.",
+          "action": "Agar aap rural co-op bank operate karte hain, toh nayi direction dhyan se padh lo. Digital service update karne se pehle compliance check karo.",
+          "source_name": "rbi.org.in",
+          "source_url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13818&Mode=0"
+        },
+        {
+          "cat": "Subsidy",
+          "authority": "Reserve Bank of India",
+          "ref": "",
+          "headline": "Government sponsored loan schemes ka guideline consolidate hua",
+          "effective": "",
+          "what": "RBI ne DAY-NRLM, KCC interest subvention, DRI aur PM Vishwakarma jaise government sponsored schemes ki guidelines ek jagah consolidate ki hai. Reporting ki requirements bhi revise hui hain aur 24 purane circulars hata diye gaye hain.",
+          "who": "Sarakar ke sponsored scheme mein participating banks aur institutions.",
+          "action": "Agar aap in schemes me sanction ya reporting karte hain, nayi consolidated guidelines padho. Compliance update karna padega.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/rbi/rbi-issues-consolidated-guidelines-government-sponsored-schemes.html"
+        },
+        {
+          "cat": "RBI Policy",
+          "authority": "Reserve Bank of India",
+          "ref": "",
+          "headline": "NBFC Governance Directions 2026 final hua",
+          "effective": "",
+          "what": "RBI ne NBFCs ke liye governance framework 2026 notify kiya hai. Ismein CCO, HIA, CRO ki appointments, risk-based audit aur compliance ki layer-wise requirements mention hain.",
+          "who": "Sabhi NBFCs jin par RBI ki governance directions lagti hai.",
+          "action": "NBFC management ko apne CCO, HIA, CRO appointments aur compliance process ko naye directions ke according update karna hai.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/rbi/rbis-nbfc-governance-framework-2026-cco-hia-cro-compliance-requirements.html"
+        },
+        {
+          "cat": "Loan",
+          "authority": "Mutual Funds",
+          "ref": "",
+          "headline": "Mutual fund units pe ab loan mil sakta hai",
+          "effective": "",
+          "what": "Aap ab apne mutual fund units ko pledge karke loan le sakte ho. LTV ratio, interest, aur disbursal time jaise factors consider karne hong.",
+          "who": "Koi bhi investor jinke paas eligible mutual fund units hain.",
+          "action": "Loan lene se pehle bank ya NBFC se eligible fund list, LTV ratio aur terms check kar lo. Documents aur collateral ki poori detail verify karo.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/finance/mutual-funds/simple-steps-borrow-against-mutual-funds.html"
+        },
+        {
+          "cat": "RBI Policy",
+          "authority": "Reserve Bank of India",
+          "ref": "",
+          "headline": "NRIs GIFT City mein invest kar sakte hain",
+          "effective": "",
+          "what": "NRIs ke liye GIFT City mein account kholne, USD deposit karne aur invest karne ki process samjhai gayi hai. Eligibility aur tax benefits bhi diye gaye hain.",
+          "who": "Woh NRI jo India ke GIFT City platform par invest karna chahte hain.",
+          "action": "NRI investor account opening, documents aur eligibility process detail mein check karein. GIFT City ke rules samajhkar invest karein.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/finance/invest-gift-city-nri-eligibility-usd-deposits-account-opening-step-step-process.html"
+        }
+      ]
+    },
     {
       "date": "2026-12-29",
       "items": [
@@ -2894,83 +2959,6 @@
           "action": "Agar payment late hai, to interest recovery, MSME-1 return aur related GST/income-tax process ko dhyan se follow karo.",
           "source_name": "taxguru.in",
           "source_url": "https://taxguru.in/finance/business/msme-45-day-payment-rule-suppliers-guide-recovering-overdue-dues.html"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-15",
-      "items": [
-        {
-          "cat": "RBI Policy",
-          "authority": "Reserve Bank of India",
-          "ref": "RBI/DPSS/2026-27/476 CO.DPSS.POLC.No.S843/02-27-019/2026-2027",
-          "headline": "Naye RBI Domestic Money Transfer Directions 2026 jaari hue",
-          "effective": "2026-11-11",
-          "what": "RBI ne Domestic Money Transfer par naye directions issue kiye hain. Inse purane DMT rules ab harmonise aur consolidate ho gaye hain. Ye rules Payment and Settlement Systems Act ke under aaye hain.",
-          "who": "Saare scheduled commercial banks, co-operative banks, authorised payment system operators aur participants par lagu hain.",
-          "action": "Aapka banking institution ya payment system operator hai to turant in naye guidelines ka review karo. Internal policy update karne ya compliance check karne ki zarurat hai.",
-          "source_name": "rbi.org.in",
-          "source_url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13752&Mode=0"
-        },
-        {
-          "cat": "MSME",
-          "authority": "-",
-          "ref": "",
-          "headline": "MSME 45 din wali payment rule ki guide aayi",
-          "effective": "",
-          "what": "MSME supplier ko 45 din ke andar paise milne chahiye, is pe guide aayi hai. Ismein supplier rights, interest, recovery steps aur tax/GST implication cover hue hain.",
-          "who": "MSME suppliers aur unke buyers ke liye hai.",
-          "action": "Agar aap MSME ho to overdue payment ke liye guide ki recovery steps aur tax implication padh lo. MSME-1 ya GST filing mein bhi check karo.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/finance/business/msme-45-day-payment-rule-suppliers-guide-recovering-overdue-dues.html"
-        },
-        {
-          "cat": "RBI Policy",
-          "authority": "Jana Small Finance Bank",
-          "ref": "",
-          "headline": "Jana Small Finance Bank resident callable FD naye rates par hai",
-          "effective": "2026-08-06",
-          "what": "Jana SFB resident callable FD ke naye rates effective hain. Senior citizen rates, early closure, tax aur DICGC cover bhi bataye gaye hain.",
-          "who": "Jana Small Finance Bank ke customers, especially resident individuals aur senior citizens.",
-          "action": "Jana SFB mein FD kholne ya renew karne se pehle naye rates aur premature closure ki shartein check karo. Tax aur DICGC coverage details bhi samajh lo.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/finance/jana-small-finance-bank-resident-callable-fd-rates-premature-withdrawal-tax-dicgc.html"
-        },
-        {
-          "cat": "SEBI",
-          "authority": "SEBI",
-          "ref": "",
-          "headline": "HDFC Mutual Fund ne Hybrid Long-Short Fund ka NFO launch kiya",
-          "effective": "",
-          "what": "HDFC Mutual Fund ne H-SIF naam ka Hybrid Long-Short Fund launch kiya hai. Minimum investment ₹10 lakh hai. NFO 13 November se 27 November 2026 tak open hai.",
-          "who": "High-value mutual fund investors jo hybrid long-short strategies me invest karna chahte hain.",
-          "action": "Agar aapko is fund me invest karna hai to apne advisor se NFO ke terms samajh kar form bhar do. ₹10 lakh minimum ka dhyan rakho.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/finance/business/hdfc-mutual-fund-launches-h-sif-platform-debuts-hybrid-long-short-fund.html"
-        },
-        {
-          "cat": "RBI Policy",
-          "authority": "Suryoday Small Finance Bank",
-          "ref": "",
-          "headline": "Suryoday SFB ne 5 saal ki callable FD ka guide diya hai",
-          "effective": "",
-          "what": "Suryoday SFB ne 5-year callable FD par guide diya hai jisme rates, payout, premature closure, tax aur DICGC ka cover hai.",
-          "who": "Suryoday Small Finance Bank ke account holders ya FD investors.",
-          "action": "FD kholne ya close karne se pehle in terms ko detail mein samajh lo. Bank se proper TDS aur DICGC ki detail puch lo.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/finance/suryoday-small-finance-bank-5-year-callable-fd-current-rates-premature-closure-tax-dicgc.html"
-        },
-        {
-          "cat": "RBI Policy",
-          "authority": "Union Bank of India",
-          "ref": "",
-          "headline": "Union Bank AD branch forex remittance par profile aayi hai",
-          "effective": "",
-          "what": "Union Bank ke authorised-dealer branch ke forex remittance process par verified profile aayi hai. Ismein LRS, KYC, quote-based cost, settlement aur TCS cover hua hai.",
-          "who": "Union Bank customers jo overseas fund transfer ya remittance karte hain.",
-          "action": "Agar aap Union Bank se forex transfer ya remit kar rahe ho to documentation aur cost structure ki details bank se verify karo. KYC aur TCS ka bhi dhyan rakho.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/finance/union-bank-india-forex-remittance-ad-branch-scope-lrs-kyc-costs-tcs.html"
         }
       ]
     }
