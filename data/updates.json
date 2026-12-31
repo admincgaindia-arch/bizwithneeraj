@@ -1,6 +1,49 @@
 {
-  "last_updated": "2026-12-30T01:30:58.627Z",
+  "last_updated": "2026-12-31T01:30:58.524Z",
   "digests": [
+    {
+      "date": "2026-12-31",
+      "summary": "Aaj ka digest GST aur Income Tax par latest tribunal judgements ka update deta hai.",
+      "items": [
+        {
+          "category": "Ruling",
+          "headline": "CIT(A) cannot add income without show cause notice",
+          "detail": "ITAT Jaipur ne bola ki CIT(A) bina taxpayer ko notice diye fresh income addition nahi kar sakta. Taxpayer ka side sunna zaroori hai.",
+          "cga_view": "Agar assessment mein aapko bina notice ke addition hui hai, to turant appeal mein yeh point raise karo.",
+          "source_type": "trade",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/income-tax/cit-cannot-fresh-addition-without-show-notice-itat-jaipur.html"
+        },
+        {
+          "category": "Ruling",
+          "headline": "E-way bill entry se goods ke documents reuse prove nahi hote",
+          "detail": "GSTAT Lucknow ne kaha ki sirf e-way bill verify hone se yeh prove nahi hota ki documents phir se use hue hain. Concrete proof chahiye.",
+          "cga_view": "GST checking ya notice aaye toh sirf e-way bill entry ki wajah se doc reuse ka charge challenge kiya ja sakta hai.",
+          "source_type": "trade",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/goods-and-service-tax/bill-verification-entry-cannot-prove-reuse-documents-transport-goods-gstat-lucknow.html"
+        },
+        {
+          "category": "Ruling",
+          "headline": "GST proceedings valid nahi agar company amalgamation ke baad exist nahi karti",
+          "detail": "Bombay HC ne bola ki agar company amalgamate ho gayi hai aur exist nahi karti, toh uspe GST ka case nahi chal sakta.",
+          "cga_view": "Agar company amalgamate ho gayi hai aur GST officer notice bhej raha hai, toh yeh judgement dikhakar case close karwa sakte ho.",
+          "source_type": "trade",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/goods-and-service-tax/gst-proceedings-against-company-ceasing-exist-amalgamation-invalid-bombay-hc.html"
+        },
+        {
+          "category": "Ruling",
+          "headline": "GST ke alag financial year ke liye alag notice mandatory",
+          "detail": "Andhra Pradesh HC: GST authority ko har financial year ke liye separate notice bhejna hoga, sabko ek mein combine nahi kar sakte.",
+          "cga_view": "Agar aapko ek hi notice mein kai saal ka GST demand diya hai, toh yeh HC order ka fayda uthao.",
+          "source_type": "trade",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/goods-and-service-tax/separate-gst-notices-mandatory-financial-years-andhra-pradesh-hc.html"
+        }
+      ],
+      "due_dates": []
+    },
     {
       "date": "2026-12-30",
       "summary": "Aaj mainly GST aur Income Tax se related kuch important legal updates aaye hain, mostly court aur tribunal rulings wale. Kisi badi government notification ka intezaar hai.",
@@ -3040,58 +3083,6 @@
           "source_type": "trade",
           "source_name": "taxguru.in",
           "source_url": "https://taxguru.in/income-tax/firms-bank-receipts-cannot-taxed-partners-income-itat.html"
-        }
-      ],
-      "due_dates": []
-    },
-    {
-      "date": "2026-10-31",
-      "summary": "Aaj ki digest mein GST par CBIC ka naya clarification, ek important penalty judgment aur ek ruling on ITC; Income Tax mein TDS aur reassessment par notable judgments bhi cover kiye gaye hain.",
-      "items": [
-        {
-          "category": "GST",
-          "headline": "CBIC ne clarify kiya: TRAI government nahi GST ke liye",
-          "detail": "CBIC Circular 266/12/2026-GST ke mutabik, TRAI ko government nahi maana gaya GST mein. Regulatory fees par RCM apply hoga. Yeh clarification abhi se lagu hai.",
-          "cga_view": "Agar aap TRAI ko services ke liye payment karte hai to RCM ki checking karein aur apni GST compliance ko accordingly update karein.",
-          "source_type": "trade",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/goods-and-service-tax/cbic-clarifies-trai-not-government-gst-impact-rcm-taxability-regulatory-fees.html"
-        },
-        {
-          "category": "GST",
-          "headline": "GSTAT Raipur: Expired e-way bill par 200% IGST penalty sahi",
-          "detail": "GSTAT Raipur ne goods expired e-way bill ke saath transport karne par 200% IGST penalty uphold ki hai. Yeh ruling specific case par lagi.",
-          "cga_view": "Aap apne e-way bill ki validity zarur check karein, varna penalty bahut heavy ho sakti hai. Transport se pehle double check karein.",
-          "source_type": "trade",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/goods-and-service-tax/gstat-raipur-upholds-200-percent-igst-penalty-transporting-goods-expired-bills.html"
-        },
-        {
-          "category": "GST",
-          "headline": "Mismatch in dispatch place, par tax chori nahi to penalty nahi",
-          "detail": "GSTAT ne bola: sirf dispatch aur e-way bill ke place mein difference hone se, bina tax evasion ke intention ke, penalty nahi lag sakti.",
-          "cga_view": "Agar genuine clerical error hai aur sab accounting sahi hai, to penalty ka risk kam hai. Lekin, sab documents ready rakhein.",
-          "source_type": "trade",
-          "source_name": "taxscan.in",
-          "source_url": "https://www.taxscan.in/gst/mere-mismatch-in-place-of-dispatch-without-intent-to-evade-tax-cannot-attract-penalty-us-129-gstat-read-order"
-        },
-        {
-          "category": "GST",
-          "headline": "Goods ki actual receipt prove nahi ki to ITC reject ho sakta hai",
-          "detail": "GSTAT ne decide kiya: ITC tabhi milegi jab aap goods ka actual receipt prove kar paayein. Multiple penalties tabhi lagenge jab section 75(13) follow ho.",
-          "cga_view": "Aapka supplier se goods ka actual receipt proof zaroor maintain karein, warna ITC reject ho sakta hai. ITC claim pe focus karein.",
-          "source_type": "trade",
-          "source_name": "taxscan.in",
-          "source_url": "https://www.taxscan.in/gst/gst-itc-claim-rejected-for-failure-to-prove-actual-receipt-of-goods-gstat-sets-aside-penalties-us-7513-read-order"
-        },
-        {
-          "category": "Income Tax",
-          "headline": "Original return ko 148 ke tahat treat kiya to bhi 143(2) notice zaruri",
-          "detail": "Supreme Court ne clear bola - agar reassessment ho rahi hai to 143(2) ka notice dena hi padega, chahe aap original ITR ko hi 148 ke tahat treat karein.",
-          "cga_view": "Reassessment case aaye to bina 143(2) notice ke aap apni case file mein yeh point uthayein. Legal compliance ki checking karein.",
-          "source_type": "trade",
-          "source_name": "taxscan.in",
-          "source_url": "https://www.taxscan.in/income-tax/income-tax-dept-must-serve-notice-us-1432-even-if-original-itr-requested-to-be-treated-as-return-us-148-supreme-court-read-judgment"
         }
       ],
       "due_dates": []
