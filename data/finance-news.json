@@ -1,6 +1,71 @@
 {
-  "last_updated": "2026-12-30T02:15:28.697Z",
+  "last_updated": "2026-12-31T02:15:26.621Z",
   "days": [
+    {
+      "date": "2026-12-31",
+      "items": [
+        {
+          "cat": "Loan",
+          "authority": "Indian Railway Finance Corporation Limited",
+          "ref": "",
+          "headline": "IRFC ne NTPC Mining aur Sinnar Power ko loan diya",
+          "effective": "",
+          "what": "IRFC ne NTPC Mining aur Sinnar Thermal Power ke saath ₹8,000 crore ke loan agreements kiye hain. Loan agreements business expansion ya project financing ke liye hain.",
+          "who": "NTPC Mining aur Sinnar Thermal Power jaise PSU, ya power sector companies jinhe IRFC se funding mil sakti hai.",
+          "action": "Agar aap power ya infra company hai, IRFC ki funding deals ko samjhein. Nayi funding opportunities ke liye IRFC ke platforms check karein.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/finance/business/irfc-secures-%e2%82%b98000-crore-loan-agreements-with-ntpc-mining-and-sinnar-thermal-power.html"
+        },
+        {
+          "cat": "RBI Policy",
+          "authority": "Reserve Bank of India",
+          "ref": "RBI/DOR/2026-27/359 DOR.RAUG.AUT.REC.No.302/24.01.056/2026-27",
+          "headline": "Rural Co-operative Banks ke liye naye digital banking rules",
+          "effective": "",
+          "what": "RBI ne Rural Co-operative Banks ke liye digital banking channel authorisation ki guidelines ko update kar diya hai. Purane digital channel rules ab consolidate ho gaye hain.",
+          "who": "Sabhi Rural Co-operative Banks jo digital banking services provide karte hain ya future mein karenge.",
+          "action": "Agar aap rural co-op bank mein kaam karte hain, nayi RBI guidelines ko padhein aur IT system update ki planning karein.",
+          "source_name": "rbi.org.in",
+          "source_url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13818&Mode=0"
+        },
+        {
+          "cat": "Subsidy",
+          "authority": "Reserve Bank of India",
+          "ref": "",
+          "headline": "RBI ne sarkari schemes ki guidelines update ki",
+          "effective": "",
+          "what": "RBI ne government sponsored schemes – DAY-NRLM, KCC interest subvention, DRI, aur PM Vishwakarma ki guidelines ko consolidate kar diya hai. Reporting requirements bhi revise hue hain aur 24 purane circulars hata diye gaye hain.",
+          "who": "Jo banks ya NBFC in government schemes mein interested hain ya participate karte hain.",
+          "action": "Aapke branch mein jo officer ya team schemes handle karti hai, woh nai consolidated guidelines update karein aur reporting format check karein.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/rbi/rbi-issues-consolidated-guidelines-government-sponsored-schemes.html"
+        },
+        {
+          "cat": "RBI Policy",
+          "authority": "Reserve Bank of India",
+          "ref": "",
+          "headline": "RBI ne NBFC Governance ke naye rules diye",
+          "effective": "",
+          "what": "RBI ne NBFCs ke liye governance framework update kiya hai. CCO, HIA, CRO appointments, layer-wise applicability aur compliance requirements include hain.",
+          "who": "NBFCs ke promoters, directors, compliance aur audit teams jinhe RBI ka governance framework follow karna hai.",
+          "action": "Apne NBFC ki governance team se confirm karein ki naya CCO, HIA, CRO structure aur compliance process lagu hai ya nahi.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/rbi/rbis-nbfc-governance-framework-2026-cco-hia-cro-compliance-requirements.html"
+        },
+        {
+          "cat": "Loan",
+          "authority": "Mutual Funds (General Process)",
+          "ref": "",
+          "headline": "Mutual funds par loan lene ka seedha tarika",
+          "effective": "",
+          "what": "Mutual funds ko pledge karke loan mil sakta hai. Units eligible hain, LTV ratio check karna hota hai, interest rate aur disbursal ka time bhi jaan lein.",
+          "who": "Retail investors ya professionals jinke paas mutual fund units hain aur short-term liquidity chahiye.",
+          "action": "Aapke demat ya fund provider ke saath process check karein – kaunse units eligible hain, LTV aur charges kitne hain aur kaise apply karna hai.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/finance/mutual-funds/simple-steps-borrow-against-mutual-funds.html"
+        }
+      ]
+    },
     {
       "date": "2026-12-30",
       "items": [
@@ -2894,71 +2959,6 @@
           "action": "FD kholte waqt bank se payout, premature closure aur DICGC cover ki confirmed information lein. TDS ke section ki bhi samajh bana lein.",
           "source_name": "taxguru.in",
           "source_url": "https://taxguru.in/finance/suryoday-small-finance-bank-5-year-callable-fd-current-rates-premature-closure-tax-dicgc.html"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-16",
-      "items": [
-        {
-          "cat": "RBI Policy",
-          "authority": "Suryoday Small Finance Bank",
-          "ref": "",
-          "headline": "Suryoday SFB 5-year callable FD ka pura guide",
-          "effective": "",
-          "what": "Suryoday Small Finance Bank ne 5 saal wali resident callable fixed deposit ki details di hain. Rate, interest payout, premature closure rules, tax (TDS), aur DICGC cover explain kiya gaya hai.",
-          "who": "Ye FD sirf Suryoday SFB ke resident customers ke liye hai.",
-          "action": "Agar Suryoday SFB mein FD karna hai to payout options, premature closure rule aur DICGC cover zaroor check karo.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/finance/suryoday-small-finance-bank-5-year-callable-fd-current-rates-premature-closure-tax-dicgc.html"
-        },
-        {
-          "cat": "RBI Policy",
-          "authority": "Jana Small Finance Bank",
-          "ref": "",
-          "headline": "Jana SFB resident callable FD par naye rate 6 August se",
-          "effective": "6 August 2026",
-          "what": "Jana Small Finance Bank ne resident callable fixed deposit ke liye naye rates lagu kiye hain. Senior rate, early closure rule, TDS aur DICGC cover ki details di gayi hain.",
-          "who": "Ye sirf un logon ke liye hai jo Jana SFB mein callable FD kholte hain.",
-          "action": "Agar aap Jana SFB mein FD karna soch rahe hain, to naye rate aur premature closure shartein check kar lo.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/finance/jana-small-finance-bank-resident-callable-fd-rates-premature-withdrawal-tax-dicgc.html"
-        },
-        {
-          "cat": "RBI Policy",
-          "authority": "Union Bank of India",
-          "ref": "",
-          "headline": "Union Bank ke AD branch se forex aur remittance details",
-          "effective": "",
-          "what": "Union Bank ki authorised-dealer branch se forex aur remittance services ki details mili hain. LRS, lagne wale documents, cost ka base, grievance route aur TCS/GST clarification di hai.",
-          "who": "Jo bhi individuals ya businesses Union Bank ke AD branch se forex ya remittance karte hain.",
-          "action": "Remittance ya forex service lene se pehle permitted purpose, document list aur TCS/GST charges confirm kar lo.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/finance/union-bank-india-forex-remittance-ad-branch-scope-lrs-kyc-costs-tcs.html"
-        },
-        {
-          "cat": "SEBI",
-          "authority": "SEBI",
-          "ref": "",
-          "headline": "HDFC Mutual Fund ne Hybrid Long-Short Fund NFO launch kiya",
-          "effective": "",
-          "what": "HDFC Mutual Fund ne H-SIF Hybrid Long-Short Fund launch kiya hai. NFO 13 November se 27 November 2026 tak open hai, aur minimum investment amount diya gaya hai.",
-          "who": "Jo bhi investor naya mutual fund kholna chahte hain, HDFC AMC me interested hain.",
-          "action": "NFO mein invest karne se pehle minimum amount, open/close date aur apni suitability check kar lo.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/finance/business/hdfc-mutual-fund-launches-h-sif-platform-debuts-hybrid-long-short-fund.html"
-        },
-        {
-          "cat": "MSME",
-          "authority": "MSME",
-          "ref": "",
-          "headline": "MSME 45-day payment rule aur overdue recovery ka guide",
-          "effective": "",
-          "what": "MSME supplier ke liye 45 din ke andar payment ka rule explain kiya gaya hai. Agar payment late hoti hai to interest lagta hai, recovery steps aur income-tax deduction process bhi bataya gaya hai.",
-          "who": "Ye MSME suppliers aur unke clients, dono par lagu hota hai.",
-          "action": "Agar payment late hai, to interest recovery, MSME-1 return aur related GST/income-tax process ko dhyan se follow karo.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/finance/business/msme-45-day-payment-rule-suppliers-guide-recovering-overdue-dues.html"
         }
       ]
     }
