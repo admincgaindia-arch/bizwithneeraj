@@ -1,6 +1,71 @@
 {
-  "last_updated": "2026-12-31T02:15:26.621Z",
+  "last_updated": "2027-01-01T02:15:32.778Z",
   "days": [
+    {
+      "date": "2027-01-01",
+      "items": [
+        {
+          "cat": "Loan",
+          "authority": "IRFC",
+          "ref": "",
+          "headline": "IRFC ne NTPC Mining aur Sinnar Thermal ko loan diya",
+          "effective": "",
+          "what": "IRFC ne ₹8,000 crore ke loan agreement sign kiye hain NTPC Mining aur Sinnar Thermal Power ke saath. Ye infrastructure aur energy sector financing ka hissa hai.",
+          "who": "NTPC Mining aur Sinnar Thermal Power jaise bade infrastructure companies par lagu hota hai.",
+          "action": "Agar aapka business bhi infrastructure financing ya NTPC jaise projects mein hai, to aap IRFC ke similar funding ke options explore kar sakte hain. Financial team se in agreements ka structure samjhein.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/finance/business/irfc-secures-%e2%82%b98000-crore-loan-agreements-with-ntpc-mining-and-sinnar-thermal-power.html"
+        },
+        {
+          "cat": "Subsidy",
+          "authority": "Reserve Bank of India",
+          "ref": "",
+          "headline": "RBI ne government schemes ke naye guideline diye",
+          "effective": "",
+          "what": "RBI ne DAY-NRLM, KCC interest subvention, DRI aur PM Vishwakarma jaise schemes ke guideline consolidate kiye hain. Reporting requirements revise hue hain aur 24 purane circular ab khatam kar diye gaye hain.",
+          "who": "Banks aur financial institutions jo government sponsored schemes chala rahe hain.",
+          "action": "Agar aap bank officer hain ya scheme beneficiary hain, to naye guidelines check karein. Reporting format aur eligibility me changes samjhein.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/rbi/rbi-issues-consolidated-guidelines-government-sponsored-schemes.html"
+        },
+        {
+          "cat": "RBI Policy",
+          "authority": "Reserve Bank of India",
+          "ref": "",
+          "headline": "NBFC ke liye RBI ne naya governance framework laya",
+          "effective": "",
+          "what": "RBI ne 2026 ke liye NBFC Governance Directions jaari kiye hain. Isme CCO, HIA, CRO ki appointment, internal audit aur compliance ka structure specify hua hai.",
+          "who": "Har NBFC, unke board members, compliance officers aur promoters ke liye lagu.",
+          "action": "NBFCs ko turant naye framework ki study karni chahiye. CCO, HIA, CRO ki appointment aur reporting requirements ko board meeting mein discuss karein.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/rbi/rbis-nbfc-governance-framework-2026-cco-hia-cro-compliance-requirements.html"
+        },
+        {
+          "cat": "RBI Policy",
+          "authority": "Reserve Bank of India",
+          "ref": "",
+          "headline": "Sahara Refund Portal par depositors ko paise mile",
+          "effective": "",
+          "what": "CRCS Sahara Refund Portal ke through 16 December 2026 tak 49.38 lakh depositors ko total Rs. 10,658.98 crore refund ho chuka hai.",
+          "who": "Wahi depositors jin ka paisa Sahara refund process mein registered hai.",
+          "action": "Agar aap Sahara refund ke liye eligible hain, to portal par apna status check karein ya resubmission portal ka use karein.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/corporate-law/sahara-refund-portal-rs-10-658-98-crore-refunded-49-38-lakh-depositors.html"
+        },
+        {
+          "cat": "Loan",
+          "authority": "N/A",
+          "ref": "",
+          "headline": "Mutual funds par loan lene ka process samjho",
+          "effective": "",
+          "what": "Aap apne mutual fund units ko pledge karke loan le sakte hain. LTV ratio, interest rate, aur collateral risk jaise points pe dhyan dena hota hai.",
+          "who": "Jo log apni mutual funds ki value ke against loan lena chahte hain.",
+          "action": "Mutual fund statement aur eligible units ki list ready rakho. Bank ya NBFC se loan ka process samjho, terms & conditions check karo.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/finance/mutual-funds/simple-steps-borrow-against-mutual-funds.html"
+        }
+      ]
+    },
     {
       "date": "2026-12-31",
       "items": [
@@ -2894,71 +2959,6 @@
           "action": "Agar aap IPO, QIP, preferential issue plan kar rahe hain to SEBI ke future guidelines ka intezaar karein, latest update dekhein.",
           "source_name": "taxguru.in",
           "source_url": "https://taxguru.in/sebi/sebi-forms-pmac-group-review-icdr-regulations-2018.html"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-17",
-      "items": [
-        {
-          "cat": "RBI Policy",
-          "authority": "PFRDA",
-          "ref": "",
-          "headline": "NRI seafarers ke liye NPS KYC mein address proof mein asaani",
-          "effective": "2026-11-13",
-          "what": "NRI seafarers ab apne employment contract ya CDC ko address proof ke taur par NPS Tier I account ke KYC mein use kar sakte hain. Ye naya rule 13 November 2026 se lagu hai.",
-          "who": "Sirf NRI seafarers jinhe National Pension System (NPS) Tier I account kholna hai.",
-          "action": "Agar aap NRI seafarer hain to NPS KYC ke liye apna employment contract ya eligible CDC ready rakhein. Bank ya NPS point pe verification mein ye document dikha sakte hain.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/corporate-law/nri-seafarers-employment-contract-cdc-nps-kyc-pfrda.html"
-        },
-        {
-          "cat": "SEBI",
-          "authority": "SEBI",
-          "ref": "",
-          "headline": "SEBI ne IPO rules review ke liye PMAC sub-group banaya",
-          "effective": "",
-          "what": "SEBI ne ek PMAC sub-group banaya hai jo IPO, FPO, preferential issue aur QIP ke rules jaise eligibility, lock-in, pricing aur disclosures ko review karega.",
-          "who": "Jitni bhi companies IPO, FPO, preferential issue ya QIP plan kar rahi hain.",
-          "action": "Agar aap kisi public issue ya QIP ki planning mein hain to SEBI ke update ka intezaar karein. Naseehat ya naye rule aane ke baad documents dubara check karein.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/sebi/sebi-forms-pmac-group-review-icdr-regulations-2018.html"
-        },
-        {
-          "cat": "RBI Policy",
-          "authority": "Utkarsh Small Finance Bank",
-          "ref": "",
-          "headline": "Utkarsh Small Finance Bank ka 666 din ka callable FD: poori jaankari",
-          "effective": "",
-          "what": "Utkarsh Small Finance Bank ne 666 din ke callable fixed deposit ka guide diya hai. Ismein ab kaunse rate hain, premature closure kaise hoga, TDS kis par lagega aur DICGC protection ki details hai.",
-          "who": "Sirf wahi log jo Utkarsh Small Finance Bank mein 666 din ka callable FD kholna chahte hain.",
-          "action": "Agar aap FD khol rahe hain to rate aur TDS, premature closure ki shartein detail mein bank se samjhein. DICGC cover ki bhi poori clarity lein.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/finance/utkarsh-small-finance-bank-666-day-callable-fd-1-november-2026-rates-tax-dicgc.html"
-        },
-        {
-          "cat": "RBI Policy",
-          "authority": "ESAF Small Finance Bank",
-          "ref": "",
-          "headline": "ESAF Small Finance Bank ka 800 din ka resident FD: rate aur cover",
-          "effective": "2026-08-17",
-          "what": "ESAF Small Finance Bank ne 800 din wale resident callable fixed deposit ke rates 17 August 2026 se lagu kiye hain. Iss FD par premature close ki facility, TDS aur DICGC cover available hai.",
-          "who": "Wo customers jo ESAF Small Finance Bank mein 800 din ka FD kholne ka plan bana rahe hain.",
-          "action": "FD kholne se pehle bank se latest rate, premature closure terms aur DICGC protection clearly pooch lein.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/finance/esaf-small-finance-bank-800-day-resident-fixed-deposit-rates-premature-closure-dicgc-tax.html"
-        },
-        {
-          "cat": "RBI Policy",
-          "authority": "Suryoday Small Finance Bank",
-          "ref": "",
-          "headline": "Suryoday SFB ka 5 saal ka callable FD: sab kuch ek jagah",
-          "effective": "",
-          "what": "Suryoday Small Finance Bank ne 5 saal wale resident callable fixed deposit ka guide diya hai, jismein current rates, payout details, premature closure, TDS (Section 393) aur DICGC cover included hain.",
-          "who": "Sirf wo log jo Suryoday Small Finance Bank mein 5 saal ka callable FD kholne ka soch rahe hain.",
-          "action": "FD kholte waqt bank se payout, premature closure aur DICGC cover ki confirmed information lein. TDS ke section ki bhi samajh bana lein.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/finance/suryoday-small-finance-bank-5-year-callable-fd-current-rates-premature-closure-tax-dicgc.html"
         }
       ]
     }
