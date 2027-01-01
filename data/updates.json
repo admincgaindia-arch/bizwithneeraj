@@ -1,6 +1,40 @@
 {
-  "last_updated": "2026-12-31T01:30:58.524Z",
+  "last_updated": "2027-01-01T01:30:58.522Z",
   "digests": [
+    {
+      "date": "2027-01-01",
+      "summary": "Aaj ka digest mein Income Tax aur GST ki important rulings cover hui hain. Sabhi items recent tribunal ya court ke orders hain.",
+      "items": [
+        {
+          "category": "GST",
+          "headline": "GST Refund: COVID Period Exclusion Mandatory",
+          "detail": "Delhi HC ne bola ki COVID-19 period ko exclude kiye bina GST refund limitation ka reason nahi ban sakta. Yani refund claim reject nahi ho sakta sirf limitation ke basis par agar COVID period ignore kiya gaya ho.",
+          "cga_view": "Agar aapka GST refund COVID-19 period ke time apply hua tha, to apni refund rejection ka status dobara check karein. Chances hain ki aap eligible ho sakte hain.",
+          "source_type": "trade",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/goods-and-service-tax/gst-refund-cannot-denied-limitation-ignoring-covid-19-period-exclusion-delhi-hc.html"
+        },
+        {
+          "category": "Ruling",
+          "headline": "Show Cause Notice Missing? Evidence Allowed: ITAT Agra",
+          "detail": "ITAT Agra ne decide kiya ki agar show cause notice serve nahi hua, to Rule 46A ke under additional evidence accept kiya ja sakta hai.",
+          "cga_view": "Agar aapka assessment notice duly serve nahi hua tha, to aap additional evidence submit karne ke liye rely kar sakte hain is ruling par.",
+          "source_type": "trade",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/income-tax/rule-46a-evidence-admissible-show-notice-unserved-itat-agra.html"
+        },
+        {
+          "category": "Ruling",
+          "headline": "Section 12AB NGO Registration Renewal: Procedural Hi Hai",
+          "detail": "ITAT Raipur ke hisaab se Income Tax Section 12AB ka six-month renewal deadline sirf ek procedure hai, strict nahi.",
+          "cga_view": "NGOs jinhe deadline miss ho gayi thi, ab apni case me yeh point quote kar sakte hain ki delay procedural hai, technical ground par registration cancel nahi karna chahiye.",
+          "source_type": "trade",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/income-tax/section-12ab-month-registration-renewal-deadline-procedural-itat-raipur.html"
+        }
+      ],
+      "due_dates": []
+    },
     {
       "date": "2026-12-31",
       "summary": "Aaj ka digest GST aur Income Tax par latest tribunal judgements ka update deta hai.",
@@ -3031,58 +3065,6 @@
           "source_type": "trade",
           "source_name": "taxguru.in",
           "source_url": "https://taxguru.in/goods-and-service-tax/gst-amnesty-waiver-cannot-revoked-arbitrarily-approval-madras-hc.html"
-        }
-      ],
-      "due_dates": []
-    },
-    {
-      "date": "2026-11-01",
-      "summary": "Aaj ke digest mein GST amendments, important court rulings aur income tax ke kuch latest updates cover kiye hain. Business owners ko compliance aur practical step par dhyaan dena chahiye.",
-      "items": [
-        {
-          "category": "GST",
-          "headline": "GST Portal: OTP Verification Now Mandatory",
-          "detail": "GST portal par non-core amendment applications file karne ke baad mobile aur email OTP verification ab 3 din ke andar karna zaroori hai. Nahi karne par ARN generate nahi hoga.",
-          "cga_view": "Agar aap registration mein koi amendment daal rahe ho, toh OTP verification pending na chhodein, warna application reject ho jayegi.",
-          "source_type": "trade",
-          "source_name": "taxscan.in",
-          "source_url": "https://www.taxscan.in/gst/gst-portal-alert-otp-verification-now-mandatory-after-filing-non-core-amendment-applications"
-        },
-        {
-          "category": "GST",
-          "headline": "GSTAT: Penalty sirf excess undocumented goods par lagegi",
-          "detail": "GSTAT ne bola hai ki agar kuch maal valid invoice aur e-way bill ke sath hai, aur kuch extra undocumented mila, toh penalty sirf extra maal par hi lagegi, poore consignment par nahi.",
-          "cga_view": "Agar aapka part shipment proper document ke sath hai, toh penalty ki notice mein pura maal nahi, sirf undocumented portion mention hona chahiye. Appeal kar sakte ho.",
-          "source_type": "trade",
-          "source_name": "taxscan.in",
-          "source_url": "https://www.taxscan.in/gst/gst-penalty-cannot-be-imposed-on-entire-consignment-for-excess-undocumented-goods-gstat-read-order"
-        },
-        {
-          "category": "GST",
-          "headline": "GSTAT: Driver ke statement par akela penalty nahi lag sakta",
-          "detail": "GSTAT ne decide kiya ki sirf driver ka bina proof wala statement base nahi ho sakta penalty ke liye, jab invoice aur e-way bill matching hai.",
-          "cga_view": "Agar aapko bas driver ke bolne par penalty notice aaye, toh uski evidence demand karein, sirf statement par penalty nahi dena chahiye.",
-          "source_type": "trade",
-          "source_name": "taxscan.in",
-          "source_url": "https://www.taxscan.in/gst/gst-penalty-cannot-rest-solely-on-drivers-uncorroborated-statement-about-loading-point-gstat"
-        },
-        {
-          "category": "Income Tax",
-          "headline": "Section 80P deduction denied for no ITR: ITAT",
-          "detail": "ITAT Visakhapatnam ne decide kiya ki cooperative society ko section 80P ka benefit tabhi milta hai jab ITR file ki jaye. ITR na file karne pe deduction nahi milegi.",
-          "cga_view": "Cooperative society hain toh 80P ka claim tabhi milega jab time par ITR file karein. Miss mat karein, warna deduction reject ho jayegi.",
-          "source_type": "trade",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/income-tax/section-80p-deduction-denied-cooperative-society-filed-no-income-tax-return-itat-visakhapatnam.html"
-        },
-        {
-          "category": "Ruling",
-          "headline": "ITAT: Firm’s receipts partner ki income nahi mani jayegi",
-          "detail": "ITAT ne yeh clarify kiya hai ki firm ke bank account ki receipts, partner ki personal taxable income nahi banti.",
-          "cga_view": "Firm aur partner ke accounts alag treat karein—firm ke receipts ka partner pe direct tax impact nahi hota.",
-          "source_type": "trade",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/income-tax/firms-bank-receipts-cannot-taxed-partners-income-itat.html"
         }
       ],
       "due_dates": []
