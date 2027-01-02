@@ -1,6 +1,95 @@
 {
-  "last_updated": "2027-01-01T02:15:32.778Z",
+  "last_updated": "2027-01-02T02:15:31.619Z",
   "days": [
+    {
+      "date": "2027-01-02",
+      "items": [
+        {
+          "cat": "SEBI",
+          "authority": "SEBI",
+          "ref": "",
+          "headline": "SME IPO rules aur monitoring norms badle",
+          "effective": "",
+          "what": "SEBI ne SME IPO eligibility, issue proceeds monitoring, offer for sale, underwriting, allotment aur main board migration norms ko revise kiya hai. Ab naye rules ke hisaab se in sab cheezon ka check hoga.",
+          "who": "SME IPO le aane wali companies aur issuers ke liye important hai.",
+          "action": "Agar SME IPO ki planning hai ya kar rahe ho, toh naye eligibility aur monitoring requirements ko apne consultant se check karwao. Koi document ya process badla hai ya nahi, confirm karna zaruri hai.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/sebi/sebi-icdr-amendment-regulations-2026-revised-sme-ipo-issue-monitoring-norms.html"
+        },
+        {
+          "cat": "SEBI",
+          "authority": "SEBI",
+          "ref": "",
+          "headline": "Depository director ki umar aur tenure par naya rule",
+          "effective": "",
+          "what": "SEBI ne Depositories and Participants Regulations mein amendment kiya hai. Ab directors ki tenure limit, age aur committee membership par naye governance rules lagu hain.",
+          "who": "Depository companies aur unke board of directors ke liye hai.",
+          "action": "Agar aap depository ke director ya shareholder hain, toh naye governance rules ko HR ya Secretarial team se dekh lena chahiye. Director appointment/re-appointment par compliance check karna hoga.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/sebi/securities-exchange-board-india-depositories-participants-amendment-regulations-2026.html"
+        },
+        {
+          "cat": "SEBI",
+          "authority": "SEBI",
+          "ref": "",
+          "headline": "SEBI ne IPO proceeds ki monitoring ko strong banaya",
+          "effective": "",
+          "what": "SEBI ne LODR Regulations ke Regulation 32 ko revise kiya hai. IPO issue proceeds ki monitoring, audit committee ki oversight aur stock exchange disclosures aur strict hue hain.",
+          "who": "Listed companies, especially jo IPO se paise raise kar rahi hain.",
+          "action": "Aapki company IPO le aayi ya aane wali hai toh audit committee aur CFO se discuss karo ki naye disclosures aur monitoring kaise follow honge.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/sebi/sebi-lodr-fourth-amendment-regulations-2026-revised-monitoring-issue-proceeds.html"
+        },
+        {
+          "cat": "Loan",
+          "authority": "IRFC",
+          "ref": "",
+          "headline": "IRFC ne NTPC Mining, Sinnar ke liye loan agreement kiya",
+          "effective": "",
+          "what": "IRFC ne NTPC Mining aur Sinnar Thermal Power ke saath ₹8,000 crore ke loan agreements sign kiye hain. Yeh infra aur energy sector financing ke liye hai.",
+          "who": "NTPC Mining, Sinnar Thermal Power aur infra space me kaam karne wale professionals ke liye.",
+          "action": "Infra sector mein allied business ya vendor ho toh in projects ke payment cycles aur business opportunities ko track karo.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/finance/business/irfc-secures-%e2%82%b98000-crore-loan-agreements-with-ntpc-mining-and-sinnar-thermal-power.html"
+        },
+        {
+          "cat": "Subsidy",
+          "authority": "RBI",
+          "ref": "",
+          "headline": "RBI ne sarkari scheme guidelines consolidate kiye",
+          "effective": "",
+          "what": "RBI ne DAY-NRLM, KCC interest subvention, DRI aur PM Vishwakarma jaisi government schemes ki guidelines consolidate kar di hain. Reporting requirements revise hue hain aur 24 purane circulars hata diye gaye hain.",
+          "who": "Banks, MFIs, aur sarkari yojana beneficiaries ke liye relevant hai.",
+          "action": "Agar kisi scheme mein kaam karte ho ya benefit le rahe ho, toh naye consolidated guidelines apni branch ya scheme coordinator se check karo.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/rbi/rbi-issues-consolidated-guidelines-government-sponsored-schemes.html"
+        },
+        {
+          "cat": "Loan",
+          "authority": "Taxguru (info article)",
+          "ref": "",
+          "headline": "Loan against mutual funds lene ka asaan tareeka",
+          "effective": "",
+          "what": "Aap mutual funds ko pledge karke loan le sakte ho. Eligible units, LTV ratio, interest rate, aur disbursal process simple hai. Collateral risk ka dhyan rakhna padega.",
+          "who": "Retail investors jo apne mutual funds par loan lena chahte hain.",
+          "action": "Agar loan chahiye toh apne AMC ya bank se eligible funds, LTV aur terms check karo. Loan lene se pehle risk aur processing charges samajh lo.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/finance/mutual-funds/simple-steps-borrow-against-mutual-funds.html"
+        },
+        {
+          "cat": "RBI Policy",
+          "authority": "Taxguru (info article)",
+          "ref": "",
+          "headline": "NRI kaise invest karein GIFT City mein - yeh jaanein",
+          "effective": "",
+          "what": "NRIs GIFT City mein investment, USD deposit, aur account kaise khol sakte hain, iska step-by-step process diya gaya hai. Tax benefits aur eligibility bhi explain ki hai.",
+          "who": "Jo NRI GIFT City mein invest karna, USD deposit ya account kholna chahte hain.",
+          "action": "Agar aap NRI hain toh is guide ke steps follow karke eligibility check karo, documents ready rakho, aur bank/advisor se guidance lo.",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/finance/invest-gift-city-nri-eligibility-usd-deposits-account-opening-step-step-process.html"
+        }
+      ]
+    },
     {
       "date": "2027-01-01",
       "items": [
@@ -2906,59 +2995,6 @@
           "action": "Agar aap FD khol rahe ho to premature closure, tax aur payout ki terms padho. TDS aur DICGC coverage check karo.",
           "source_name": "taxguru.in",
           "source_url": "https://taxguru.in/finance/utkarsh-small-finance-bank-666-day-callable-fd-1-november-2026-rates-tax-dicgc.html"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-18",
-      "items": [
-        {
-          "cat": "RBI Policy",
-          "authority": "PFRDA",
-          "ref": "",
-          "headline": "NRI seafarers ke liye NPS account mein KYC aasan",
-          "effective": "13 November 2026",
-          "what": "Ab NRI seafarers apne NPS Tier I account ke liye address proof ke taur par employment contract ya CDC de sakte hain. Pehle sirf kuch documents hi chalte the, ab ye option khul gaya hai.",
-          "who": "NRI seafarers jo NPS Tier I account khol rahe hain.",
-          "action": "Agar aap NRI seafarer hain to apne employment contract ya CDC ready rakhein jab NPS mein KYC karwana ho.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/corporate-law/nri-seafarers-employment-contract-cdc-nps-kyc-pfrda.html"
-        },
-        {
-          "cat": "RBI Policy",
-          "authority": "ESAF Small Finance Bank",
-          "ref": "",
-          "headline": "ESAF Bank ka 800 din ka Fixed Deposit Scheme update",
-          "effective": "17 August 2026",
-          "what": "ESAF Small Finance Bank ne 800 din ka resident callable FD start kiya hai. Ismein premature closure, DICGC cover aur TDS options diye gaye hain.",
-          "who": "Wo log jo ESAF Bank mein fixed deposit karwana chahte hain, khaaskar 800 din ki FD mein.",
-          "action": "Agar aap ESAF mein nayi FD soch rahe hain to 800 din wali scheme ki details bank branch se ya website par check karein.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/finance/esaf-small-finance-bank-800-day-resident-fixed-deposit-rates-premature-closure-dicgc-tax.html"
-        },
-        {
-          "cat": "RBI Policy",
-          "authority": "Bank of India",
-          "ref": "",
-          "headline": "Bank of India ki forex aur outward remittance ki services",
-          "effective": "",
-          "what": "Bank of India ke branches foreign exchange aur outward remittance ki facility provide karte hain. Iss service mein required documents, cost, GST, TCS sab covered hain.",
-          "who": "Jo log ya businesses abroad payment bhejna chahte hain ya forex needs hai.",
-          "action": "Agar aapko foreign payment ya remittance karni hai to Bank of India branch se required documents aur charges ki full list lein.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/finance/bank-india-forex-remittance-profile-ad-branches-lrs-kyc-costs-tcs.html"
-        },
-        {
-          "cat": "SEBI",
-          "authority": "SEBI",
-          "ref": "",
-          "headline": "SEBI ne IPO, QIP rules review ke liye sub-group banaya",
-          "effective": "",
-          "what": "SEBI ne PMAC sub-group banaya hai jo IPO, FPO, preferential issue aur QIP ke rules, eligibility, pricing, disclosure ki review karega.",
-          "who": "Primary market mein deal karne wali companies aur unke advisors.",
-          "action": "Agar aap IPO, QIP, preferential issue plan kar rahe hain to SEBI ke future guidelines ka intezaar karein, latest update dekhein.",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/sebi/sebi-forms-pmac-group-review-icdr-regulations-2018.html"
         }
       ]
     }
